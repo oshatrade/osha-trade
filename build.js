@@ -121,6 +121,7 @@ const HEAD = (title, desc) => `<!doctype html>
 `;
 
 const FOOT = `</main>
+<!-- deploy:git -->
 <footer><div class="wrap">
   <div class="foot-grid">
     <div>
