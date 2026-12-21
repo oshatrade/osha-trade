@@ -107,7 +107,7 @@ const HEAD = (title, desc) => `<!doctype html>
 </head>
 <body>
 <header class="site-head"><div class="wrap head-in">
-  <a class="brandmark" href="/"><img src="/assets/img/logo-ar-white.png" alt="أوشا تريد"></a>
+  <a class="brandmark" href="/"><img src="/assets/img/logo-ar-ink.png" alt="أوشا تريد"></a>
   <nav class="nav">
     <a href="/">الرئيسية</a>
     <a href="/brands/">البراندات</a>
