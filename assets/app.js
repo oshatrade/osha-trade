@@ -75,9 +75,8 @@
     if(empty) empty.style.display = 'none';
 
     list.innerHTML = items.map(function(i){
-      var thumb = i.img
-        ? '<img src="' + i.img + '" alt="">'
-        : '<span class="noimg">' + i.model + '</span>';
+      var glyph = '<span class="thumb-ph"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="14" width="40" height="24" rx="4"/><path d="M16 14l3-4h10l3 4"/><circle cx="24" cy="26" r="7"/></svg></span>';
+      var thumb = glyph + (i.img ? '<img src="' + i.img + '" alt="" onerror="this.remove()">' : '');
       return '<div class="cart-row">' +
         '<div class="cart-thumb">' + thumb + '</div>' +
         '<div><div class="cart-title">' + i.model + '</div>' +

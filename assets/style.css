@@ -191,3 +191,17 @@ footer .muted{color:#8E8B84}
   .cart-controls{grid-column:1 / -1;justify-content:space-between}
   .foot-grid{grid-template-columns:1fr}
 }
+
+/* designed placeholder for models without a photo */
+.media-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;width:100%;height:100%;
+  color:#B4AEA1;background:repeating-linear-gradient(45deg,#F7F5EF,#F7F5EF 12px,#F1EEE5 12px,#F1EEE5 24px)}
+.media-ph svg{width:62px;height:62px;opacity:.7}
+.detail-media .media-ph svg{width:84px;height:84px}
+.media-ph span{font-size:12.5px;color:#9A9488;font-weight:600;letter-spacing:.02em}
+.thumb-ph{display:flex;align-items:center;justify-content:center;width:100%;height:100%;color:#B4AEA1}
+.thumb-ph svg{width:26px;height:26px;opacity:.8}
+
+/* cart thumb: glyph sits behind the photo, so a missing file reveals the glyph */
+.cart-thumb{position:relative}
+.cart-thumb img{position:relative;z-index:1;max-height:100%;object-fit:contain}
+.cart-thumb .thumb-ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}

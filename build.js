@@ -152,16 +152,20 @@ const FOOT = `</main>
 
 const layout = (title, desc, body) => HEAD(title, desc) + body + FOOT;
 
+const CAM_SVG = '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="14" width="40" height="24" rx="4"/><path d="M16 14l3-4h10l3 4"/><circle cx="24" cy="26" r="7"/><circle cx="24" cy="26" r="2.5"/></svg>';
+
+const imgOk = (f) => !!f && fs.existsSync(path.join(ROOT, 'assets', 'img', f));
+
 function mediaBlock(m, cls) {
   cls = cls || 'model-media';
-  if (m.image) return `<div class="${cls}"><img src="/assets/img/${esc(m.image)}" alt="${esc(m.model)}" loading="lazy"></div>`;
-  return `<div class="${cls}"><span class="noimg">${esc(m.model)}<br><small style="font-family:inherit;font-size:11px">صورة قريبًا</small></span></div>`;
+  if (imgOk(m.image)) return `<div class="${cls}"><img src="/assets/img/${esc(m.image)}" alt="${esc(m.model)}" loading="lazy"></div>`;
+  return `<div class="${cls}"><div class="media-ph">${CAM_SVG}<span>صورة قريبًا</span></div></div>`;
 }
 
 function addData(m) {
   return JSON.stringify({
     model: m.model, name: m.name, brand: m.brand_ar || m.brand,
-    img: m.image ? '/assets/img/' + m.image : '',
+    img: imgOk(m.image) ? '/assets/img/' + m.image : '',
     url: `/b/${m.brand}/${m.cat}/${slug(m.model)}/`,
   }).replace(/'/g, '&#39;');
 }
