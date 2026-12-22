@@ -547,3 +547,10 @@ footer .muted{color:#8E8B84}
   .model-card .model-media img,.cat-img img{max-width:100%;max-height:100%}
   .detail-media{height:auto;min-height:0}
 }
+
+/* whole product card is one click target: the name link is stretched over the card,
+   the add-to-cart button stays above it */
+.model-card{position:relative}
+.model-card .model-name a::after{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit}
+.model-card .model-actions{position:relative;z-index:2}
+.model-card:hover .model-name a{color:var(--orange)}
