@@ -879,6 +879,7 @@ function buildEn(rows, brandsWithModels) {
   const brandOf = {};
   META.brands.forEach((b) => { brandOf[b.id] = b; });
 
+
   const firstImg = (list) => list.find((m) => imgOk(m.image));
   const card = (href, kicker, title, sub, img) => `<a class="card cat-card" href="${href}">
   <div class="cat-img">${img ? `<img class="${blendCls(img.image).trim()}" src="/assets/img/${esc(img.image)}" alt="${esc(title)}" loading="lazy" decoding="async">` : `<span class="row-ph">${CAM_SVG}</span>`}</div>
@@ -1123,6 +1124,25 @@ function buildEnPages(rows) {
   const brandOf = {};
   META.brands.forEach((b) => { brandOf[b.id] = b; });
 
+  /* English spec rows, taken from the makers' own English datasheets (data/specs_en/*.json).
+     Join rule: the JSON basename drops a trailing -id / -wifi, and the site slug is brand-<basename>. */
+  const EN_SPECS = {};
+  try {
+    const sdir = path.join(ROOT, 'data', 'specs_en');
+    fs.readdirSync(sdir).filter((f) => f.endsWith('.json')).forEach((f) => {
+      EN_SPECS[f.replace(/\.json$/, '')] = JSON.parse(fs.readFileSync(path.join(sdir, f), 'utf8'));
+    });
+  } catch (e) { /* no English specs yet */ }
+  const specKey = (m) => (m.image || '').replace(/\.webp$/, '');
+  const enSpecFor = {};
+  Object.keys(EN_SPECS).forEach((base) => {
+    const clean = base.replace(/-(id|wifi)$/, '');
+    const hit = rows.find((m) => slug(m.model) === base || specKey(m) === base || specKey(m) === clean || specKey(m).endsWith('-' + clean));
+    if (hit) enSpecFor[hit.model] = EN_SPECS[base];
+  });
+  const enModelUrl = (m) => `/en/m/${slug(m.model)}/`;
+  const mUrl = (m) => (enSpecFor[m.model] ? enModelUrl(m) : modelUrl(m));
+
   const enCard = (m) => {
     const chips = (m.quick_en.length ? m.quick_en : m.quick_ar).slice(0, 4)
       .map((c) => `<span class="chip">${esc(c)}</span>`).join('');
@@ -1134,15 +1154,15 @@ function buildEnPages(rows) {
   <div class="model-media">${img}</div>
   <div class="model-body">
     <div class="model-code">${esc(m.model)}</div>
-    <h3 class="model-name"><a href="${modelUrl(m)}">${esc(m.name_en || m.model)}</a></h3>
+    <h3 class="model-name"><a href="${mUrl(m)}">${esc(m.name_en || m.model)}</a></h3>
     <div class="chips">${chips}</div>
     <div class="price price-ask">Price on request</div>
-    <div class="model-actions"><a class="btn btn-ghost btn-sm" href="${modelUrl(m)}">Full specifications</a></div>
+    <div class="model-actions"><a class="btn btn-ghost btn-sm" href="${mUrl(m)}">Full specifications</a></div>
   </div>
 </article>`;
   };
 
-  const note = '<p class="small muted" style="margin:0 0 18px">Model pages carry the manufacturer spec sheet in Arabic for now; the English spec pages are being prepared. Prices are quoted on WhatsApp.</p>';
+  const note = `<p class="small muted" style="margin:0 0 18px">${Object.keys(enSpecFor).length} of these models open their manufacturer datasheet in English; the rest open the Arabic spec sheet until their English page is ready. Prices are quoted on WhatsApp.</p>`;
 
   const brands = META.brands.filter((b) => rows.some((m) => m.brand === b.id));
   const brandCards = brands.map((b) => {
@@ -1177,6 +1197,64 @@ function buildEnPages(rows) {
   q.addEventListener('input',run); run();
 })();
 </script>`));
+
+
+  /* English model pages: the maker's own English rows, one template for every brand */
+  rows.forEach((m) => {
+    const spec = enSpecFor[m.model];
+    if (!spec) return;
+    const bmeta = brandOf[m.brand] || { name_en: m.brand };
+    const cat = (META.categories || []).find((c) => c.brand === m.brand && c.id === m.cat);
+    const cn = cat ? cat.name_en : m.cat;
+    const chips = (m.quick_en.length ? m.quick_en : m.quick_ar).slice(0, 4)
+      .map((c) => `<span class="chip">${esc(c)}</span>`).join('');
+    const tiles = spec.rows.map(([k, v]) => `<div class="spec-tile"><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('');
+    const quick = spec.rows.slice(0, 4).map(([k, v]) => `<div class="quick-spec"><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('');
+    const rel = rows.filter((x) => x.brand === m.brand && x.cat === m.cat && x.model !== m.model).slice(0, 3);
+    const relInner = rel.length
+      ? `<div class="grid grid-models">${rel.map(enCard).join('')}</div>`
+      : '<p class="muted">No other models in this category yet.</p>';
+    const waMsg = encodeURIComponent(`Price and availability for ${bmeta.name_en} ${m.model}`);
+    write(`en/m/${slug(m.model)}/index.html`, enShell(`${m.model} — ${m.name_en || bmeta.name_en} | Osha Trade`,
+      `${m.model} from ${bmeta.name_en}: ${m.name_en || m.model}. Manufacturer specifications in English, price quoted on WhatsApp.`,
+      `<section class="block" style="border-bottom:0"><div class="wrap">
+  <nav class="crumbs"><a href="/en/">Home</a><span>/</span><a href="/en/brands/">Brands</a><span>/</span><a href="/en/b/${m.brand}/">${esc(bmeta.name_en)}</a><span>/</span><a href="/en/b/${m.brand}/${m.cat}/">${esc(cn)}</a><span>/</span><span>${esc(m.model)}</span></nav>
+  <div class="detail">
+    <div>${mediaBlock(m, 'detail-media')}</div>
+    <div>
+      <div class="kicker" style="color:var(--orange);font-size:13px;font-weight:600;margin-bottom:8px">${esc(bmeta.name_en)} — ${esc(cn)}</div>
+      <h1 dir="ltr">${esc(m.model)}</h1>
+      <div class="sub">${esc(m.name_en || '')}</div>
+      <div class="chips" style="margin-top:14px">${chips}</div>
+      <div class="price price-ask">Price on request</div>
+      <div class="price-note">Sent as a written quotation on WhatsApp</div>
+      <div class="buybox">
+        <div class="buybox-row">
+          <div class="qty"><button type="button" onclick="var i=document.getElementById('qty');i.value=Math.max(1,(parseInt(i.value)||1)-1)">−</button>
+          <input id="qty" type="text" inputmode="numeric" value="1">
+          <button type="button" onclick="var i=document.getElementById('qty');i.value=(parseInt(i.value)||1)+1">+</button></div>
+          <button class="btn btn-primary" type="button" data-add='${addData(m)}'>Add to quote</button>
+        </div>
+        <a class="btn btn-ghost btn-block" href="https://wa.me/${PHONE_INTL}?text=${waMsg}" target="_blank" rel="noopener">Ask for the price on WhatsApp</a>
+      </div>
+      <div class="trust-line">Warranty and availability confirmed on WhatsApp · Wholesale for dealers and contractors</div>
+      <div class="quick-specs">${quick}</div>
+    </div>
+  </div>
+  <div style="height:36px"></div>
+  <div class="tabs" role="tablist">
+    <button class="tab on" type="button" data-tab="specs">Full specifications</button>
+    <button class="tab" type="button" data-tab="rel">Related models</button>
+  </div>
+  <div class="tab-panel on" data-panel="specs">
+    <div class="spec-tiles">${tiles}</div>
+    <div class="note">Specifications as published in the manufacturer's English datasheet${spec.doc ? ` — ${esc(spec.doc)}` : ''}. Availability and price are confirmed on WhatsApp before ordering.</div>
+  </div>
+  <div class="tab-panel" data-panel="rel">${relInner}</div>
+  <script>(function(){var t=document.querySelectorAll('.tab'),p=document.querySelectorAll('.tab-panel');for(var i=0;i<t.length;i++){t[i].addEventListener('click',function(){var k=this.getAttribute('data-tab');for(var j=0;j<t.length;j++){t[j].className='tab'+(t[j].getAttribute('data-tab')===k?' on':'');}for(var m2=0;m2<p.length;m2++){p[m2].className='tab-panel'+(p[m2].getAttribute('data-panel')===k?' on':'');}});}})();</script>
+</div></section>`,
+      { jsonld: [crumbLD([['Home', '/en/'], ['Brands', '/en/brands/'], [bmeta.name_en, `/en/b/${m.brand}/`], [cn, `/en/b/${m.brand}/${m.cat}/`], [m.model, null]])] }));
+  });
 
   write('en/contact/', enShell('Contact — Osha Trade',
     'Phone, WhatsApp and address for Osha Trade, wholesale supplier of CCTV and security systems in Bab El Louk, Downtown Cairo.',

@@ -1,0 +1,118 @@
+{
+ "doc": "XVR301-04F",
+ "pdf": "xvr301-f.pdf",
+ "rows": [
+  [
+   "IP Video Input",
+   "2-ch"
+  ],
+  [
+   "Analog Video Input",
+   "XVR301-16F:16-ch, BNC"
+  ],
+  [
+   "Max IP Video Input",
+   "XVR301-16F:18-ch"
+  ],
+  [
+   "Supported Analog Camera Type",
+   "1080P@30fps"
+  ],
+  [
+   "s",
+   "720P@30fps"
+  ],
+  [
+   "VGA Output",
+   "1920x1080p/60Hz, 1920x1080p/50Hz, 1600x1200/60Hz, 1280x1024/60Hz,"
+  ],
+  [
+   "Live View Display",
+   "XVR301-16F:HDMI/VGA: 1/4/6/8/9/25"
+  ],
+  [
+   "Recording Resolution",
+   "1080P Lite/720P/D1"
+  ],
+  [
+   "Audio Sample Rate",
+   "8KHz,16 bit per channel"
+  ],
+  [
+   "Audio Bit Rate",
+   "64Kbps per channel"
+  ],
+  [
+   "Two-way Audio",
+   "NA"
+  ],
+  [
+   "Incoming Bandwidth",
+   "XVR301-16F:24Mbps (Up to 56Mbps after all analog channel conversion)"
+  ],
+  [
+   "Outgoing Bandwidth",
+   "XVR301-04F:48Mbps"
+  ],
+  [
+   "Remote Users",
+   "128"
+  ],
+  [
+   "Protocols",
+   "TCP/IP;P2P;UPnP;NTP;DHCP;HTTP;HTTPS;DNS;DDNS;SMTP"
+  ],
+  [
+   "Analog Smart by XVR",
+   "Ultra Motion Detection(UMD)"
+  ],
+  [
+   "VCA Search",
+   "Behavior Search"
+  ],
+  [
+   "General Alarm",
+   "Motion"
+  ],
+  [
+   "SATA",
+   "1 SATA interface"
+  ],
+  [
+   "Capacity",
+   "Up to 6TB for each HDD"
+  ],
+  [
+   "Network Interface",
+   "1 RJ45 10M/100M self-adaptive Ethernet Interface"
+  ],
+  [
+   "USB",
+   "Rear panel: 2 x USB2.0"
+  ],
+  [
+   "Power Supply",
+   "DC 12V/1.5A"
+  ],
+  [
+   "Working Temperature",
+   "-10°C ~ + 55°C ( +14°F ~ +131°F )"
+  ],
+  [
+   "Working Humidity",
+   "≤ 90% RH(non-condensing)"
+  ],
+  [
+   "Certification",
+   "CE, FCC, UL, RoHS, WEEE"
+  ],
+  [
+   "CE",
+   "EN 55032, EN 61000-3-3, EN IEC 61000-3-2, EN 55035"
+  ],
+  [
+   "FCC",
+   "Part15 Subpart B"
+  ]
+ ]
+}

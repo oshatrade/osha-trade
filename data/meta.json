@@ -125,14 +125,6 @@
    "desc_en": "Wi-Fi range extenders that widen coverage at home or in the office."
   },
   {
-   "id": "switches",
-   "brand": "tplink",
-   "name_ar": "سويتشات",
-   "name_en": "Switches",
-   "desc_ar": "سويتشات شبكة عادية وسويتشات PoE لتغذية الكاميرات.",
-   "desc_en": "Unmanaged switches and PoE switches that power the cameras."
-  },
-  {
    "id": "adapters",
    "brand": "tplink",
    "name_ar": "كروت واي فاي USB",

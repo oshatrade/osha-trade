@@ -125,14 +125,6 @@
    "desc_en": "Wi-Fi range extenders that widen coverage at home or in the office."
   },
   {
-   "id": "switches",
-   "brand": "tplink",
-   "name_ar": "سويتشات",
-   "name_en": "Switches",
-   "desc_ar": "سويتشات شبكة عادية وسويتشات PoE لتغذية الكاميرات.",
-   "desc_en": "Unmanaged switches and PoE switches that power the cameras."
-  },
-  {
    "id": "adapters",
    "brand": "tplink",
    "name_ar": "كروت واي فاي USB",
@@ -285,7 +277,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "ipc2315le.webp",
+    "ipc2315le-2.webp"
+   ],
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC2315LE-ADF40KM-WP",
@@ -406,7 +401,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "ipc2125lb.webp",
+    "ipc2125lb-2.webp"
+   ],
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC2125LB-AF40K-A2",
@@ -502,7 +500,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "ipc2125lb-af40k-dl.webp",
+    "ipc2125lb-af40k-dl-2.webp"
+   ],
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC2125LB-AF40K-DL",
@@ -608,7 +609,11 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "uac-t115-f28.webp",
+    "uac-t115-f28-2.webp",
+    "uac-t115-f28-3.webp"
+   ],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-T115-F28",
@@ -719,7 +724,11 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "uac-t112-f28-x.webp",
+    "uac-t112-f28-x-2.webp",
+    "uac-t112-f28-x-3.webp"
+   ],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-T112-F28-X",
@@ -820,7 +829,11 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "uac-t112-af28.webp",
+    "uac-t112-af28-2.webp",
+    "uac-t112-af28-3.webp"
+   ],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-T112-AF28",
@@ -921,7 +934,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "uac-b112-af40.webp",
+    "uac-b112-af40-2.webp"
+   ],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-B112-AF40",
@@ -1017,7 +1033,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "uac-b112-f40-x.webp",
+    "uac-b112-f40-x-2.webp"
+   ],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-B112-F40-X",
@@ -1113,7 +1132,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "uac-b112-f40-w-x.webp",
+    "uac-b112-f40-w-x-2.webp"
+   ],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-B112-F40-W-X",
@@ -1209,7 +1231,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "uac-b115-f40.webp",
+    "uac-b115-f40-2.webp"
+   ],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-B115-F40",
@@ -1305,7 +1330,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "uac-b115-f40-w.webp",
+    "uac-b115-f40-w-2.webp"
+   ],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-B115-F40-W",
@@ -1401,7 +1429,11 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "uac-t115-f28-w-x.webp",
+    "uac-t115-f28-w-x-2.webp",
+    "uac-t115-f28-w-x-3.webp"
+   ],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-T115-F28-W-X",
@@ -1618,7 +1650,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "nvr301-16s3.webp",
+    "nvr301-16s3-2.webp"
+   ],
    "brand": "uniview",
    "category": "nvr",
    "model": "NVR301-16S3",
@@ -1729,7 +1764,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "nvr301-08s3.webp",
+    "nvr301-08s3-2.webp"
+   ],
    "brand": "uniview",
    "category": "nvr",
    "model": "NVR301-08S3",
@@ -2083,7 +2121,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "ipc2122lb-af40-eco.webp",
+    "ipc2122lb-af40-eco-2.webp"
+   ],
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC2122LB-AF40-ECO",
@@ -2305,7 +2346,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "ipc3615lb-af28k-dl2.webp",
+    "ipc3615lb-af28k-dl2-2.webp"
+   ],
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC3615LB-AF28K-DL2",
@@ -2416,7 +2460,11 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "ipc3625le-adf28k-wp.webp",
+    "ipc3625le-adf28k-wp-2.webp",
+    "ipc3625le-adf28k-wp-3.webp"
+   ],
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC3625LE-ADF28K-WP",
@@ -2568,7 +2616,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "zkteco-k60-pro.webp",
+    "zkteco-k60-pro-2.webp"
+   ],
    "brand": "zkteco",
    "category": "time-attendance",
    "model": "K60 Pro (WIFI)",
@@ -3029,7 +3080,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "zkteco-mb5000.webp",
+    "zkteco-mb5000-2.webp"
+   ],
    "brand": "zkteco",
    "category": "access-control",
    "model": "MB5000",

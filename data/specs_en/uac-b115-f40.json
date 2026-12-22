@@ -1,0 +1,114 @@
+{
+ "doc": "UAC-B115-F40",
+ "pdf": "uac-b115-f40.pdf",
+ "rows": [
+  [
+   "Pixel",
+   "5MP"
+  ],
+  [
+   "Size",
+   "1/2.7\""
+  ],
+  [
+   "Minimum",
+   "0.02lux(F2.0, AGC ON)"
+  ],
+  [
+   "illumination",
+   "0 lux (IR on)"
+  ],
+  [
+   "Lens mount",
+   "M12"
+  ],
+  [
+   "Illuminator",
+   "One IR illuminator"
+  ],
+  [
+   "Lifetime",
+   "≥60,000 hours"
+  ],
+  [
+   "Resolution",
+   "4MP: 2560(H)×1440(V)"
+  ],
+  [
+   "Exposure mode",
+   "4 modes: Global (default), BLC, HLC, DWDR"
+  ],
+  [
+   "Day/Night",
+   "3 modes: Auto (default), Day, Night"
+  ],
+  [
+   "White balance",
+   "Two modes: Auto (default), Manual"
+  ],
+  [
+   "WDR",
+   "DWDR"
+  ],
+  [
+   "Smart IR",
+   "Support"
+  ],
+  [
+   "Flip",
+   "Supports 180° horizontal flip, 180° vertical flip."
+  ],
+  [
+   "Power",
+   "5.5mm power interface"
+  ],
+  [
+   "Video output",
+   "BNC, supports TVI/AHD/CVI/CVBS"
+  ],
+  [
+   "Temperature",
+   "-30℃ to 60℃(-22℉ to 140℉)"
+  ],
+  [
+   "Humidity",
+   "≤95% (RH, non-condensing)"
+  ],
+  [
+   "Surge protection",
+   "4KV"
+  ],
+  [
+   "Ingress protection",
+   "IP67"
+  ],
+  [
+   "Power",
+   "DC12V (±25%), with reverse polarity protection and surge protection, Max 3.6W"
+  ],
+  [
+   "Mount",
+   "3D bracket supplied, surface mount (default), optional backbox, pole mount bracket"
+  ],
+  [
+   "Dimensions",
+   "142mm*63mm*65mm (L*W*H)"
+  ],
+  [
+   "Material",
+   "Plastic"
+  ],
+  [
+   "Weight",
+   "135g(0.30lb)"
+  ],
+  [
+   "Certification",
+   "CB, CE, FCC"
+  ],
+  [
+   "TR-UP06-B-IN",
+   "TR-JB05-A-IN+TR-UP06-C-IN"
+  ]
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "doc": "NVR304-32B-IQ",
+ "pdf": "nvr304-32b-iq.pdf",
+ "rows": [
+  [
+   "Decoding Format",
+   "Ultra 265,H.265,H.264"
+  ],
+  [
+   "Audio Compression",
+   "G.711A, G.711U"
+  ],
+  [
+   "Incoming Bandwidth",
+   "160Mbps"
+  ],
+  [
+   "Outgoing Bandwidth",
+   "128Mbps"
+  ],
+  [
+   "Remote Users",
+   "128"
+  ],
+  [
+   "RCA Audio Input",
+   "1-ch"
+  ],
+  [
+   "RCA Audio Output",
+   "1-ch"
+  ],
+  [
+   "Two-way Audio",
+   "1-ch,RCA(Using the audio input and output)"
+  ],
+  [
+   "FTP/Schedule/Event Snapshot",
+   "4-ch snapshot,up to D1 resolution"
+  ],
+  [
+   "Recording Resolution",
+   "12MP/8MP/6MP/5MP/4MP/3MP/1080P/960P/720P/D1/2CIF/CIF"
+  ],
+  [
+   "Synchronous Playback in Local",
+   "16-ch"
+  ],
+  [
+   "VCA Detection by IPC",
+   "Detection, Enter Area, Leave Area); Ultra Motion Detection (UMD); People Counting"
+  ],
+  [
+   "Smart by NVR",
+   "face detection; Smart Intrusion Prevention (SIP); Ultra Motion Detection(UMD)"
+  ],
+  [
+   "Vehicle Picture Library",
+   "Up to 5 vehicle picture libraries,with up to 25,000 vehicle pictures in total"
+  ],
+  [
+   "SIP by NVR",
+   "2-ch"
+  ],
+  [
+   "UMD by NVR",
+   "4-ch"
+  ],
+  [
+   "General Alarm",
+   "Tracking; Motion Detection; Tampering; Human Body Detection; Video Loss; Alarm Input;"
+  ],
+  [
+   "Alert Alarm",
+   "IP Conflict; Network Disconnected; Disk Offline; Disk Abnormal; Illegal Access; Hard Disk"
+  ],
+  [
+   "GUI Language",
+   "German, Italian, Dutch, Polish, Czech, Hungarian, Slovak, Russian, Hebrew, Arabic,"
+  ],
+  [
+   "SATA",
+   "4 SATA Interfaces"
+  ],
+  [
+   "Network Interface",
+   "2 RJ45 10M/100M/1000M self-adaptive Ethernet Interface"
+  ],
+  [
+   "USB",
+   "Front panel: 1 x USB2.0; Rear panel: 1 x USB2.0, 1 x USB3.0"
+  ],
+  [
+   "RS485",
+   "N/A"
+  ],
+  [
+   "RS232",
+   "N/A"
+  ],
+  [
+   "Alarm In",
+   "N/A"
+  ],
+  [
+   "Alarm Out",
+   "N/A"
+  ],
+  [
+   "Power Supply",
+   "DC 12V/5A"
+  ],
+  [
+   "Working Temperature",
+   "-10°C ~ + 55°C (+14°F ~ +131°F)"
+  ],
+  [
+   "Working Humidity",
+   "≤ 90% RH (non-condensing)"
+  ],
+  [
+   "Weight (without HDD)",
+   "≤ 3.4Kg (7.5lb)"
+  ],
+  [
+   "Dimensions",
+   "440mm × 350mm × 48mm (17.3\"×13.8\"×1.9\")"
+  ],
+  [
+   "Certification",
+   "CE, FCC, UL, RoHS, WEEE"
+  ],
+  [
+   "CE",
+   "EN 55032, EN 61000-3-3, EN IEC 61000-3-2, EN 55035"
+  ],
+  [
+   "FCC",
+   "Part15 Subpart B"
+  ]
+ ]
+}

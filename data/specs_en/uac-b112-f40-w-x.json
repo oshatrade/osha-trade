@@ -1,0 +1,110 @@
+{
+ "doc": "UAC-B112-F40-W-X",
+ "pdf": "uac-b112-f40wx.pdf",
+ "rows": [
+  [
+   "Pixel",
+   "2MP"
+  ],
+  [
+   "Size",
+   "1/3\""
+  ],
+  [
+   "Lens mount",
+   "M12"
+  ],
+  [
+   "Illuminator",
+   "One white-light illuminator"
+  ],
+  [
+   "Illumination distance",
+   "20m"
+  ],
+  [
+   "Lifetime",
+   "≥60,000 hours"
+  ],
+  [
+   "Exposure mode",
+   "4 modes: Global (default), BLC, HLC, DWDR"
+  ],
+  [
+   "Day/Night",
+   "24/7 color images"
+  ],
+  [
+   "Digital noise reduction",
+   "2D/3D"
+  ],
+  [
+   "White balance",
+   "Two modes: Auto (default), Manual"
+  ],
+  [
+   "WDR",
+   "DWDR"
+  ],
+  [
+   "Flip",
+   "Supports 180° horizontal flip, 180° vertical flip"
+  ],
+  [
+   "Power",
+   "5.5mm power interface"
+  ],
+  [
+   "Video output",
+   "BNC, supports TVI/AHD/CVI/CVBS"
+  ],
+  [
+   "Temperature",
+   "-30℃ to 60℃(-22℉ to 140℉)"
+  ],
+  [
+   "Humidity",
+   "≤95% (RH, non-condensing)"
+  ],
+  [
+   "Surge protection",
+   "4KV"
+  ],
+  [
+   "Power",
+   "DC 12V(±25%), with reverse polarity protection, Max 2.4W"
+  ],
+  [
+   "Mount",
+   "3D bracket supplied, surface mount (default), optional backbox, pole mount bracket"
+  ],
+  [
+   "Dimensions",
+   "142mm*63mm*65mm (L*W*H)"
+  ],
+  [
+   "Material",
+   "Plastic"
+  ],
+  [
+   "Weight",
+   "145g(0.32lb)"
+  ],
+  [
+   "Safety",
+   "CE-LVD (EN 62368-1)"
+  ],
+  [
+   "Environment",
+   "CE-RoHS (2011/65/EU;(EU)2015/863); WEEE (2012/19/EU)"
+  ],
+  [
+   "Protection",
+   "IP67 (IEC 60529)"
+  ],
+  [
+   "TR-UP06-B-IN",
+   "TR-JB05-A-IN+TR-UP06-C-IN"
+  ]
+ ]
+}

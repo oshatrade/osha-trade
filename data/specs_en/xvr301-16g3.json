@@ -1,0 +1,106 @@
+{
+ "doc": "XVR301-16G3",
+ "pdf": "xvr301-16g3.pdf",
+ "rows": [
+  [
+   "Model",
+   "XVR301-16G3"
+  ],
+  [
+   "IP Video Input",
+   "8-ch(up to 16-ch after analog camera conversion)"
+  ],
+  [
+   "Audio Input",
+   "1-ch, RCA"
+  ],
+  [
+   "VGA Output",
+   "1920x1080/60Hz, 1920x1080/50Hz, 1600x1200/60Hz, 1280x1024/60Hz, 1280x720/60Hz, 1024x768/60Hz"
+  ],
+  [
+   "HDMI Output",
+   "1920x1080/60Hz, 1920x1080/50Hz, 1600x1200/60Hz, 1280x1024/60Hz, 1280x720/60Hz, 1024x768/60Hz"
+  ],
+  [
+   "Audio Output",
+   "1-ch, RCA"
+  ],
+  [
+   "Synchronous",
+   "HD:8-ch"
+  ],
+  [
+   "Playback",
+   "SD:16-ch"
+  ],
+  [
+   "Two-way Audio",
+   "1-ch, RCA"
+  ],
+  [
+   "FTP/Schedule/E",
+   "Schedule snapshot is not supported"
+  ],
+  [
+   "vent Snapshot",
+   "16-ch snapshot, up to 704*576 resolution"
+  ],
+  [
+   "Remote Users",
+   "128"
+  ],
+  [
+   "Protocols",
+   "TCP/IP, P2P, UPnP, DHCP, HTTP, HTTPS, DNS, DDNS, SMTP"
+  ],
+  [
+   "Audio Bit Rate",
+   "64Kbps per channel"
+  ],
+  [
+   "SATA",
+   "1 SATA interface"
+  ],
+  [
+   "Capacity",
+   "Up to 8TB for each HDD (The maximum HDD capacity varies with environment temperature)"
+  ],
+  [
+   "VCA Detection",
+   "Ultra Motion Detection(UMD) for analog:8-ch"
+  ],
+  [
+   "VCA Search",
+   "Behavior Search"
+  ],
+  [
+   "General Alarm",
+   "Motion detection"
+  ],
+  [
+   "USB Interface",
+   "Rear panel: 2 x USB2.0"
+  ],
+  [
+   "Serial Interface",
+   "1 x RS485"
+  ],
+  [
+   "Certification",
+   "FCC"
+  ],
+  [
+   "Audio Output",
+   "Network Interface"
+  ],
+  [
+   "Video Input",
+   "RS485"
+  ],
+  [
+   "Audio Input",
+   "USB2.0"
+  ]
+ ]
+}

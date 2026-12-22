@@ -1,0 +1,134 @@
+{
+ "doc": "UAC-T112-AF28",
+ "pdf": "uac-t112-af28.pdf",
+ "rows": [
+  [
+   "Pixel",
+   "2MP"
+  ],
+  [
+   "Size",
+   "1/3\""
+  ],
+  [
+   "Lens mount",
+   "M12"
+  ],
+  [
+   "Illuminator",
+   "One IR illuminator"
+  ],
+  [
+   "Illumination distance",
+   "20m"
+  ],
+  [
+   "Lifetime",
+   "≥60,000 hours"
+  ],
+  [
+   "Exposure mode",
+   "Four modes: Global (default), BLC, HLC, DWDR"
+  ],
+  [
+   "Day/Night",
+   "Three modes: Auto (default), Day, Night"
+  ],
+  [
+   "Digital noise reduction",
+   "2D/3D"
+  ],
+  [
+   "White balance",
+   "Two modes: Auto (default), Manual"
+  ],
+  [
+   "WDR",
+   "DWDR"
+  ],
+  [
+   "Smart IR",
+   "Support"
+  ],
+  [
+   "Flip",
+   "Supports 180° horizontal flip, 180° vertical flip"
+  ],
+  [
+   "Defog",
+   "N/A"
+  ],
+  [
+   "Microphone",
+   "Built-in Mic"
+  ],
+  [
+   "Power",
+   "5.5mm power interface"
+  ],
+  [
+   "Video output",
+   "BNC, supports TVI/AHD/CVI/CVBS"
+  ],
+  [
+   "Temperature",
+   "-30°C to 60°C (-22°F to 140°F)"
+  ],
+  [
+   "Humidity",
+   "≤95% (RH, non-condensing)"
+  ],
+  [
+   "Surge protection",
+   "4kV"
+  ],
+  [
+   "Power",
+   "DC 12V (±25%), with reverse polarity protection, Max 2.2W"
+  ],
+  [
+   "Mount",
+   "Surface mount (default), optional backbox, wall mount bracket, pole mount bracket"
+  ],
+  [
+   "Dimensions",
+   "Φ118mm*96mm (diameter*height)"
+  ],
+  [
+   "Material",
+   "Plastic"
+  ],
+  [
+   "Weight",
+   "182g(0.40lb)"
+  ],
+  [
+   "OSD menu language",
+   "English, German, Spanish(Latin America), French, Italian, Japanese, Korean, Polish, Portuguese(Brazil),"
+  ],
+  [
+   "Safety",
+   "CE-LVD (EN 62368-1)"
+  ],
+  [
+   "Environment",
+   "CE-RoHS (2011/65/EU;(EU)2015/863); WEEE (2012/19/EU)"
+  ],
+  [
+   "Protection",
+   "IP67 (IEC 60529)"
+  ],
+  [
+   "TR-JB07/WM03-G-IN(TR-WM03-D-IN)+TR-UP06-IN",
+   "TR-JB03-I-IN"
+  ],
+  [
+   "TR-JB07/WM03-G-IN(TR-WM03-D-IN)+TR-UC08-C",
+   "TR-CM24-IN+TR-JB03-I-IN"
+  ],
+  [
+   "TR-WM07P-B",
+   "TR-JB07/WM03-G-IN(TR-WM03-D-IN)"
+  ]
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "doc": "NVR301-16S3",
+ "pdf": "nvr301-s3.pdf",
+ "rows": [
+  [
+   "Incoming Bandwidth",
+   "64Mbps"
+  ],
+  [
+   "Outgoing Bandwidth",
+   "48Mbps"
+  ],
+  [
+   "Remote Users",
+   "128"
+  ],
+  [
+   "Protocols",
+   "TCP/IP, P2P, UPnP, NTP, DHCP, PPPoE, HTTP, HTTPS, DNS, DDNS, SMTP, RTSP"
+  ],
+  [
+   "HDMI/VGA Output",
+   "1024x768/60Hz"
+  ],
+  [
+   "Recording Resolution",
+   "4K/5MP/4MP/3MP/1080p/960p/720p/D1/2CIF/CIF"
+  ],
+  [
+   "Audio Output",
+   "1-ch, 3.5mm"
+  ],
+  [
+   "Audio Compression",
+   "G.711A, G.711U"
+  ],
+  [
+   "Decoding format",
+   "Ultra 265/H.265/H.264"
+  ],
+  [
+   "Liveview/Playback",
+   "4K/5MP/4MP/3MP/1080p/960p/720p/D1/2CIF/CIF"
+  ],
+  [
+   "SATA",
+   "1 SATA interface"
+  ],
+  [
+   "VCA Detection by",
+   "Intrusion Detection, Cross Line Detection, Enter Area, Leave Area, Audio Detection, Ultra Motion"
+  ],
+  [
+   "Camera",
+   "Detection(UMD)"
+  ],
+  [
+   "VCA Search",
+   "Face Search, Behavior Search"
+  ],
+  [
+   "Prevention (SIP), UMD",
+   "Total 4-ch"
+  ],
+  [
+   "General Alarm",
+   "Motion, Tampering, Human Body Detection, Video Loss, Alarm Input"
+  ],
+  [
+   "Network Interface",
+   "1 RJ45 10M/100M self-adaptive Ethernet Interface"
+  ],
+  [
+   "USB Interface",
+   "Rear panel: 2 x USB2.0"
+  ],
+  [
+   "RS232",
+   "NA"
+  ],
+  [
+   "RS485",
+   "NA"
+  ],
+  [
+   "Alarm In",
+   "NA"
+  ],
+  [
+   "Alarm Out",
+   "NA"
+  ],
+  [
+   "Working Environment",
+   "-10°C ~ + 55°C (+14°F ~ +131°F), Humidity ≤ 90% RH (non-condensing)"
+  ],
+  [
+   "Dimensions (W×D×H)",
+   "260mm × 240mm × 46mm (10.2\"×9.4\"×1.8 \")"
+  ],
+  [
+   "Weight (without HDD)",
+   "≤0.98kg (2.16 lb)"
+  ],
+  [
+   "Certification",
+   "CE, FCC, UL, RoHS, WEEE"
+  ],
+  [
+   "CE",
+   "EN 55032: 2015, EN 61000-3-3: 2013, EN IEC 61000-3-2: 2019, EN 55035: 2017"
+  ],
+  [
+   "FCC",
+   "Part15 Subpart B, ANSI C63.4"
+  ],
+  [
+   "USB2.0",
+   "VGA Output"
+  ],
+  [
+   "Audio out",
+   "DC 12V"
+  ],
+  [
+   "Network",
+   "HDMI"
+  ]
+ ]
+}

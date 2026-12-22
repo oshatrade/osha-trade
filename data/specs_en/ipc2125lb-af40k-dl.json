@@ -1,0 +1,242 @@
+{
+ "doc": "IPC2125LB-AF40K-DL",
+ "pdf": "ipc2125lb-dl.pdf",
+ "rows": [
+  [
+   "Resolution",
+   "5MP"
+  ],
+  [
+   "Sensor",
+   "1/3.0\" CMOS"
+  ],
+  [
+   "Day/Night",
+   "IR-cut filter with auto switch (ICR)"
+  ],
+  [
+   "Shutter",
+   "Auto/Manual, 1 ~ 1/100000s"
+  ],
+  [
+   "Adjustment angle",
+   "Pan: 0° ~ 360°, Tilt: 0° ~ 90°, Rotate: 0° ~ 360°"
+  ],
+  [
+   "S/N",
+   ">52dB"
+  ],
+  [
+   "WDR",
+   "DWDR"
+  ],
+  [
+   "Iris Type",
+   "Fixed"
+  ],
+  [
+   "Iris",
+   "F1.6"
+  ],
+  [
+   "Illumination Distance(IR)",
+   "30m"
+  ],
+  [
+   "Wavelength",
+   "850nm"
+  ],
+  [
+   "IR On/Off Control",
+   "Auto/Manual"
+  ],
+  [
+   "Video Compression",
+   "Ultra 265; H.265; H.264; MJPEG"
+  ],
+  [
+   "H.264 code profile",
+   "Baseline profile, Main profile, High profile"
+  ],
+  [
+   "Video Bit Rate",
+   "128 Kbps~6144 Kbps"
+  ],
+  [
+   "U-code",
+   "Support"
+  ],
+  [
+   "OSD",
+   "Up to 4 OSDs"
+  ],
+  [
+   "Privacy Mask",
+   "Up to 4 areas"
+  ],
+  [
+   "ROI",
+   "Up to 8 areas"
+  ],
+  [
+   "Video stream",
+   "Dual streams"
+  ],
+  [
+   "White Balance",
+   "Auto; Outdoor; Fine Tune; Sodium Lamp; Locked; Auto2"
+  ],
+  [
+   "Digital noise reduction",
+   "2D/3D DNR"
+  ],
+  [
+   "Smart IR",
+   "Support"
+  ],
+  [
+   "Flip",
+   "Normal; Flip Vertical; Flip Horizontal; 180°; 90°Clockwise; 90°Anti-clockwise"
+  ],
+  [
+   "Dewarping",
+   "N/A"
+  ],
+  [
+   "HLC",
+   "Support"
+  ],
+  [
+   "BLC",
+   "Support"
+  ],
+  [
+   "Defog",
+   "Digital Defog"
+  ],
+  [
+   "Basic Detection",
+   "Motion detection; Tampering alarm; Audio detection"
+  ],
+  [
+   "Audio Compression",
+   "G.711U; G.711A"
+  ],
+  [
+   "Audio Bitrate",
+   "64 Kbps"
+  ],
+  [
+   "Two-way Audio",
+   "N/A"
+  ],
+  [
+   "Suppression",
+   "Support"
+  ],
+  [
+   "Sampling Rate",
+   "8KHZ"
+  ],
+  [
+   "Edge Storage",
+   "Micro SD，up to 128 GB"
+  ],
+  [
+   "Network Storage",
+   "ANR; NAS(NFS)"
+  ],
+  [
+   "Compatible Integration",
+   "ONVIF (Profile S, Profile G, Profile T); API; SDK"
+  ],
+  [
+   "User/Host",
+   "Up to 32 users, 2 user levels: administrator and common user"
+  ],
+  [
+   "Security",
+   "and digest authentication for RTSP; Digest authentication for HTTP; TLS 1.2; WSSE and"
+  ],
+  [
+   "Web Browser",
+   "Edge 79 and above; Plug-in free live view: Chrome 57.0 and above, Firefox 58.0 and"
+  ],
+  [
+   "Audio I/O",
+   "N/A"
+  ],
+  [
+   "Alarm I/O",
+   "N/A"
+  ],
+  [
+   "Serial Port",
+   "N/A"
+  ],
+  [
+   "Built-in Mic",
+   "Support"
+  ],
+  [
+   "Built-in Speaker",
+   "N/A"
+  ],
+  [
+   "WIFI",
+   "N/A"
+  ],
+  [
+   "Network",
+   "1 * RJ45 10M/100M Base-TX Ethernet"
+  ],
+  [
+   "Video Output",
+   "N/A"
+  ],
+  [
+   "Safety",
+   "CB (IEC 62368-1)"
+  ],
+  [
+   "Environment",
+   "CE-RoHS (2011/65/EU;(EU)2015/863); WEEE (2012/19/EU);"
+  ],
+  [
+   "Protection",
+   "IP67 (IEC 60529)"
+  ],
+  [
+   "Power Interface",
+   "Ø 5.5mm coaxial power plug"
+  ],
+  [
+   "Dimensions",
+   "161.4 × 66.1 × 66.3mm (6.3” × 2.6” × 2.6”)"
+  ],
+  [
+   "Weight",
+   "0.24kg (0.53lb)"
+  ],
+  [
+   "Material",
+   "Metal + Plastic"
+  ],
+  [
+   "Working Environment",
+   "-30 °C ~ 60 °C (-22 °F ~ 140 °F), Humidity: ≤95% RH (non-condensing)"
+  ],
+  [
+   "Storage Environment",
+   "-30 °C ~ 60 °C (-22 °F ~ 140 °F), Humidity: ≤95% RH (non-condensing)"
+  ],
+  [
+   "Surge protection",
+   "4KV"
+  ],
+  [
+   "Reset button",
+   "N/A"
+  ]
+ ]
+}
