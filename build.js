@@ -871,6 +871,8 @@ ${index.map((it) => `    <li data-s="${esc((it.c + ' ' + it.n + ' ' + it.e + ' '
     uniq.map((u) => `  <url><loc>${BASE}${u}</loc></url>`).join('\n') + '\n</urlset>\n', 'utf8');
   fs.writeFileSync(path.join(OUT, 'robots.txt'),
     `User-agent: *\nAllow: /\nDisallow: /cart/\nSitemap: ${BASE}/sitemap.xml\n`, 'utf8');
+  // .nojekyll: GitHub Pages must serve the tree as-is, never run it through Jekyll.
+  fs.writeFileSync(path.join(OUT, '.nojekyll'), '', 'utf8');
   // Search-engine ownership proofs. Written on every build so a deploy can never drop them.
   // Bytes must stay exact - Google and IndexNow match the file content verbatim.
   fs.writeFileSync(path.join(OUT, 'google2c8c72f405a19cb4.html'),
