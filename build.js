@@ -30,7 +30,7 @@ const HERO_BANNER = {
   },
   en: { wide: 'hero-banner-en.webp', wide2: 'hero-banner-en-2x.webp', tall: 'hero-banner-en-m.webp',
         alt: 'Osha Trade and Uniview — your supply partner for security and network solutions',
-        cta: '/en/b/uniview/', ctaLabel: 'Browse Uniview products', wa: 'Or chat with us on WhatsApp' },
+        cta: '/b/uniview/', ctaLabel: 'Browse Uniview products', wa: 'Or chat with us on WhatsApp' },
 };
 function heroBanner(lang) {
   const h = HERO_BANNER[lang] || HERO_BANNER.ar;
