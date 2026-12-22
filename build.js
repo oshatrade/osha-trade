@@ -26,11 +26,11 @@ const HERO_BANNER = {
   ar: {
     wide: 'hero-banner-ar.webp', wide2: 'hero-banner-ar-2x.webp', tall: 'hero-banner-ar-m.webp',
     alt: 'أوشا تريد ويونيفيو — شريكك في توريد حلول الأمن والشبكات: كاميرات، أجهزة التسجيل، شبكات وأنظمة أمن',
-    cta: '/b/uniview/', ctaLabel: 'تصفح منتجات يونيفيو',
+    cta: '/b/uniview/', ctaLabel: 'تصفح منتجات يونيفيو', wa: 'أو كلّمنا على واتساب',
   },
-  // en: { wide: 'hero-banner-en.webp', wide2: 'hero-banner-en-2x.webp', tall: 'hero-banner-en-m.webp',
-  //       alt: 'Osha Trade + Uniview — your supply partner for security and network solutions',
-  //       cta: '/en/b/uniview/', ctaLabel: 'Browse Uniview products' },
+  en: { wide: 'hero-banner-en.webp', wide2: 'hero-banner-en-2x.webp', tall: 'hero-banner-en-m.webp',
+        alt: 'Osha Trade and Uniview — your supply partner for security and network solutions',
+        cta: '/en/b/uniview/', ctaLabel: 'Browse Uniview products', wa: 'Or chat with us on WhatsApp' },
 };
 function heroBanner(lang) {
   const h = HERO_BANNER[lang] || HERO_BANNER.ar;
@@ -41,9 +41,9 @@ function heroBanner(lang) {
       <source media="(max-width:700px)" srcset="/assets/img/${h.tall}">
       <img src="/assets/img/${h.wide}" srcset="/assets/img/${h.wide} 1200w, /assets/img/${h.wide2} 2400w" sizes="100vw" alt="${esc(h.alt)}" width="2400" height="1350" decoding="async" fetchpriority="high">
     </picture>
-    <a class="hero-banner-cta" href="${h.cta}" aria-label="${esc(h.ctaLabel)}"><span class="sr-only">${esc(h.ctaLabel)}</span></a>
+    <a class="hero-banner-cta hero-banner-cta--${lang}" href="${h.cta}" aria-label="${esc(h.ctaLabel)}"><span class="sr-only">${esc(h.ctaLabel)}</span></a>
   </div>
-  <div class="wrap hero-foot"><a class="btn btn-ghost btn-sm" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">أو كلّمنا على واتساب</a></div>
+  <div class="wrap hero-foot"><a class="btn btn-ghost btn-sm" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">${h.wa}</a></div>
 </section>`;
 }
 
