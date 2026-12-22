@@ -521,7 +521,7 @@ footer .muted{color:#8E8B84}
 
 /* phone breadcrumb: drop the first two steps so the last crumb (the model) is on screen */
 @media (max-width:820px){
-  .crumbs .c0,.crumbs .c1{display:none}
+  .crumbs .c0,.crumbs .c1,.crumbs .sep.c2{display:none}
   .crumbs{justify-content:flex-start}
 }
 
