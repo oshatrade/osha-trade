@@ -837,3 +837,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 /* the English wordmark is a wide SVG (2400x226): cap its width so the header row keeps its shape */
 .site-head .brandmark img{max-width:172px;object-fit:contain}
 @media (max-width:700px){ .site-head .brandmark img{max-width:126px;height:24px} }
+
+/* English footer bottom line: two spans, kept apart */
+.foot-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px;margin-top:22px;padding-top:16px;
+  border-top:1px solid rgba(244,242,236,.14);font-size:12.5px;color:rgba(244,242,236,.62)}
