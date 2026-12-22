@@ -2793,7 +2793,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "zkteco-lx15.webp",
+    "zkteco-lx15-2.webp"
+   ],
    "brand": "zkteco",
    "category": "time-attendance",
    "model": "LX15",
@@ -3363,7 +3366,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "zkteco-mb20-vl.webp",
+    "zkteco-mb20-vl-2.webp"
+   ],
    "brand": "zkteco",
    "category": "access-control",
    "model": "MB20-VL ID",
