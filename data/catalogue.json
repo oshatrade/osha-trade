@@ -4404,8 +4404,8 @@
      "value": "كارت واي فاي USB بهوائي قابل للفك"
     },
     {
-     "label_ar": "الشبكة",
-     "label_en": "Network",
+     "label_ar": "الواجهة",
+     "label_en": "Interface",
      "value": "USB 2.0"
     },
     {
@@ -4414,9 +4414,9 @@
      "value": "هوائي خارجي متعدد الاتجاهات 4dBi (RP-SMA) — قابل للفك"
     },
     {
-     "label_ar": "النطاق الترددي",
-     "label_en": "Frequency band",
-     "value": "2.400 إلى 2.4835 جيجاهرتز — IEEE 802.11n/g/b"
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "IEEE 802.11n/g/b — نطاق 2.400 إلى 2.4835 جيجاهرتز"
     },
     {
      "label_ar": "معدل النقل",
@@ -4490,8 +4490,8 @@
      "value": "كارت واي فاي USB صغير (Nano)"
     },
     {
-     "label_ar": "الشبكة",
-     "label_en": "Network",
+     "label_ar": "الواجهة",
+     "label_en": "Interface",
      "value": "USB 2.0"
     },
     {
@@ -4500,9 +4500,9 @@
      "value": "هوائي داخلي"
     },
     {
-     "label_ar": "النطاق الترددي",
-     "label_en": "Frequency band",
-     "value": "2.400 إلى 2.4835 جيجاهرتز — IEEE 802.11b/g/n"
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "IEEE 802.11b/g/n — نطاق 2.400 إلى 2.4835 جيجاهرتز"
     },
     {
      "label_ar": "معدل النقل",
@@ -5339,9 +5339,19 @@
      "value": "10/100/1000 ميجا نصف مزدوج — 20/200/2000 ميجا كامل مزدوج"
     },
     {
+     "label_ar": "الذاكرة المؤقتة",
+     "label_en": "Buffer memory",
+     "value": "512 كيلوبت"
+    },
+    {
+     "label_ar": "حجم الإطار",
+     "label_en": "Jumbo frame",
+     "value": "9 KB"
+    },
+    {
      "label_ar": "السعة",
      "label_en": "Capacity",
-     "value": "ذاكرة مؤقتة 512 كيلوبت — Jumbo Frame 9 KB — توصيل Store and Forward"
+     "value": "توصيل Store and Forward"
     },
     {
      "label_ar": "الطاقة",
@@ -5506,9 +5516,14 @@
      "value": "7 منافذ PoE+ (Ports 1-7) — متوافق 802.3af/at — ميزانية طاقة 65 وات"
     },
     {
+     "label_ar": "سعة التبديل",
+     "label_en": "Switching capacity",
+     "value": "16 جيجابت"
+    },
+    {
      "label_ar": "معدل البيانات",
      "label_en": "Bandwidth",
-     "value": "سعة تبديل 16 جيجابت — 10/100/1000 ميجا نصف مزدوج و20/200/2000 كامل مزدوج"
+     "value": "10/100/1000 ميجا نصف مزدوج و20/200/2000 كامل مزدوج"
     },
     {
      "label_ar": "السعة",
@@ -5587,8 +5602,8 @@
      "value": "IEEE 802.11n / 802.11g / 802.11b — نطاق 2.400 إلى 2.4835 جيجاهرتز"
     },
     {
-     "label_ar": "سرعات الواي فاي",
-     "label_en": "WiFi speeds",
+     "label_ar": "معدل النقل",
+     "label_en": "Transfer rate",
      "value": "حتى 150 ميجا (11n) — 54 ميجا (11g) — 11 ميجا (11b)"
     },
     {
@@ -5602,8 +5617,8 @@
      "value": "هوائي داخلي"
     },
     {
-     "label_ar": "تشفير الشبكة",
-     "label_en": "Wireless security",
+     "label_ar": "التشفير",
+     "label_en": "Encryption",
      "value": "WEP — WPA/WPA2 — WPA-PSK/WPA2-PSK"
     },
     {
