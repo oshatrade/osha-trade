@@ -6,7 +6,7 @@ const path = require('path');
 
 const ROOT = __dirname;
 const OUT = path.join(ROOT, 'dist');
-const DATA = process.argv[2] || path.join(ROOT, 'data', 'catalogue.csv');
+const DATA = process.argv[2] || path.join(ROOT, 'data', 'catalogue.json');
 const BASE = process.env.SITE_URL || 'https://osha-trade.pages.dev';
 
 const PHONE_LOCAL = '01015777945';
@@ -25,10 +25,15 @@ const BRANDS = {
     tag: 'أجهزة الحضور والانصراف والتحكم في الدخول',
     desc: 'أجهزة بصمة ووجه للحضور والانصراف والتحكم في دخول الأبواب: موديلات USB بسيطة، وموديلات شبكة TCP/IP، وأجهزة بشاشة وكاميرا.',
   },
-  tapo: {
-    en: 'Tapo', ar: 'تاپو',
-    tag: 'كاميرات منزلية — الكتالوج قيد الإضافة',
-    desc: 'موديلات Tapo بتتضاف على الكتالوج. لو محتاج موديل معيّن، ابعتهولنا على واتساب ونقولك المتاح والسعر.',
+  tplink: {
+    en: 'TP-Link', ar: 'تي بي لينك',
+    tag: 'كاميرات Tapo، راوترات، مقويات شبكة، سويتشات، وكروت شبكة',
+    desc: 'خط TP-Link الكامل: كاميرات Tapo المنزلية، راوترات ADSL والراوترات اللاسلكية، مقويات الشبكة، سويتشات PoE وعادية، وكروت ومحولات الشبكة.',
+  },
+  mercusys: {
+    en: 'Mercusys', ar: 'ميركوسيس',
+    tag: 'كاميرات، سويتشات، مقويات، ومحولات شبكة',
+    desc: 'خط Mercusys: كاميرات مراقبة، سويتشات، مقويات شبكة، ومحولات — نفس مجموعة TP-Link باقتصادي.',
   },
 };
 
@@ -36,10 +41,18 @@ const CATS = {
   'uniview|ip-cameras': ['كاميرات IP', 'كاميرات شبكة بدقة 5 ميجابكسل، PoE، تسجيل على كارت ميموري أو على الـNVR.'],
   'uniview|hd-cameras': ['كاميرات HD أنالوج', 'كاميرات توريت وبوليت بخرج BNC تدعم TVI / AHD / CVI / CVBS — تتوصل على مسجلات XVR.'],
   'uniview|nvr': ['مسجلات NVR', 'مسجلات شبكة لتسجيل كاميرات IP — من 4 قنوات لحد 32 قناة.'],
-  'uniview|dvr': ['مسجلات DVR', 'مسجلات هجينة تجمع الكاميرات الأنالوج وكاميرات IP على جهاز واحد.'],
+  'uniview|xvr': ['مسجلات XVR', 'مسجلات هجينة تجمع الكاميرات الأنالوج وكاميرات IP على جهاز واحد.'],
   'zkteco|time-attendance': ['الحضور والانصراف', 'أجهزة بصمة لتسجيل حضور الموظفين وتقارير الرواتب.'],
   'zkteco|access-control': ['بصمة ووجه للتحكم في الدخول', 'أجهزة تحكم في دخول الأبواب بالوجه والبصمة والكارت.'],
-  'tapo|home-cameras': ['كاميرات منزلية', 'موديلات Tapo المنزلية — الكتالوج قيد الإضافة.'],
+  'tplink|tapo-cameras': ['كاميرات Tapo', 'كاميرات مراقبة منزلية من Tapo — Wi-Fi، رؤية ليلية، وكشف حركة.'],
+  'tplink|routers': ['راوترات', 'راوترات لاسلكية وراوترات ADSL/VDSL.'],
+  'tplink|extenders': ['مقويات الشبكة', 'مقويات Wi-Fi لتوسيع التغطية في المنزل أو المكتب.'],
+  'tplink|switches': ['سويتشات', 'سويتشات شبكة عادية وسويتشات PoE لتغذية الكاميرات.'],
+  'tplink|adapters': ['كروت ومحولات شبكة', 'كروت Wi-Fi USB ومحولات شبكة.'],
+  'mercusys|cameras': ['كاميرات', 'كاميرات مراقبة Mercusys.'],
+  'mercusys|switches': ['سويتشات', 'سويتشات شبكة Mercusys.'],
+  'mercusys|extenders': ['مقويات', 'مقويات شبكة Mercusys.'],
+  'mercusys|adapters': ['محولات', 'محولات شبكة Mercusys.'],
 };
 
 const esc = (s) => String(s == null ? '' : s)
@@ -74,20 +87,17 @@ function parseCSV(text) {
 }
 
 function readRows(file) {
-  const rows = parseCSV(fs.readFileSync(file, 'utf8'));
-  const out = [];
-  for (const r of rows) {
-    const vis = (r.visible || '').toLowerCase();
-    if (vis === 'false' || vis === '0' || vis === 'no' || vis === 'لا' || vis === '') continue;
-    const specs = (r.specs || '').split('||').map((p) => p.split('::')).filter((p) => p.length >= 2 && p[0].trim() && p[1].trim())
-      .map((p) => [p[0].trim(), p.slice(1).join('::').trim()]);
-    const quick = (r.quick || '').split('|').map((s) => s.trim()).filter(Boolean);
-    out.push({
-      brand: r.brand || '', brand_ar: r.brand_ar || '', cat: r.category || '', cat_ar: r.category_ar || '',
-      model: r.model || '', name: r.name_ar || '', quick, specs,
-      image: r.image || '', sort: parseInt(r.sort || '0', 10) || 0,
-    });
-  }
+  const doc = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const brandAr = {}; doc.brands.forEach((b) => { brandAr[b.id] = b.name_ar; });
+  const catAr = {}; doc.categories.forEach((c) => { catAr[c.id] = c.name_ar; });
+  const out = doc.models.filter((m) => m.visible !== false).map((m) => ({
+    brand: m.brand, brand_ar: brandAr[m.brand] || m.brand,
+    cat: m.category, cat_ar: catAr[m.category] || m.category,
+    model: m.model, name: m.name_ar || m.model,
+    quick: (m.quick || []).map((q) => q.ar || q.en || '').filter(Boolean),
+    specs: (m.specs || []).filter((x) => x.label_ar && x.value).map((x) => [x.label_ar, x.value]),
+    image: m.image || '', sort: m.sort || 0,
+  }));
   out.sort((a, b) => (a.brand < b.brand ? -1 : a.brand > b.brand ? 1 : 0) || a.sort - b.sort || (a.model < b.model ? -1 : 1));
   return out;
 }

@@ -1,0 +1,2089 @@
+{
+ "brands": [
+  {
+   "id": "uniview",
+   "name_en": "Uniview",
+   "name_ar": "يونيفيو",
+   "tag_en": "IP cameras, HD analog cameras, NVR and XVR recorders",
+   "tag_ar": "كاميرات IP وكاميرات HD أنالوج ومسجلات NVR وXVR",
+   "desc_en": "The full Uniview line: 5MP IP cameras, analog turret and bullet cameras with TVI/AHD/CVI/CVBS output, and NVR/XVR recorders from 4 to 32 channels.",
+   "desc_ar": "خط يونيفيو الكامل: كاميرات IP بدقة 5 ميجابكسل، كاميرات توريت وبوليت أنالوج بخرج TVI/AHD/CVI/CVBS، ومسجلات NVR وXVR من 4 قنوات لحد 32 قناة."
+  },
+  {
+   "id": "zkteco",
+   "name_en": "ZKTeco",
+   "name_ar": "زد كي تيكو",
+   "tag_en": "Time attendance and access control terminals",
+   "tag_ar": "أجهزة الحضور والانصراف والتحكم في الدخول",
+   "desc_en": "Fingerprint and face terminals for attendance, payroll hours and door access: USB models, TCP/IP network models, and devices with a screen and camera.",
+   "desc_ar": "أجهزة بصمة ووجه للحضور والانصراف وحساب ساعات العمل والتحكم في دخول الأبواب: موديلات USB، وموديلات شبكة TCP/IP، وأجهزة بشاشة وكاميرا."
+  },
+  {
+   "id": "tplink",
+   "name_en": "TP-Link",
+   "name_ar": "تي بي لينك",
+   "tag_en": "Tapo cameras, routers, range extenders, switches, adapters",
+   "tag_ar": "كاميرات Tapo، راوترات، مقويات شبكة، سويتشات، وكروت شبكة",
+   "desc_en": "The full TP-Link line: Tapo home cameras, wireless and ADSL routers, range extenders, PoE and unmanaged switches, and network adapters.",
+   "desc_ar": "خط TP-Link الكامل: كاميرات Tapo المنزلية، راوترات لاسلكية وADSL، مقويات شبكة، سويتشات PoE وعادية، وكروت ومحولات شبكة."
+  },
+  {
+   "id": "mercusys",
+   "name_en": "Mercusys",
+   "name_ar": "ميركوسيس",
+   "tag_en": "Cameras, switches, extenders and adapters",
+   "tag_ar": "كاميرات، سويتشات، مقويات، ومحولات شبكة",
+   "desc_en": "The Mercusys line: surveillance cameras, switches, range extenders and adapters, the economical side of the same group as TP-Link.",
+   "desc_ar": "خط ميركوسيس: كاميرات مراقبة، سويتشات، مقويات شبكة، ومحولات، الجانب الاقتصادي من نفس مجموعة TP-Link."
+  }
+ ],
+ "categories": [
+  {
+   "id": "ip-cameras",
+   "brand": "uniview",
+   "name_ar": "كاميرات IP",
+   "name_en": "IP Cameras",
+   "desc_ar": "كاميرات شبكة بدقة 5 ميجابكسل، PoE، تسجيل على كارت ميموري أو على الـNVR.",
+   "desc_en": "Network cameras at 5MP with PoE, recording to a memory card or to the NVR."
+  },
+  {
+   "id": "hd-cameras",
+   "brand": "uniview",
+   "name_ar": "كاميرات HD أنالوج",
+   "name_en": "HD Analog Cameras",
+   "desc_ar": "كاميرات توريت وبوليت بخرج BNC تدعم TVI / AHD / CVI / CVBS وتتوصل على مسجلات XVR.",
+   "desc_en": "Turret and bullet cameras with BNC output supporting TVI / AHD / CVI / CVBS, wired to XVR recorders."
+  },
+  {
+   "id": "nvr",
+   "brand": "uniview",
+   "name_ar": "مسجلات NVR",
+   "name_en": "NVR Recorders",
+   "desc_ar": "مسجلات شبكة لتسجيل كاميرات IP — من 4 قنوات لحد 32 قناة.",
+   "desc_en": "Network recorders for IP cameras, from 4 channels up to 32."
+  },
+  {
+   "id": "xvr",
+   "brand": "uniview",
+   "name_ar": "مسجلات XVR",
+   "name_en": "XVR Recorders",
+   "desc_ar": "مسجلات هجينة تجمع الكاميرات الأنالوج وكاميرات IP على جهاز واحد.",
+   "desc_en": "Hybrid recorders that take analog cameras and IP cameras on one box."
+  },
+  {
+   "id": "time-attendance",
+   "brand": "zkteco",
+   "name_ar": "الحضور والانصراف",
+   "name_en": "Time Attendance",
+   "desc_ar": "أجهزة بصمة لتسجيل حضور الموظفين وساعات العمل.",
+   "desc_en": "Fingerprint terminals that log staff attendance and working hours."
+  },
+  {
+   "id": "access-control",
+   "brand": "zkteco",
+   "name_ar": "تحكم في الدخول",
+   "name_en": "Access Control",
+   "desc_ar": "أجهزة تحكم في دخول الأبواب بالوجه والبصمة والكارت.",
+   "desc_en": "Door access terminals using face, fingerprint and card."
+  },
+  {
+   "id": "tapo-cameras",
+   "brand": "tplink",
+   "name_ar": "كاميرات Tapo",
+   "name_en": "Tapo Cameras",
+   "desc_ar": "كاميرات مراقبة منزلية من Tapo — Wi-Fi، رؤية ليلية، وكشف حركة.",
+   "desc_en": "Tapo home cameras with Wi-Fi, night vision and motion detection."
+  },
+  {
+   "id": "routers",
+   "brand": "tplink",
+   "name_ar": "راوترات",
+   "name_en": "Routers",
+   "desc_ar": "راوترات لاسلكية وراوترات ADSL/VDSL.",
+   "desc_en": "Wireless routers and ADSL/VDSL routers."
+  },
+  {
+   "id": "extenders",
+   "brand": "tplink",
+   "name_ar": "مقويات الشبكة",
+   "name_en": "Range Extenders",
+   "desc_ar": "مقويات Wi-Fi لتوسيع التغطية في المنزل أو المكتب.",
+   "desc_en": "Wi-Fi range extenders that widen coverage at home or in the office."
+  },
+  {
+   "id": "switches",
+   "brand": "tplink",
+   "name_ar": "سويتشات",
+   "name_en": "Switches",
+   "desc_ar": "سويتشات شبكة عادية وسويتشات PoE لتغذية الكاميرات.",
+   "desc_en": "Unmanaged switches and PoE switches that power the cameras."
+  },
+  {
+   "id": "adapters",
+   "brand": "tplink",
+   "name_ar": "كروت ومحولات شبكة",
+   "name_en": "Adapters",
+   "desc_ar": "كروت Wi-Fi USB ومحولات شبكة.",
+   "desc_en": "USB Wi-Fi adapters and network adapters."
+  },
+  {
+   "id": "m-cameras",
+   "brand": "mercusys",
+   "name_ar": "كاميرات",
+   "name_en": "Cameras",
+   "desc_ar": "كاميرات مراقبة Mercusys.",
+   "desc_en": "Mercusys surveillance cameras."
+  },
+  {
+   "id": "m-switches",
+   "brand": "mercusys",
+   "name_ar": "سويتشات",
+   "name_en": "Switches",
+   "desc_ar": "سويتشات شبكة Mercusys.",
+   "desc_en": "Mercusys network switches."
+  },
+  {
+   "id": "m-extenders",
+   "brand": "mercusys",
+   "name_ar": "مقويات",
+   "name_en": "Extenders",
+   "desc_ar": "مقويات شبكة Mercusys.",
+   "desc_en": "Mercusys range extenders."
+  },
+  {
+   "id": "m-adapters",
+   "brand": "mercusys",
+   "name_ar": "محولات",
+   "name_en": "Adapters",
+   "desc_ar": "محولات شبكة Mercusys.",
+   "desc_en": "Mercusys adapters."
+  }
+ ],
+ "models": [
+  {
+   "quick": [
+    {
+     "ar": "5 ميجا",
+     "en": "5MP"
+    },
+    {
+     "ar": "4.0 مم F1.0",
+     "en": "4.0mm F1.0"
+    },
+    {
+     "ar": "إضاءة 30 م",
+     "en": "30m light"
+    },
+    {
+     "ar": "PoE",
+     "en": "PoE"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا IP بوليت ثابتة (Fixed Bullet)"
+    },
+    {
+     "label_ar": "أقصى دقة",
+     "label_en": "Max resolution",
+     "value": "5 ميجابكسل (2880×1620) حتى 25 إطار/ث"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/1.8 بوصة CMOS تقدمي"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4.0 مم — فتحة F1.0 — ضبط ثابت"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "89.4° أفقي / 48.2° رأسي / 94.7° قطري"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "ضوء أبيض دافئ حتى 30 متر"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "Ultra 265 / H.265 / H.264 / MJPEG"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون مدمج"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "كارت ميموري حتى 256 جيجا"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V أو PoE (802.3af) — أقصى استهلاك 2.8 وات"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP67 — تحمل صدمات 4KV"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "206 × 73 × 73 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "0.48 كجم"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "ip-cameras",
+   "model": "IPC2315LE-ADF40KM-WP",
+   "name_ar": "كاميرا IP بوليت 5 ميجا — ColorHunter",
+   "name_en": "5MP ColorHunter Fixed Bullet IP Camera",
+   "image": "ipc2315le.webp",
+   "sort": 10
+  },
+  {
+   "quick": [
+    {
+     "ar": "5 ميجا",
+     "en": "5MP"
+    },
+    {
+     "ar": "4.0 مم F2.0",
+     "en": "4.0mm F2.0"
+    },
+    {
+     "ar": "IR 30 م",
+     "en": "IR 30m"
+    },
+    {
+     "ar": "IP67",
+     "en": "IP67"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا IP بوليت ثابتة (Fixed Bullet)"
+    },
+    {
+     "label_ar": "أقصى دقة",
+     "label_en": "Max resolution",
+     "value": "5 ميجابكسل (2592×1944) حتى 20 إطار/ث"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3.0 بوصة CMOS"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4.0 مم — فتحة F2.0 — ضبط ثابت"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "73.4° أفقي / 40.4° رأسي / 79.5° قطري"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء حتى 30 متر (850 نانومتر)"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "Ultra 265 / H.265 / H.264"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون مدمج"
+    },
+    {
+     "label_ar": "الذكاء",
+     "label_en": "Analytics",
+     "value": "كشف جسم الإنسان 2.0"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V أو PoE (802.3af) — أقصى استهلاك 3.9 وات"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP67 — تحمل صدمات 4KV"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "157.5 × 62.5 × 62.7 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "0.19 كجم"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "ip-cameras",
+   "model": "IPC2125LB-AF40K-A2",
+   "name_ar": "كاميرا IP بوليت 5 ميجا — IR",
+   "name_en": "5MP Fixed IR Bullet Network Camera",
+   "image": "ipc2125lb.webp",
+   "sort": 20
+  },
+  {
+   "quick": [
+    {
+     "ar": "5 ميجا",
+     "en": "5MP"
+    },
+    {
+     "ar": "4.0 مم",
+     "en": "4.0mm"
+    },
+    {
+     "ar": "IR + إضاءة دافئة 30 م",
+     "en": "IR + warm 30m"
+    },
+    {
+     "ar": "IP67",
+     "en": "IP67"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا IP بوليت ثابتة بإضاءة مزدوجة (IR + ضوء دافئ)"
+    },
+    {
+     "label_ar": "أقصى دقة",
+     "label_en": "Max resolution",
+     "value": "5 ميجابكسل (2880×1620)"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3.0 بوصة CMOS"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4.0 مم — ضبط ثابت"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء حتى 30 متر + ضوء دافئ حتى 30 متر"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون مدمج"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "أقصى استهلاك 2.8 وات"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP67 (IEC 60529)"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "161.4 × 66.1 × 66.3 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "0.24 كجم"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "ip-cameras",
+   "model": "IPC2125LB-AF40K-DL",
+   "name_ar": "كاميرا IP بوليت 5 ميجا — إضاءة مزدوجة",
+   "name_en": "5MP Fixed Dual-light Bullet Network Camera",
+   "image": "ipc2125lb-af40k-dl.webp",
+   "sort": 30
+  },
+  {
+   "quick": [
+    {
+     "ar": "5 ميجا",
+     "en": "5MP"
+    },
+    {
+     "ar": "TVI/AHD/CVI/CVBS",
+     "en": "TVI/AHD/CVI/CVBS"
+    },
+    {
+     "ar": "IR 20 م",
+     "en": "IR 20m"
+    },
+    {
+     "ar": "IP67",
+     "en": "IP67"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا توريت أنالوج (Dolphin Series)"
+    },
+    {
+     "label_ar": "الدقة",
+     "label_en": "Resolution",
+     "value": "5 ميجابكسل (2880×1620) حتى 25 إطار/ث"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/2.7 بوصة CMOS"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "2.8 مم — فتحة F2.0 — قاعدة M12"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "102.2° أفقي / 53.9° رأسي / 124.8° قطري"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء حتى 20 متر"
+    },
+    {
+     "label_ar": "الخرج",
+     "label_en": "Video output",
+     "value": "BNC — يدعم TVI / AHD / CVI / CVBS"
+    },
+    {
+     "label_ar": "قائمة OSD",
+     "label_en": "OSD",
+     "value": "11 لغة"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP67"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V — أقصى استهلاك 3.6 وات"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "قطر 118 مم × 96 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "182 جرام"
+    },
+    {
+     "label_ar": "التثبيت",
+     "label_en": "Mount",
+     "value": "سقف (افتراضي) — حامل حائط أو عمود اختياري"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "hd-cameras",
+   "model": "UAC-T115-F28",
+   "name_ar": "كاميرا HD توريت 5 ميجا (أنالوج)",
+   "name_en": "5MP Fixed IR Turret Analog Camera",
+   "image": "uac-t115-f28.webp",
+   "sort": 40
+  },
+  {
+   "quick": [
+    {
+     "ar": "2 ميجا",
+     "en": "2MP"
+    },
+    {
+     "ar": "2.8 مم",
+     "en": "2.8mm"
+    },
+    {
+     "ar": "IR 20 م",
+     "en": "IR 20m"
+    },
+    {
+     "ar": "IP67",
+     "en": "IP67"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا توريت أنالوج ثابتة"
+    },
+    {
+     "label_ar": "الدقة",
+     "label_en": "Resolution",
+     "value": "2 ميجابكسل — 1080P (1920×1080) و720P (1280×720)"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3 بوصة CMOS — 0.02 لوكس (F2.0) / 0 لوكس مع IR"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "2.8 مم — قاعدة M12"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "90.5° أفقي / 49.6° رأسي / 109.5° قطري"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء حتى 20 متر — عمر الإضاءة 60,000 ساعة"
+    },
+    {
+     "label_ar": "الخرج",
+     "label_en": "Video output",
+     "value": "BNC — يدعم TVI / AHD / CVI / CVBS"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "WDR رقمي (DWDR) — تقليل تشويش 2D — Smart IR"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V ±25% — أقصى استهلاك 2.88 وات"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP67 — تحمل صدمات 4KV"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "قطر 118 مم × 96 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "182 جرام"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "hd-cameras",
+   "model": "UAC-T112-F28-X",
+   "name_ar": "كاميرا HD توريت 2 ميجا (أنالوج)",
+   "name_en": "2MP Fixed IR Turret Analog Camera",
+   "image": "uac-t112-f28-x.webp",
+   "sort": 50
+  },
+  {
+   "quick": [
+    {
+     "ar": "2 ميجا",
+     "en": "2MP"
+    },
+    {
+     "ar": "2.8 مم",
+     "en": "2.8mm"
+    },
+    {
+     "ar": "ميكروفون مدمج",
+     "en": "Built-in mic"
+    },
+    {
+     "ar": "IP67",
+     "en": "IP67"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا توريت أنالوج ثابتة بميكروفون مدمج"
+    },
+    {
+     "label_ar": "الدقة",
+     "label_en": "Resolution",
+     "value": "2 ميجابكسل — 1080P (1920×1080) و720P (1280×720)"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3 بوصة CMOS — 0.02 لوكس (F2.0) / 0 لوكس مع IR"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "2.8 مم — قاعدة M12"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "90.5° أفقي / 49.6° رأسي / 109.5° قطري"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء حتى 20 متر"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون مدمج — صوت على الكابل المحوري"
+    },
+    {
+     "label_ar": "الخرج",
+     "label_en": "Video output",
+     "value": "BNC — يدعم TVI / AHD / CVI / CVBS"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V ±25% — أقصى استهلاك 2.2 وات"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP67"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "قطر 118 مم × 96 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "182 جرام"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "hd-cameras",
+   "model": "UAC-T112-AF28",
+   "name_ar": "كاميرا HD توريت 2 ميجا — صوت (أنالوج)",
+   "name_en": "2MP Fixed IR Turret Analog Camera with Audio",
+   "image": "uac-t112-af28.webp",
+   "sort": 60
+  },
+  {
+   "quick": [
+    {
+     "ar": "2 ميجا",
+     "en": "2MP"
+    },
+    {
+     "ar": "4.0 مم",
+     "en": "4.0mm"
+    },
+    {
+     "ar": "ميكروفون مدمج",
+     "en": "Built-in mic"
+    },
+    {
+     "ar": "IP67",
+     "en": "IP67"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا بوليت أنالوج ثابتة بميكروفون مدمج"
+    },
+    {
+     "label_ar": "الدقة",
+     "label_en": "Resolution",
+     "value": "2 ميجابكسل — 1080P (1920×1080) و720P (1280×720)"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3 بوصة CMOS — 0.02 لوكس (F2.0) / 0 لوكس مع IR"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4.0 مم — قاعدة M12"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "80.2° أفقي / 40.7° رأسي / 90.5° قطري"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء حتى 20 متر"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون مدمج — صوت على الكابل المحوري"
+    },
+    {
+     "label_ar": "الخرج",
+     "label_en": "Video output",
+     "value": "BNC — يدعم TVI / AHD / CVI / CVBS"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V ±25% — أقصى استهلاك 2.2 وات"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP67"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "142 × 63 × 65 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "135 جرام"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "hd-cameras",
+   "model": "UAC-B112-AF40",
+   "name_ar": "كاميرا HD بوليت 2 ميجا — صوت (أنالوج)",
+   "name_en": "2MP Fixed IR Bullet Analog Camera with Audio",
+   "image": "uac-b112-af40.webp",
+   "sort": 70
+  },
+  {
+   "quick": [
+    {
+     "ar": "2 ميجا",
+     "en": "2MP"
+    },
+    {
+     "ar": "4.0 مم",
+     "en": "4.0mm"
+    },
+    {
+     "ar": "IR 20 م",
+     "en": "IR 20m"
+    },
+    {
+     "ar": "IP67",
+     "en": "IP67"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا بوليت أنالوج ثابتة"
+    },
+    {
+     "label_ar": "الدقة",
+     "label_en": "Resolution",
+     "value": "2 ميجابكسل — 1080P (1920×1080) و720P (1280×720)"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3 بوصة CMOS — 0.02 لوكس (F2.0) / 0 لوكس مع IR"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4.0 مم — قاعدة M12"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "80.2° أفقي / 40.7° رأسي / 90.5° قطري"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء حتى 20 متر"
+    },
+    {
+     "label_ar": "الخرج",
+     "label_en": "Video output",
+     "value": "BNC — يدعم TVI / AHD / CVI / CVBS"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V ±25% — أقصى استهلاك 2.88 وات"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP67"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "142 × 63 × 65 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "135 جرام"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "hd-cameras",
+   "model": "UAC-B112-F40-X",
+   "name_ar": "كاميرا HD بوليت 2 ميجا (أنالوج)",
+   "name_en": "2MP Fixed IR Bullet Analog Camera",
+   "image": "uac-b112-f40-x.webp",
+   "sort": 80
+  },
+  {
+   "quick": [
+    {
+     "ar": "2 ميجا",
+     "en": "2MP"
+    },
+    {
+     "ar": "4.0 مم",
+     "en": "4.0mm"
+    },
+    {
+     "ar": "إضاءة بيضاء 20 م",
+     "en": "White 20m"
+    },
+    {
+     "ar": "ألوان 24/7",
+     "en": "24/7 color"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا بوليت أنالوج بإضاءة بيضاء — صور ملونة ليلاً"
+    },
+    {
+     "label_ar": "الدقة",
+     "label_en": "Resolution",
+     "value": "2 ميجابكسل — 1080P (1920×1080) و720P (1280×720)"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3 بوصة CMOS — 0.02 لوكس (F2.0) / 0 لوكس مع الإضاءة البيضاء"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4.0 مم — قاعدة M12"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "82.5° أفقي / 42.1° رأسي / 98.6° قطري"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "إضاءة بيضاء حتى 20 متر — صور ملونة 24/7"
+    },
+    {
+     "label_ar": "الخرج",
+     "label_en": "Video output",
+     "value": "BNC — يدعم TVI / AHD / CVI / CVBS"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V ±25% — أقصى استهلاك 2.4 وات"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP67"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "142 × 63 × 65 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "145 جرام"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "hd-cameras",
+   "model": "UAC-B112-F40-W-X",
+   "name_ar": "كاميرا HD بوليت 2 ميجا — إضاءة بيضاء (أنالوج)",
+   "name_en": "2MP Fixed White-light Bullet Analog Camera",
+   "image": "uac-b112-f40-w-x.webp",
+   "sort": 90
+  },
+  {
+   "quick": [
+    {
+     "ar": "5 ميجا",
+     "en": "5MP"
+    },
+    {
+     "ar": "4.0 مم",
+     "en": "4.0mm"
+    },
+    {
+     "ar": "IR 20 م",
+     "en": "IR 20m"
+    },
+    {
+     "ar": "IP67",
+     "en": "IP67"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا بوليت أنالوج ثابتة"
+    },
+    {
+     "label_ar": "الدقة",
+     "label_en": "Resolution",
+     "value": "5 ميجابكسل — 2880×1620 حتى 25 إطار/ث، و4MP و1080P"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/2.7 بوصة CMOS — 0.02 لوكس (F2.0) / 0 لوكس مع IR"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4.0 مم — قاعدة M12"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "82.9° أفقي / 46.1° رأسي / 100.0° قطري"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء حتى 20 متر"
+    },
+    {
+     "label_ar": "الخرج",
+     "label_en": "Video output",
+     "value": "BNC — يدعم TVI / AHD / CVI / CVBS"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V ±25% — أقصى استهلاك 3.6 وات"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP67"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "142 × 63 × 65 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "135 جرام"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "hd-cameras",
+   "model": "UAC-B115-F40",
+   "name_ar": "كاميرا HD بوليت 5 ميجا (أنالوج)",
+   "name_en": "5MP Fixed IR Bullet Analog Camera",
+   "image": "uac-b115-f40.webp",
+   "sort": 100
+  },
+  {
+   "quick": [
+    {
+     "ar": "5 ميجا",
+     "en": "5MP"
+    },
+    {
+     "ar": "4.0 مم",
+     "en": "4.0mm"
+    },
+    {
+     "ar": "إضاءة بيضاء 20 م",
+     "en": "White 20m"
+    },
+    {
+     "ar": "ألوان 24/7",
+     "en": "24/7 color"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا بوليت أنالوج بإضاءة بيضاء — صور ملونة ليلاً"
+    },
+    {
+     "label_ar": "الدقة",
+     "label_en": "Resolution",
+     "value": "5 ميجابكسل — 2880×1620، و4MP و1080P"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/2.7 بوصة CMOS — 0.02 لوكس (F2.0) / 0 لوكس مع الإضاءة البيضاء"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4.0 مم — قاعدة M12"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "90.0° أفقي / 48.0° رأسي / 109.1° قطري"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "إضاءة بيضاء حتى 20 متر — صور ملونة 24/7"
+    },
+    {
+     "label_ar": "الخرج",
+     "label_en": "Video output",
+     "value": "BNC — يدعم TVI / AHD / CVI / CVBS"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V ±25% — أقصى استهلاك 2.4 وات"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP67"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "142 × 63 × 65 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "145 جرام"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "hd-cameras",
+   "model": "UAC-B115-F40-W",
+   "name_ar": "كاميرا HD بوليت 5 ميجا — إضاءة بيضاء (أنالوج)",
+   "name_en": "5MP Fixed White-light Bullet Analog Camera",
+   "image": "uac-b115-f40-w.webp",
+   "sort": 110
+  },
+  {
+   "quick": [
+    {
+     "ar": "5 ميجا",
+     "en": "5MP"
+    },
+    {
+     "ar": "2.8 مم",
+     "en": "2.8mm"
+    },
+    {
+     "ar": "إضاءة بيضاء 20 م",
+     "en": "White 20m"
+    },
+    {
+     "ar": "ألوان 24/7",
+     "en": "24/7 color"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا توريت أنالوج بإضاءة بيضاء — صور ملونة ليلاً"
+    },
+    {
+     "label_ar": "الدقة",
+     "label_en": "Resolution",
+     "value": "5 ميجابكسل — 2880×1620، و4MP و1080P"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/2.7 بوصة CMOS — 0 لوكس مع الإضاءة البيضاء"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "2.8 مم — قاعدة M12"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "110.0° أفقي / 57.0° رأسي / 130.0° قطري"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "إضاءة بيضاء حتى 20 متر — صور ملونة 24/7"
+    },
+    {
+     "label_ar": "الخرج",
+     "label_en": "Video output",
+     "value": "BNC — يدعم TVI / AHD / CVI / CVBS"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V ±25% — أقصى استهلاك 2.4 وات"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP67"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "قطر 118 مم × 96 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "205 جرام"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "hd-cameras",
+   "model": "UAC-T115-F28-W-X",
+   "name_ar": "كاميرا HD توريت 5 ميجا — إضاءة بيضاء (أنالوج)",
+   "name_en": "5MP Fixed White-light Turret Analog Camera",
+   "image": "uac-t115-f28-w-x.webp",
+   "sort": 120
+  },
+  {
+   "quick": [
+    {
+     "ar": "32 قناة",
+     "en": "32 channels"
+    },
+    {
+     "ar": "160 ميجابت",
+     "en": "160Mbps"
+    },
+    {
+     "ar": "4 أقراص",
+     "en": "4 HDDs"
+    },
+    {
+     "ar": "HDMI 4K",
+     "en": "HDMI 4K"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "مسجل شبكي NVR — سلسلة NVR304-B-IQ"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "32 قناة IP"
+    },
+    {
+     "label_ar": "معدل البيانات",
+     "label_en": "Bandwidth",
+     "value": "دخول 160 ميجابت/ث — خروج 128 ميجابت/ث"
+    },
+    {
+     "label_ar": "دقة التسجيل",
+     "label_en": "Recording resolution",
+     "value": "تسجيل حتى 12 ميجابكسل"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "Ultra 265 / H.265 / H.264"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "4 أقراص SATA — حتى 10 تيرابايت لكل قرص"
+    },
+    {
+     "label_ar": "مخارج الفيديو",
+     "label_en": "Video output",
+     "value": "HDMI حتى 4K + VGA — عرض 1/4/6/8/9/16/25/32"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "2 × RJ45 جيجابت"
+    },
+    {
+     "label_ar": "الذكاء",
+     "label_en": "Analytics",
+     "value": "كشف وجه ومركبات — SIP — UMD — عدّ أشخاص — ANR"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V/5A — أقصى استهلاك 12 وات"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "440 × 350 × 48 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "3.4 كجم"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "nvr",
+   "model": "NVR304-32B-IQ",
+   "name_ar": "مسجل NVR 32 قناة",
+   "name_en": "32-Channel Network Video Recorder",
+   "image": "nvr304.webp",
+   "sort": 130
+  },
+  {
+   "quick": [
+    {
+     "ar": "16 قناة",
+     "en": "16 channels"
+    },
+    {
+     "ar": "4K",
+     "en": "4K"
+    },
+    {
+     "ar": "قرص واحد",
+     "en": "1 SATA"
+    },
+    {
+     "ar": "64 ميجابت",
+     "en": "64Mbps"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "مسجل شبكي NVR — سلسلة NVR301-S3"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "16 قناة IP"
+    },
+    {
+     "label_ar": "معدل البيانات",
+     "label_en": "Bandwidth",
+     "value": "دخول 64 ميجابت/ث — خروج 48 ميجابت/ث"
+    },
+    {
+     "label_ar": "دقة التسجيل",
+     "label_en": "Recording resolution",
+     "value": "4K / 5MP / 4MP / 3MP / 1080p / 960p / 720p / D1"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "Ultra 265 / H.265 / H.264"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "قرص SATA واحد"
+    },
+    {
+     "label_ar": "مخارج الفيديو",
+     "label_en": "Video output",
+     "value": "HDMI + VGA"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "RJ45 10/100 ميجابت"
+    },
+    {
+     "label_ar": "USB",
+     "label_en": "USB",
+     "value": "2 × USB 2.0 (خلفي)"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V — أقصى استهلاك 5 وات بدون قرص"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "260 × 240 × 46 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "0.98 كجم بدون قرص"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-10° إلى 55° مئوية — رطوبة حتى 90%"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "nvr",
+   "model": "NVR301-16S3",
+   "name_ar": "مسجل NVR 16 قناة",
+   "name_en": "16-Channel 1-SATA Network Video Recorder",
+   "image": "nvr301-16s3.webp",
+   "sort": 140
+  },
+  {
+   "quick": [
+    {
+     "ar": "8 قنوات",
+     "en": "8 channels"
+    },
+    {
+     "ar": "4K",
+     "en": "4K"
+    },
+    {
+     "ar": "قرص واحد",
+     "en": "1 SATA"
+    },
+    {
+     "ar": "64 ميجابت",
+     "en": "64Mbps"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "مسجل شبكي NVR — سلسلة NVR301-S3"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "8 قنوات IP"
+    },
+    {
+     "label_ar": "معدل البيانات",
+     "label_en": "Bandwidth",
+     "value": "دخول 64 ميجابت/ث — خروج 48 ميجابت/ث"
+    },
+    {
+     "label_ar": "دقة التسجيل",
+     "label_en": "Recording resolution",
+     "value": "4K / 5MP / 4MP / 3MP / 1080p / 960p / 720p / D1"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "Ultra 265 / H.265 / H.264"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "قرص SATA واحد"
+    },
+    {
+     "label_ar": "مخارج الفيديو",
+     "label_en": "Video output",
+     "value": "HDMI + VGA"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "RJ45 10/100 ميجابت"
+    },
+    {
+     "label_ar": "USB",
+     "label_en": "USB",
+     "value": "2 × USB 2.0 (خلفي)"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V — أقصى استهلاك 5 وات بدون قرص"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "260 × 240 × 46 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "0.98 كجم بدون قرص"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-10° إلى 55° مئوية — رطوبة حتى 90%"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "nvr",
+   "model": "NVR301-08S3",
+   "name_ar": "مسجل NVR 8 قنوات",
+   "name_en": "8-Channel 1-SATA Network Video Recorder",
+   "image": "nvr301-08s3.webp",
+   "sort": 150
+  },
+  {
+   "quick": [
+    {
+     "ar": "4 قنوات",
+     "en": "4 channels"
+    },
+    {
+     "ar": "هجين",
+     "en": "Hybrid"
+    },
+    {
+     "ar": "1080P Lite",
+     "en": "1080P Lite"
+    },
+    {
+     "ar": "قرص واحد",
+     "en": "1 SATA"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "مسجل هجين XVR — سلسلة XVR301-F"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "4 قنوات أنالوج BNC + 2 قنوات IP (حتى 6 قنوات IP)"
+    },
+    {
+     "label_ar": "دقة التسجيل",
+     "label_en": "Recording resolution",
+     "value": "1080P Lite / 720P / D1"
+    },
+    {
+     "label_ar": "الخرج",
+     "label_en": "Video output",
+     "value": "TVI / AHD / CVI / CVBS حتى 1080P@30fps"
+    },
+    {
+     "label_ar": "مخارج الفيديو",
+     "label_en": "Video output",
+     "value": "HDMI + VGA حتى 1920×1080"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "قرص SATA واحد — حتى 6 تيرابايت"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V/1.5A"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "xvr",
+   "model": "XVR301-04F",
+   "name_ar": "مسجل XVR هجين 4 قنوات",
+   "name_en": "4-Channel Hybrid DVR",
+   "image": "xvr301-04f.webp",
+   "sort": 160
+  },
+  {
+   "quick": [
+    {
+     "ar": "8 قنوات",
+     "en": "8 channels"
+    },
+    {
+     "ar": "هجين",
+     "en": "Hybrid"
+    },
+    {
+     "ar": "1080P Lite",
+     "en": "1080P Lite"
+    },
+    {
+     "ar": "قرص واحد",
+     "en": "1 SATA"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "مسجل هجين XVR — سلسلة XVR301-F"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "8 قنوات أنالوج BNC + 2 قنوات IP (حتى 10 قنوات IP)"
+    },
+    {
+     "label_ar": "دقة التسجيل",
+     "label_en": "Recording resolution",
+     "value": "1080P Lite / 720P / D1"
+    },
+    {
+     "label_ar": "الخرج",
+     "label_en": "Video output",
+     "value": "TVI / AHD / CVI / CVBS حتى 1080P@30fps"
+    },
+    {
+     "label_ar": "مخارج الفيديو",
+     "label_en": "Video output",
+     "value": "HDMI + VGA حتى 1920×1080"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "قرص SATA واحد — حتى 6 تيرابايت"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V/1.5A"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "xvr",
+   "model": "XVR301-08F",
+   "name_ar": "مسجل XVR هجين 8 قنوات",
+   "name_en": "8-Channel Hybrid DVR",
+   "image": "xvr301-08f.webp",
+   "sort": 170
+  },
+  {
+   "quick": [
+    {
+     "ar": "16 قناة",
+     "en": "16 channels"
+    },
+    {
+     "ar": "5 ميجا",
+     "en": "5MP"
+    },
+    {
+     "ar": "هجين",
+     "en": "Hybrid"
+    },
+    {
+     "ar": "8 تيرابايت",
+     "en": "8TB"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "مسجل هجين XVR — سلسلة XVR301-G3"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "16 قناة أنالوج BNC + 8 قنوات IP (حتى 16 بعد تحويل الكاميرات الأنالوج)"
+    },
+    {
+     "label_ar": "دقة التسجيل",
+     "label_en": "Recording resolution",
+     "value": "حتى 5 ميجابكسل"
+    },
+    {
+     "label_ar": "مخارج الفيديو",
+     "label_en": "Video output",
+     "value": "HDMI + VGA حتى 1920×1080"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "قرص SATA واحد — حتى 8 تيرابايت"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "أقصى استهلاك 10 وات بدون قرص"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "xvr",
+   "model": "XVR301-16G3",
+   "name_ar": "مسجل XVR هجين 16 قناة 5 ميجا",
+   "name_en": "16-Channel 5MP Hybrid DVR",
+   "image": "xvr301-16g3.webp",
+   "sort": 180
+  },
+  {
+   "quick": [
+    {
+     "ar": "2 ميجا",
+     "en": "2MP"
+    },
+    {
+     "ar": "4.0 مم",
+     "en": "4.0mm"
+    },
+    {
+     "ar": "IR 30 م",
+     "en": "IR 30m"
+    },
+    {
+     "ar": "PoE",
+     "en": "PoE"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا IP بوليت ثابتة — سلسلة Easy"
+    },
+    {
+     "label_ar": "الدقة",
+     "label_en": "Resolution",
+     "value": "2 ميجابكسل — 1080P (1920×1080) حتى 30 إطار/ث و720P"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3.0 بوصة CMOS"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4.0 مم — ضبط ثابت"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء حتى 30 متر"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "Ultra 265 / H.265 / H.264"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون مدمج"
+    },
+    {
+     "label_ar": "الذكاء",
+     "label_en": "Analytics",
+     "value": "كشف جسم الإنسان"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "PoE (IEEE 802.3af) — أقصى استهلاك 2.5 وات"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP67 (IEC 60529)"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "140 × 61 × 65 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "0.15 كجم"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "ip-cameras",
+   "model": "IPC2122LB-AF40-ECO",
+   "name_ar": "كاميرا IP بوليت 2 ميجا — Easy Series",
+   "name_en": "2MP Mini Fixed IR Bullet Network Camera",
+   "image": "ipc2122lb-af40-eco.webp",
+   "sort": 35
+  },
+  {
+   "quick": [
+    {
+     "ar": "2 ميجا",
+     "en": "2MP"
+    },
+    {
+     "ar": "4.0 مم",
+     "en": "4.0mm"
+    },
+    {
+     "ar": "IR + دافئ 30 م",
+     "en": "IR + warm 30m"
+    },
+    {
+     "ar": "PoE",
+     "en": "PoE"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا IP بوليت ثابتة بإضاءة مزدوجة — سلسلة Easy"
+    },
+    {
+     "label_ar": "الدقة",
+     "label_en": "Resolution",
+     "value": "2 ميجابكسل — 1080P (1920×1080) حتى 30 إطار/ث و720P"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3.0 بوصة CMOS"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4.0 مم — ضبط ثابت"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء حتى 30 متر + ضوء دافئ حتى 30 متر"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "Ultra 265 / H.265 / H.264"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون مدمج"
+    },
+    {
+     "label_ar": "الذكاء",
+     "label_en": "Analytics",
+     "value": "كشف جسم الإنسان"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "PoE (IEEE 802.3af) — أقصى استهلاك 3.5 وات"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP67 (IEC 60529)"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "140 × 61 × 65 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "0.15 كجم"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "ip-cameras",
+   "model": "IPC2122LB-AF40-DL-ECO",
+   "name_ar": "كاميرا IP بوليت 2 ميجا — إضاءة مزدوجة (ECO)",
+   "name_en": "2MP Fixed Dual-light Bullet Network Camera",
+   "image": "ipc2122lb-af40-dl-eco.webp",
+   "sort": 36
+  },
+  {
+   "quick": [
+    {
+     "ar": "5 ميجا",
+     "en": "5MP"
+    },
+    {
+     "ar": "2.8 مم",
+     "en": "2.8mm"
+    },
+    {
+     "ar": "IR + دافئ 30 م",
+     "en": "IR + warm 30m"
+    },
+    {
+     "ar": "PoE",
+     "en": "PoE"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا IP توريت ثابتة (Eyeball) بإضاءة مزدوجة"
+    },
+    {
+     "label_ar": "الدقة",
+     "label_en": "Resolution",
+     "value": "5 ميجابكسل — 2880×1620 حتى 20 إطار/ث، و4MP و3MP و1080P"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3.0 بوصة CMOS"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "2.8 مم — ضبط ثابت"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء حتى 30 متر + ضوء دافئ حتى 30 متر"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "Ultra 265 / H.265 / H.264 / MJPEG"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون مدمج"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "كارت ميموري حتى 512 جيجا"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "PoE — أقصى استهلاك 3.5 وات"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP67 (IEC 60529)"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "قطر 126 مم × 93.6 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "0.29 كجم"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "ip-cameras",
+   "model": "IPC3615LB-AF28K-DL2",
+   "name_ar": "كاميرا IP توريت 5 ميجا — إضاءة مزدوجة",
+   "name_en": "5MP Fixed Dual-light Turret Network Camera",
+   "image": "ipc3615lb-af28k-dl2.webp",
+   "sort": 37
+  },
+  {
+   "quick": [
+    {
+     "ar": "5 ميجا",
+     "en": "5MP"
+    },
+    {
+     "ar": "2.8 مم F1.0",
+     "en": "2.8mm F1.0"
+    },
+    {
+     "ar": "دافئ 30 م",
+     "en": "Warm 30m"
+    },
+    {
+     "ar": "ألوان 24/7",
+     "en": "24/7 color"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا IP توريت ثابتة (Eyeball) — ColorHunter بـWise-ISP"
+    },
+    {
+     "label_ar": "الدقة",
+     "label_en": "Resolution",
+     "value": "5 ميجابكسل — 2880×1620 حتى 25 إطار/ث، و4MP و3MP و1080P"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/1.8 بوصة CMOS تقدمي — 0.0003 لوكس (F1.0)"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "2.8 مم — فتحة F1.0"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "ضوء دافئ حتى 30 متر — صور ملونة 24/7"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "Ultra 265 / H.265 / H.264 / MJPEG"
+    },
+    {
+     "label_ar": "الذكاء",
+     "label_en": "Analytics",
+     "value": "WDR حقيقي 120 dB — كشف جسم الإنسان"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "كارت ميموري حتى 256 جيجا"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "PoE — أقصى استهلاك 3.5 وات"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP67 (IEC 60529)"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "قطر 118 مم × 106 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "0.48 كجم"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
+    }
+   ],
+   "visible": true,
+   "brand": "uniview",
+   "category": "ip-cameras",
+   "model": "IPC3625LE-ADF28K-WP",
+   "name_ar": "كاميرا IP توريت 5 ميجا — ColorHunter",
+   "name_en": "5MP ColorHunter Fixed Eyeball Network Camera",
+   "image": "ipc3625le-adf28k-wp.webp",
+   "sort": 38
+  }
+ ]
+}
