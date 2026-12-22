@@ -77,10 +77,12 @@
     list.innerHTML = items.map(function(i){
       var glyph = '<span class="thumb-ph"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="14" width="40" height="24" rx="4"/><path d="M16 14l3-4h10l3 4"/><circle cx="24" cy="26" r="7"/></svg></span>';
       var thumb = glyph + (i.img ? '<img src="' + i.img + '" alt="" onerror="this.remove()">' : '');
+      var unit = priceOf(i), line = unit ? fmt(unit * (parseInt(i.qty,10)||1)) : 'عند الطلب';
       return '<div class="cart-row">' +
         '<div class="cart-thumb">' + thumb + '</div>' +
         '<div><div class="cart-title">' + i.model + '</div>' +
-          '<div class="cart-sub">' + (i.name || '') + (i.brand ? ' — ' + i.brand : '') + '</div></div>' +
+          '<div class="cart-sub">' + (i.name || '') + (i.brand ? ' — ' + i.brand : '') + '</div>' +
+          '<div class="cart-price">' + (unit ? fmt(unit) + ' ج.م للقطعة' : 'السعر عند الطلب') + ' · الإجمالي: ' + line + '</div></div>' +
         '<div class="cart-controls">' +
           '<div class="qty"><button type="button" data-dec="' + i.model + '">−</button>' +
           '<input type="text" inputmode="numeric" value="' + i.qty + '" data-qty="' + i.model + '">' +
@@ -93,6 +95,65 @@
     var set = function(id, v){ var el = document.getElementById(id); if(el) el.textContent = v; };
     set('sum-models', items.length);
     set('sum-qty', totalQty);
+    var total = items.reduce(function(a, i){ return a + (priceOf(i) ? priceOf(i) * (parseInt(i.qty,10)||1) : 0); }, 0);
+    var anyPrice = items.some(function(i){ return priceOf(i) > 0; });
+    set('sum-total', anyPrice && total ? fmt(total) + ' ج.م' : 'عند الطلب');
+    updatePreview();
+  }
+
+  function priceOf(i){ var v = parseFloat(i.price); return isNaN(v) ? 0 : v; }
+  function fmt(n){ return Number(n).toLocaleString('en-US'); }
+
+  function fields(){
+    var g = function(id){ var el = document.getElementById(id); return el ? el.value.trim() : ''; };
+    return { name: g('cust-name'), phone: g('cust-phone'), addr: g('cust-addr'), note: g('cust-note') };
+  }
+
+  function buildMessage(){
+    var items = read(), f = fields();
+    var d = new Date();
+    var stamp = ('0'+d.getDate()).slice(-2) + '/' + ('0'+(d.getMonth()+1)).slice(-2) + '/' + d.getFullYear();
+    var total = items.reduce(function(a, i){ return a + (priceOf(i) ? priceOf(i) * (parseInt(i.qty,10)||1) : 0); }, 0);
+    var anyPrice = items.some(function(i){ return priceOf(i) > 0; });
+    var L = [];
+    L.push('طلب عرض سعر — أوشا تريد');
+    L.push('التاريخ: ' + stamp);
+    L.push('');
+    L.push('الاسم: ' + (f.name || '—'));
+    L.push('الموبايل: ' + (f.phone || '—'));
+    L.push('العنوان: ' + (f.addr || '—'));
+    L.push('');
+    L.push('الأصناف المطلوبة:');
+    items.forEach(function(i, n){
+      var u = priceOf(i), q = parseInt(i.qty,10) || 1;
+      L.push((n+1) + ') ' + i.model + ' — ' + (i.name || ''));
+      L.push('   الكمية: ' + q + ' — ' + (u ? fmt(u) + ' ج.م للقطعة (الإجمالي ' + fmt(u*q) + ' ج.م)' : 'السعر عند الطلب'));
+    });
+    L.push('');
+    L.push('عدد الأصناف: ' + items.length + ' — إجمالي القطع: ' + count(items));
+    L.push('الإجمالي: ' + (anyPrice && total ? fmt(total) + ' ج.م' : 'عند الطلب'));
+    if(f.note){ L.push(''); L.push('ملاحظات: ' + f.note); }
+    L.push('');
+    L.push('محتاج عرض سعر وتوافر — شكرًا.');
+    return L.join('\n');
+  }
+
+  function updatePreview(){
+    var pre = document.getElementById('quote-text');
+    if(pre) pre.textContent = buildMessage();
+  }
+
+  function validate(){
+    var f = fields(), ok = true;
+    var digits = f.phone.replace(/[^0-9]/g, '');
+    var pErr = document.getElementById('err-phone'), aErr = document.getElementById('err-addr');
+    var phoneOk = /^(20)?01[0-9]{9}$/.test(digits) || /^01[0-9]{9}$/.test(digits);
+    if(pErr){ pErr.textContent = phoneOk ? '' : 'اكتب رقم موبايل مصري صحيح — 11 رقم يبدأ بـ 01'; }
+    if(!phoneOk) ok = false;
+    var addrOk = f.addr.length >= 10;
+    if(aErr){ aErr.textContent = addrOk ? '' : 'اكتب العنوان بالتفصيل — المحافظة والشارع على الأقل'; }
+    if(!addrOk) ok = false;
+    return ok;
   }
 
   document.addEventListener('click', function(ev){
@@ -106,32 +167,38 @@
     if(q){ setQty(q.getAttribute('data-qty'), q.value); renderCart(); }
   });
 
-  /* ---------- whatsapp ---------- */
-  function buildMessage(){
-    var items = read();
-    var nameEl = document.getElementById('cust-name');
-    var noteEl = document.getElementById('cust-note');
-    var name = nameEl ? nameEl.value.trim() : '';
-    var note = noteEl ? noteEl.value.trim() : '';
-    var lines = ['طلب عرض سعر — أوشا تريد', ''];
-    if(name) lines.push('الاسم: ' + name);
-    lines.push('عدد الأصناف: ' + items.length + ' — إجمالي القطع: ' + count(items));
-    lines.push('');
-    items.forEach(function(i, n){
-      lines.push((n+1) + ') ' + i.model + ' — الكمية: ' + i.qty);
-    });
-    if(note){ lines.push(''); lines.push('ملاحظات: ' + note); }
-    lines.push('');
-    lines.push('(الأسعار عند الطلب — من موقع أوشا تريد)');
-    return lines.join('\n');
-  }
+  /* ---------- whatsapp / quote ---------- */
   document.addEventListener('click', function(ev){
     var b = ev.target.closest('#send-wa');
     if(!b) return;
     ev.preventDefault();
     if(!read().length){ toast('السلة فاضية — ضيف موديل الأول'); return; }
+    if(!validate()){ toast('راجع رقم الموبايل والعنوان'); return; }
     var url = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(buildMessage());
     window.open(url, '_blank');
+  });
+
+  document.addEventListener('click', function(ev){
+    var c = ev.target.closest('#copy-quote');
+    if(!c) return;
+    ev.preventDefault();
+    var text = buildMessage();
+    var done = function(){ toast('تم نسخ الرسالة'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  document.addEventListener('input', function(ev){
+    if(ev.target.closest('#cart-body')) updatePreview();
   });
 
   document.addEventListener('DOMContentLoaded', function(){

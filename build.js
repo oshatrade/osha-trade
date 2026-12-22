@@ -303,7 +303,7 @@ const modelUrl = (m) => `/b/${m.brand}/${m.cat}/${slug(m.model)}/`;
 function addData(m) {
   return JSON.stringify({
     model: m.model, name: m.name_ar, brand: m.brand_ar || m.brand,
-    img: imgOk(m.image) ? '/assets/img/' + m.image : '', url: modelUrl(m),
+    img: imgOk(m.image) ? '/assets/img/' + m.image : '', url: modelUrl(m), price: m.price || 0,
   }).replace(/'/g, '&#39;');
 }
 
@@ -701,13 +701,18 @@ ${index.map((it) => `    <li data-s="${esc((it.c + ' ' + it.n + ' ' + it.e + ' '
     <p class="small muted" style="margin-top:14px">السلة محفوظة على جهازك — لو قفلت الصفحة وفتحتها تاني هتلاقي الموديلات زي ما هي.</p>
   </div>
   <aside class="summary">
-    <h2>ملخص الطلب</h2>
+    <h2>طلب عرض سعر</h2>
     <div class="line"><span>عدد الأصناف</span><b id="sum-models">0</b></div>
     <div class="line"><span>إجمالي القطع</span><b id="sum-qty">0</b></div>
-    <div class="field" style="margin-top:14px"><label for="cust-name">اسمك</label><input id="cust-name" type="text" placeholder="اسمك أو اسم المحل"></div>
-    <div class="field"><label for="cust-note">ملاحظات (اختياري)</label><textarea id="cust-note" rows="3" placeholder="مثلاً: عايز 8 كاميرات ومسجل 8 قنوات"></textarea></div>
-    <button class="btn btn-primary btn-block" id="send-wa" type="button">أرسل الطلب على واتساب</button>
-    <p class="small muted" style="margin-top:12px">بيتبعت كرسالة واتساب فيها الموديلات والكميات والاسم — من غير أي دفع.</p>
+    <div class="line" id="sum-total-line"><span>الإجمالي</span><b id="sum-total">عند الطلب</b></div>
+    <div class="field" style="margin-top:14px"><label for="cust-name">الاسم</label><input id="cust-name" type="text" placeholder="اسمك أو اسم المحل" autocomplete="name"></div>
+    <div class="field"><label for="cust-phone">رقم الموبايل</label><input id="cust-phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="tel"><span class="field-err" id="err-phone"></span></div>
+    <div class="field"><label for="cust-addr">العنوان</label><textarea id="cust-addr" rows="2" placeholder="المحافظة — المدينة — الشارع" autocomplete="street-address"></textarea><span class="field-err" id="err-addr"></span></div>
+    <div class="field"><label for="cust-note">ملاحظات (اختياري)</label><textarea id="cust-note" rows="2" placeholder="مثلاً: عايز 8 كاميرات ومسجل 8 قنوات"></textarea></div>
+    <div class="quote-preview"><div class="qp-head">الرسالة اللي هتتبعت</div><pre id="quote-text"></pre></div>
+    <button class="btn btn-primary btn-block" id="send-wa" type="button">أرسل عرض السعر على واتساب</button>
+    <button class="btn btn-ghost btn-block" id="copy-quote" type="button">انسخ الرسالة</button>
+    <p class="small muted" style="margin-top:12px">مفيش دفع أونلاين — بنرد بعرض السعر والتوافر على نفس الرقم.</p>
   </aside>
 </div>
 <div id="cart-empty" style="display:none;padding-bottom:70px">
