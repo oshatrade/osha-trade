@@ -754,3 +754,7 @@ footer{padding:var(--s8) 0 var(--s6)}
 .crumbs span.sep{color:#8C887E}
 footer .muted,.copy{color:#A9A59C}
 .trust span{color:#B4B0A7}
+
+/* the images are rectangular renders on white now, so a drop shadow only draws a grey box */
+.hero-art img,.model-card .model-media img,.cat-img img,.detail-media img,.cart-thumb img,.gal-thumb img{filter:none;box-shadow:none}
+.hero-art img{padding:18px}
