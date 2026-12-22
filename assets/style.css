@@ -577,3 +577,38 @@ footer .muted{color:#8E8B84}
 @media (max-width:820px){
   .model-card .model-name{-webkit-line-clamp:3;min-height:4.2em}
 }
+
+/* product card hierarchy: code, name, one specs line, price, button — each its own row */
+.model-card .model-body{gap:6px}
+.model-card .model-name{-webkit-line-clamp:2;min-height:2.9em;font-size:15px;line-height:1.45}
+.model-specs{font-size:12.5px;color:var(--muted);line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.price{font-size:17px;font-weight:800;color:var(--ink);letter-spacing:-.2px;line-height:1.2}
+.price span{font-size:12px;font-weight:600;color:var(--muted)}
+.price-ask{font-size:14px;font-weight:700;color:var(--ink-2)}
+.price-lg{font-size:28px;margin:6px 0 2px}
+.price-lg span{font-size:15px}
+.price-note{font-size:12.5px;color:var(--muted);margin:0 0 12px}
+@media (max-width:820px){
+  .model-card .model-name{-webkit-line-clamp:2;min-height:2.9em;font-size:13px}
+  .model-specs{font-size:11.5px}
+  .price{font-size:15px}
+  .price-ask{font-size:12.5px}
+}
+
+/* type scale one step down: calmer measure, same generous spacing */
+.hero h1{font-size:clamp(28px,3.8vw,44px);max-width:24ch}
+.hero p.lead{font-size:clamp(15px,1.5vw,17px);max-width:56ch}
+.page-head h1{font-size:clamp(24px,3vw,33px)}
+.listing-head h1{font-size:clamp(26px,3.4vw,38px)}
+.sec-head h2{font-size:clamp(20px,2.3vw,26px)}
+.detail h1{font-size:clamp(20px,2.3vw,27px)}
+@media (max-width:820px){
+  body{font-size:14.5px}
+  .hero h1{font-size:23px;line-height:1.35;max-width:26ch}
+  .hero p.lead{font-size:13.5px;line-height:1.75}
+  .page-head h1,.listing-head h1{font-size:22px}
+  .sec-head h2{font-size:19px}
+  .detail h1{font-size:17px}
+  .cat-body h3{font-size:13px}
+  .card h3{font-size:15px}
+}

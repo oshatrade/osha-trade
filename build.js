@@ -15,6 +15,12 @@ const CSSV = require('crypto').createHash('md5').update(fs.readFileSync(path.joi
 
 const PHONE_LOCAL = '01015777945';
 const PHONE_INTL = '201015777945';
+
+/* price is a real column in data/catalogue.csv; 0 renders as the ask-for-quote line */
+const money = (v) => Number(v).toLocaleString('en-US');
+const priceHTML = (m, big) => (m.price > 0
+  ? `<div class="price${big ? ' price-lg' : ''}"><b>${money(m.price)}</b> <span>ج.م</span></div>`
+  : `<div class="price${big ? ' price-lg' : ''} price-ask">السعر عند الطلب</div>`);
 const ADDRESS = 'باب اللوق — وسط البلد، القاهرة';
 const SITE_NAME = 'أوشا تريد';
 const NAME_AR = 'أوشا تريد';
@@ -133,6 +139,7 @@ function readRows(file) {
       return [la || le || '', le || la || '', val];
     }).filter((s) => s[0] && s[2]),
     image: r.image || '', sort: parseInt(r.sort, 10) || 0,
+    price: parseFloat(r.price) || 0,
     pair_with: (r.pair_with || '').split('|').map((s) => s.trim()).filter(Boolean),
   }));
   out.sort((a, b) => (a.brand < b.brand ? -1 : a.brand > b.brand ? 1 : 0) || a.sort - b.sort || (a.model < b.model ? -1 : 1));
@@ -308,8 +315,8 @@ function modelCard(m) {
   <div class="model-body">
     <div class="model-code">${esc(m.model)}</div>
     <h3 class="model-name"><a href="${url}">${esc(m.name_ar)}</a></h3>
-    ${m.name_en ? `<div class="model-en" dir="ltr">${esc(m.name_en)}</div>` : ''}
-    <div class="chips">${chips}</div>
+    <div class="model-specs">${esc(m.quick_ar.slice(0, 2).join(' · '))}</div>
+    ${priceHTML(m)}
     <div class="model-actions">
       <button class="btn btn-primary btn-sm" type="button" data-add='${addData(m)}'>أضف للسلة</button>
     </div>
@@ -610,7 +617,8 @@ function build(rows) {
     <div class="sub">${esc(m.name_ar)}</div>
     ${m.name_en ? `<div class="sub-en" dir="ltr">${esc(m.name_en)}</div>` : ''}
     <div class="chips" style="margin-top:14px">${chips}</div>
-    <div class="price-note">السعر عند الطلب — بنبعت عرض سعر على واتساب</div>
+    ${priceHTML(m, true)}
+    <div class="price-note">${m.price > 0 ? 'السعر شامل الضريبة · العرض النهائي على واتساب' : 'بنبعت عرض سعر على واتساب'}</div>
     <div class="buybox">
       <div class="buybox-row">
         <div class="qty"><button type="button" onclick="var i=document.getElementById('qty');i.value=Math.max(1,(parseInt(i.value)||1)-1)">−</button>

@@ -877,7 +877,7 @@ def main():
     with io.open(cp, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, quoting=csv.QUOTE_ALL)
         w.writerow(["brand", "category", "model", "name_ar", "name_en", "quick_ar", "quick_en",
-                    "specs", "image", "sort", "visible", "pair_with"])
+                    "specs", "image", "sort", "visible", "pair_with", "price"])
         for m in sorted(MODELS, key=lambda x: (x["brand"], x["sort"], x["model"])):
             w.writerow([m["brand"], m["category"], m["model"], m["name_ar"], m["name_en"],
                         " | ".join(q["ar"] for q in m["quick"]),
@@ -885,7 +885,8 @@ def main():
                         " || ".join("%s|%s::%s" % (sp["label_ar"], sp["label_en"], sp["value"]) for sp in m["specs"]),
                         m["image"], m["sort"],
                         "true" if m.get("visible", True) else "false",
-                        " | ".join(m.get("pair_with", []))])
+                        " | ".join(m.get("pair_with", [])),
+                        m.get("price", 0)])
     print("wrote", cp)
     # Page copy (brand/category descriptions) for the generator.
     mp = os.path.join(HERE, "meta.json")
