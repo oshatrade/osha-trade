@@ -51,7 +51,9 @@ Working notes for rebuilding this site for another distributor. One line per fac
 - Push, in this order:
   1. `cd /workspace/osha-trade && node build.js`
   2. `cd /workspace && python3 push_ghp_delta.py` - compares `dist/` with the last deployed tree and uploads only what changed, one commit per run. Prints `deployed N files (M uploaded), commit <sha>`. 20-80s. This is the normal deploy path.
-  3. `cd /workspace/osha-trade && python3 /workspace/push.py "<msg>"` - the source repo. 100-130s, so a 115s tool timeout can kill it after the commit lands. Check the commit on the API, and never re-run blindly.
+  3. `cd /workspace/osha-trade && python3 /workspace/push.py "<msg>"` - the source repo. It re-uploads every file as a blob, so 100-130s; a 90s timeout kills it before the commit and nothing lands. For a one- or two-file source change use `python3 /workspace/push_files.py "<msg>" <path>...` instead - same API, 3 seconds.
+- Build-time root files that must survive every deploy: `sitemap.xml`, `robots.txt`, `google2c8c72f405a19cb4.html` (Search Console proof) and `7e64f72f9894ecf9e63305b32b532b3d.txt` (IndexNow key). All four are written by build.js at the dist root, byte for byte, so a rebuild cannot drop them. `.nojekyll` keeps them served as-is.
+- Every page carries `rel="canonical"` at https://oshatrade.github.io (the 404 page excluded), injected by build.js's `write()`. The Cloudflare pages.dev copy serves the same build as a fallback but is not canonical.
 - Never report work as done until both repos show the commit and the live URL has been fetched.
 - Cache busting: `style.css` and `app.js` are versioned with an md5 of the CSS in the query string. A JS change needs a CSS touch or a version bump, or phones keep the old file.
 - Analytics: gtag `G-8SKZP9GCFP` in `<head>` of every page; `add_to_cart` on add, `quote_request` after the WhatsApp hand-off or copy actually fires. Never add the GTM container alongside it.
