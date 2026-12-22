@@ -302,7 +302,7 @@ const modelUrl = (m) => `/b/${m.brand}/${m.cat}/${slug(m.model)}/`;
 
 function addData(m) {
   return JSON.stringify({
-    model: m.model, name: m.name_ar, brand: m.brand_ar || m.brand,
+    model: m.model, name: m.name_ar, brand: (BRANDS[m.brand] && BRANDS[m.brand].ar) || m.brand_ar || m.brand,
     img: imgOk(m.image) ? '/assets/img/' + m.image : '', url: modelUrl(m), price: m.price || 0,
   }).replace(/'/g, '&#39;');
 }
