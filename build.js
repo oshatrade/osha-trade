@@ -10,7 +10,8 @@ const path = require('path');
 const ROOT = __dirname;
 const OUT = path.join(ROOT, 'dist');
 const DATA = process.argv[2] || path.join(ROOT, 'data', 'catalogue.csv');
-const BASE = (process.env.SITE_URL || 'https://osha-trade.pages.dev').replace(/\/$/, '');
+const BASE = (process.env.SITE_URL || 'https://oshatrade.github.io').replace(/\/$/, '');
+const CSSV = require('crypto').createHash('md5').update(fs.readFileSync(path.join(ROOT,'assets','style.css'))).digest('hex').slice(0,8);
 
 const PHONE_LOCAL = '01015777945';
 const PHONE_INTL = '201015777945';
@@ -175,7 +176,7 @@ ${opts.noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="
 <meta property="og:locale" content="ar_EG">
 <meta property="og:site_name" content="${esc(SITE_NAME)}">
 <link rel="icon" href="/assets/img/favicon.png">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=${CSSV}">
 ${ld}
 </head>
 <body>
