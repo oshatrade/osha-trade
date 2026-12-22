@@ -1207,7 +1207,7 @@ function buildEnPages(rows) {
       var L=['Message from the Osha Trade website','', 'Name: '+(name||'—'), 'Mobile: '+phone];
       if(msg){ L.push(''); L.push('Needs: '+msg); }
       L.push(''); L.push('Please send price and availability — thank you.');
-      window.open('https://wa.me/${PHONE_INTL}?text='+encodeURIComponent(L.join('\n')),'_blank');
+      window.open('https://wa.me/${PHONE_INTL}?text='+encodeURIComponent(L.join(String.fromCharCode(10))),'_blank');
     });
   })();
   </script>
