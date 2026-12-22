@@ -745,3 +745,12 @@ footer{padding:var(--s8) 0 var(--s6)}
 .model-card .model-media,.cat-img,.detail-media,.cart-thumb,.gal-thumb{background:#fff}
 .card{background:#fff}
 .hero-art img{background:#fff}
+
+/* contrast fixes: the secondary CTA on ink must never be a white pill with paper text */
+.hero .btn-ghost,.btn-ghost.on-ink{background:transparent;border:1px solid rgba(244,242,236,.4);color:var(--paper)}
+.hero .btn-ghost:hover,.btn-ghost.on-ink:hover{background:rgba(255,73,23,.12);border-color:var(--orange);color:var(--paper)}
+.site-head .searchbox input::placeholder{color:rgba(244,242,236,.66)}
+.crumbs{color:#5A5750}
+.crumbs span.sep{color:#8C887E}
+footer .muted,.copy{color:#A9A59C}
+.trust span{color:#B4B0A7}
