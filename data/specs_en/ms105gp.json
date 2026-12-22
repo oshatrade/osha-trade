@@ -1,0 +1,74 @@
+{
+ "doc": "MS105GP v3",
+ "pdf": "https://www.mercusys.com/en/product/details/ms105gp/",
+ "rows": [
+  [
+   "Standards and Protocols",
+   "IEEE 802.3, IEEE 802.3u, IEEE 802.3x CSMA/CD"
+  ],
+  [
+   "Dimensions",
+   "99.8*98*25mm"
+  ],
+  [
+   "PoE Ports",
+   "RJ45 Standard: Compliant with 802.3 af/at Powered Devices PoE Ports: Port 1- Port 4 PoE Power Budget: 65 W"
+  ],
+  [
+   "Interfaces",
+   "5× 10/100/1000Mbps Ports, Auto-Negotiation, Auto MDI/MDIX"
+  ],
+  [
+   "External Power Supply",
+   "External Power Adapter (Output: 53.5V/1.31A)"
+  ],
+  [
+   "Installation",
+   "Desktop Wall Mount"
+  ],
+  [
+   "Data Rates",
+   "10/100/1000 Mbps at Half Duplex 20/200/2000 Mbps at Full Duplex"
+  ],
+  [
+   "Jumbo Frame",
+   "9 KB"
+  ],
+  [
+   "LED",
+   "Ethernet Ports (1, 2, 3, 4, 5), Power"
+  ],
+  [
+   "MAC Address Table",
+   "8K"
+  ],
+  [
+   "Max Power Consumption",
+   "2.9W（220 V / 50 Hz, no PD connected） 75.52W（220 V / 50 Hz, with 65W PD connected）"
+  ],
+  [
+   "Max Heat Dissipation",
+   "9.08 BTH/h （no PD connected) 256.77 BTH/h（with 65W PD connected）"
+  ],
+  [
+   "Transfer Method",
+   "Store and Forward"
+  ],
+  [
+   "Management",
+   "Plug and Play"
+  ],
+  [
+   "Advanced Features",
+   "802.3x Flow Control IGMP Snooping V1/V2/V3 Isolation Mode Extend Mode"
+  ],
+  [
+   "Package Contents",
+   "• 5-Port Gigabit Desktop Switch with 4-Port PoE+(MS105GP) • Power Adapter • Quick Installation Guide"
+  ],
+  [
+   "Environment",
+   "Operating Temperature: -10℃~40℃ (14℉~104℉) Storage Temperature: -40℃~70℃ (-40℉~158℉) Operating Humidity: 10%~90% RH non-condensing Storage Humidity: 5%~95% RH non-condensing"
+  ]
+ ]
+}

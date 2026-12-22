@@ -1,0 +1,46 @@
+{
+ "doc": "MS105G v1",
+ "pdf": "https://www.mercusys.com/en/product/switch/ms105g/v1/",
+ "rows": [
+  [
+   "Standards and Protocols",
+   "IEEE 802.3, IEEE 802.3u, IEEE 802.3x CSMA/CD"
+  ],
+  [
+   "Dimensions",
+   "105×70×24.9 mm"
+  ],
+  [
+   "Interfaces",
+   "5 10/100/1000Mbps Ports, Auto-Negotiation, Auto-MDI/MDIX"
+  ],
+  [
+   "External Power Supply",
+   "5V/0.6A"
+  ],
+  [
+   "Data Rates",
+   "10/100/1000 Mbps at Half Duplex 20/200/2000 Mbps at Full Duplex"
+  ],
+  [
+   "Buffer Capacity",
+   "512 Kbit"
+  ],
+  [
+   "Jumbo Frame",
+   "9 KB"
+  ],
+  [
+   "LED",
+   "Ethernet Ports (1, 2, 3, 4, 5), Power"
+  ],
+  [
+   "Transfer Method",
+   "Store and Forward"
+  ],
+  [
+   "Package Contents",
+   "1. 5-Port 10/100/1000Mbps Desktop Switch (MS105G) 2. Power Adapter 3. Quick Installation Guide"
+  ]
+ ]
+}

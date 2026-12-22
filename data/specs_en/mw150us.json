@@ -1,0 +1,58 @@
+{
+ "doc": "MW150US v3",
+ "pdf": "https://www.mercusys.com/en/product/details/mw150us/",
+ "rows": [
+  [
+   "Wireless Standards",
+   "IEEE 802.11n, IEEE 802.11g, IEEE 802.11b"
+  ],
+  [
+   "Frequency",
+   "2.400 - 2.4835GHz"
+  ],
+  [
+   "WiFi Speeds",
+   "11n: Up to 150Mbps (Dynamic) 11g: Up to 54Mbps (Dynamic) 11b: Up to 11Mbps (Dynamic)"
+  ],
+  [
+   "Reception Sensitivity",
+   "• 130M: -65dBm@10% PER • 11M: -85dBm@8% PER • 108M: -68dBm@10% PER • 6 M: -88dBm@10% PER • 54M: -68dBm@10% PER • 1 M: -90dBm@8% PER"
+  ],
+  [
+   "Transmission Power",
+   "<20dBm"
+  ],
+  [
+   "Wireless Security",
+   "WEP, WPA/WPA2, WPA-PSK/WPA2-PSK/WPA3-SAE"
+  ],
+  [
+   "Dimensions",
+   "18.9 × 14.8 × 6.85 mm (0.74 × 0.58 × 0.27 in.)"
+  ],
+  [
+   "Interfaces",
+   "USB 2.0"
+  ],
+  [
+   "Antenna Type",
+   "Internal"
+  ],
+  [
+   "Certifications",
+   "CE, ROHS"
+  ],
+  [
+   "Package Contents",
+   "N150 Wireless Nano USB Adapter MW150US Quick installation guide"
+  ],
+  [
+   "Environment",
+   "Operating temperature: 0⁰C ~40⁰C (32⁰F ~104⁰F) Storage temperature: -40⁰C~70⁰C (-40⁰F~158⁰F) Operating humidity: 10%~ 90% non-condensing Storage humidity: 5%~90% non-condensing"
+  ],
+  [
+   "System Requirements",
+   "Windows 11/10/8.1/8/7/XP"
+  ]
+ ]
+}
