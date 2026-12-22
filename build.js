@@ -320,7 +320,7 @@ function modelCard(m) {
 
 function crumbs(items) {
   return '<div class="wrap"><nav class="crumbs">' + items.map(([label, href], i) =>
-    (i ? '<span class="sep">/</span>' : '') + (href ? `<a href="${href}">${esc(label)}</a>` : `<span>${esc(label)}</span>`)
+    (i ? '<span class="sep">/</span>' : '') + (href ? `<a class="c${i}" href="${href}">${esc(label)}</a>` : `<span class="c${i}">${esc(label)}</span>`)
   ).join('') + '</nav></div>';
 }
 
