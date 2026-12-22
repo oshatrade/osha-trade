@@ -567,3 +567,13 @@ footer .muted{color:#8E8B84}
   .bs-logo{height:52px;max-width:100%}
   .bs-name{font-size:13px}
 }
+
+/* product card text never runs under the button: name clamps, card grows, button owns its row */
+.grid-models{align-items:stretch}
+.model-card{display:flex;flex-direction:column;height:auto;overflow:visible}
+.model-card .model-body{flex:1 1 auto;display:flex;flex-direction:column;min-height:0}
+.model-card .model-name{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:2.9em}
+.model-card .model-actions{margin-top:auto;padding-top:8px}
+@media (max-width:820px){
+  .model-card .model-name{-webkit-line-clamp:3;min-height:4.2em}
+}
