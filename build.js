@@ -875,8 +875,8 @@ ${index.map((it) => `    <li data-s="${esc((it.c + ' ' + it.n + ' ' + it.e + ' '
   // Bytes must stay exact - Google and IndexNow match the file content verbatim.
   fs.writeFileSync(path.join(OUT, 'google2c8c72f405a19cb4.html'),
     'google-site-verification: google2c8c72f405a19cb4.html\n', 'utf8');
-  fs.writeFileSync(path.join(OUT, '7e64f72f9894ecf9e63305b32b532b3d.txt'),
-    '7e64f72f9894ecf9e63305b32b532b3d\n', 'utf8');
+  fs.writeFileSync(path.join(OUT, '51e99a3619d51519be5d099142ed3b69.txt'),
+    '51e99a3619d51519be5d099142ed3b69\n', 'utf8');
 
   console.log(`built ${uniq.length} urls, ${rows.length} models (${withImg} with images), ${brandsWithModels.length} brands -> ${OUT}`);
 }
