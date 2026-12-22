@@ -674,3 +674,56 @@ footer .muted{color:#8E8B84}
   .cart-thumb{width:56px;height:56px}
   .cart-row{grid-template-columns:56px 1fr}
 }
+
+/* ===================== design system v2 (stage 1) =====================
+   Same identity, tighter system: ink bands for chrome, hairline rules,
+   one spacing scale, one radius set, soft elevation instead of pastels. */
+:root{
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:64px;
+  --r-sm:8px; --r-md:12px; --r-lg:16px;
+  --hair:1px solid var(--line);
+  --shadow-1:0 1px 2px rgba(17,17,16,.05), 0 10px 24px rgba(17,17,16,.05);
+  --shadow-2:0 2px 8px rgba(17,17,16,.07), 0 22px 44px rgba(17,17,16,.09);
+  --radius:12px;
+}
+/* --- header: ink band, paper type, orange accent --- */
+.site-head{background:rgba(17,17,16,.96);border-bottom:1px solid rgba(244,242,236,.13);
+  backdrop-filter:blur(14px);color:var(--paper)}
+.head-top{color:rgba(244,242,236,.66);border-bottom:1px solid rgba(244,242,236,.1)}
+.head-top a{color:rgba(244,242,236,.9)}
+.head-top .ht-wa{color:var(--orange);font-weight:600}
+.site-head .nav a{color:rgba(244,242,236,.85)}
+.site-head .nav a:hover{color:var(--orange)}
+.site-head .brandmark img{filter:none}
+.site-head .searchbox{background:#1B1A18;border:1px solid rgba(244,242,236,.16)}
+.site-head .searchbox input{color:var(--paper)}
+.site-head .searchbox input::placeholder{color:rgba(244,242,236,.45)}
+.site-head .searchbox button{background:var(--orange);color:#fff;border-radius:0 var(--r-sm) var(--r-sm) 0}
+.site-head .searchbox button:hover{background:#E63E0F}
+.site-head .cart-link{color:var(--paper);border-color:rgba(244,242,236,.2)}
+.site-head .burger{border:1px solid rgba(244,242,236,.22);background:transparent}
+.site-head .burger span{background:var(--paper)}
+.site-head .mobile-menu{background:#151412;color:var(--paper)}
+.site-head .mobile-menu a{color:rgba(244,242,236,.9)}
+/* --- hero: ink band with the product on paper --- */
+.hero{background:var(--ink);border-bottom:1px solid #232220;color:var(--paper)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(244,242,236,.045) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(244,242,236,.045) 1px,transparent 1px);
+  background-size:64px 64px;mask-image:radial-gradient(120% 90% at 80% 30%,#000 25%,transparent 75%)}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{color:var(--paper)}
+.hero p.lead{color:rgba(244,242,236,.72)}
+.hero .kicker,.hero .eyebrow{color:var(--orange)}
+.hero-art::before{background:radial-gradient(closest-side,rgba(255,73,23,.22),transparent 72%)}
+.hero-art img{filter:drop-shadow(0 26px 44px rgba(0,0,0,.5));mix-blend-mode:normal}
+.hero .btn-ghost{border-color:rgba(244,242,236,.28);color:var(--paper)}
+.hero .btn-ghost:hover{border-color:var(--orange);color:var(--orange)}
+/* --- cards: hairline + soft elevation --- */
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-1)}
+.card:hover{box-shadow:var(--shadow-2);border-color:var(--line-2)}
+.model-card{border-radius:var(--r-md)}
+.chip{border-radius:999px;background:var(--paper-2);border:1px solid var(--line)}
+/* --- footer: already ink, just tighten the rhythm --- */
+footer{padding:var(--s8) 0 var(--s6)}
+.foot-grid h4{letter-spacing:.06em;text-transform:none}

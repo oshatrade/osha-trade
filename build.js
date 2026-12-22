@@ -213,7 +213,7 @@ ${ld}
     </span>
   </div>
   <div class="head-in">
-    <a class="brandmark" href="/"><img src="/assets/img/logo-ar-ink.png" alt="أوشا تريد" width="120" height="40"></a>
+    <a class="brandmark" href="/"><img src="/assets/img/logo-ar-white.png" alt="أوشا تريد" width="120" height="40"></a>
     <nav class="nav">
       <a href="/">الرئيسية</a>
       <a href="/brands/">البراندات</a>
@@ -572,7 +572,7 @@ function build(rows) {
   <aside class="rail">
     <div class="rail-block">
       <h2>الفئات</h2>
-      ${catKeys.map((c) => `<a href="/b/${b}/${c}/"><span>${esc(catName(b, c))}</span><b>${cats[c].length}</b></a>`).join('')}
+      ${catKeys.map((c) => `<a href="/b/${b}/${c}/"><span>${esc(catName(b, c))}</span></a>`).join('')}
     </div>
     <div class="rail-block rail-cta">
       <b>محتاج عرض سعر؟</b>
@@ -604,7 +604,7 @@ function build(rows) {
   <aside class="rail">
     <div class="rail-block">
       <h2>فئات ${esc(meta.ar)}</h2>
-      ${catKeys.map((k) => `<a href="/b/${b}/${k}/"${k === c ? ' class="on"' : ''}><span>${esc(catName(b, k))}</span><b>${cats[k].length}</b></a>`).join('')}
+      ${catKeys.map((k) => `<a href="/b/${b}/${k}/"${k === c ? ' class="on"' : ''}><span>${esc(catName(b, k))}</span></a>`).join('')}
     </div>
     <div class="rail-block rail-cta">
       <b>عايز تسأل عن موديل؟</b>
