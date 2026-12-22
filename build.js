@@ -452,7 +452,7 @@ function build(rows) {
   const catName = (b, c) => (CATS[b + '|' + c] || [c, ''])[0];
 
   /* official brand logos, taken from each manufacturer's own site */
-  const BRAND_LOGO = { uniview: 'logo-uniview.webp', zkteco: 'logo-zkteco.webp', tplink: 'logo-tplink.webp' };
+  const BRAND_LOGO = { uniview: 'logo-uniview.webp', zkteco: 'logo-zkteco.webp', tplink: 'logo-tplink.webp', mercusys: 'logo-mercusys.svg' };
   const brandHeroBlock = (b, compact) => {
     const ms = byBrand[b]; const meta = BRANDS[b];
     const cats = [...new Set(ms.map((m) => m.cat))];
