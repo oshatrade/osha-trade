@@ -319,6 +319,7 @@ function addData(m) {
   return JSON.stringify({
     model: m.model, name: m.name_ar, brand: (BRANDS[m.brand] && BRANDS[m.brand].ar) || m.brand_ar || m.brand,
     img: imgOk(m.image) ? '/assets/img/' + m.image : '', url: modelUrl(m), price: m.price || 0,
+    blend: blendCls(m.image).trim() === 'blend',
   }).replace(/'/g, '&#39;');
 }
 

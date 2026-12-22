@@ -89,7 +89,7 @@
 
     list.innerHTML = items.map(function(i){
       var glyph = '<span class="thumb-ph"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="14" width="40" height="24" rx="4"/><path d="M16 14l3-4h10l3 4"/><circle cx="24" cy="26" r="7"/></svg></span>';
-      var thumb = glyph + (i.img ? '<img src="' + i.img + '" alt="" onerror="this.remove()">' : '');
+      var thumb = glyph + (i.img ? '<img class="' + (i.blend ? 'blend' : '') + '" src="' + i.img + '" alt="" onerror="this.remove()">' : '');
       var unit = priceOf(i), line = unit ? fmt(unit * (parseInt(i.qty,10)||1)) : 'عند الطلب';
       return '<div class="cart-row">' +
         '<div class="cart-thumb">' + thumb + '</div>' +
