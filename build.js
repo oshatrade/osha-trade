@@ -1,37 +1,51 @@
 #!/usr/bin/env node
-/* Osha Trade catalogue generator: data/catalogue.csv -> dist/ */
+/* Osha Trade catalogue generator.
+ * INPUT OF TRUTH: data/catalogue.csv  (see README.md — edit the CSV, the build reads it)
+ * OUTPUT: dist/  — Arabic at the root, English later at /en/.
+ */
 'use strict';
 const fs = require('fs');
 const path = require('path');
 
 const ROOT = __dirname;
 const OUT = path.join(ROOT, 'dist');
-const DATA = process.argv[2] || path.join(ROOT, 'data', 'catalogue.json');
-const BASE = process.env.SITE_URL || 'https://osha-trade.pages.dev';
+const DATA = process.argv[2] || path.join(ROOT, 'data', 'catalogue.csv');
+const BASE = (process.env.SITE_URL || 'https://osha-trade.pages.dev').replace(/\/$/, '');
 
 const PHONE_LOCAL = '01015777945';
 const PHONE_INTL = '201015777945';
 const ADDRESS = 'باب اللوق — وسط البلد، القاهرة';
-const SITE_NAME = 'أوشا تريد | Osha Trade';
+const SITE_NAME = 'أوشا تريد';
+const NAME_AR = 'أوشا تريد';
+const CORE = 'كاميرات مراقبة';
+
+/* Every <title> pairs the brand with «كاميرات مراقبة»: "أوشا تريد" alone collides
+   with OSHA safety-training sites. */
+const T = (page) => `${page} | ${NAME_AR} — ${CORE}`;
 
 const BRANDS = {
   uniview: {
-    en: 'Uniview', ar: 'يونيفيو',
-    tag: 'كاميرات IP وكاميرات HD أنالوج ومسجلات NVR وDVR',
-    desc: 'خط يونيفيو الكامل: كاميرات IP بدقة 5 ميجابكسل، كاميرات توريت أنالوج بخرج TVI/AHD/CVI/CVBS، ومسجلات NVR وDVR بقنوات مختلفة. كل موديل بصفحة فيها مواصفاته وأمر الشراء على واتساب.',
+    en: 'Uniview', ar: 'يوني فيو', alt: ['UNV', 'يونيفيو', 'يوني فيو'],
+    tag: 'كاميرات IP وكاميرات أنالوج HD ومسجلات NVR وDVR',
+    desc: 'خط يوني فيو (UNV) الكامل: كاميرات IP بدقة 5 ميجابكسل، كاميرات توريت وبوليت أنالوج بخرج TVI/AHD/CVI/CVBS، ومسجلات NVR وDVR هجينة بقنوات مختلفة. كل موديل بصفحة فيها مواصفاته وأمر الشراء على واتساب.',
   },
   zkteco: {
-    en: 'ZKTeco', ar: 'زد كي تيكو',
-    tag: 'أجهزة الحضور والانصراف والتحكم في الدخول',
-    desc: 'أجهزة بصمة ووجه للحضور والانصراف والتحكم في دخول الأبواب: موديلات USB بسيطة، وموديلات شبكة TCP/IP، وأجهزة بشاشة وكاميرا.',
+    en: 'ZKTeco', ar: 'زد كي تيكو', alt: ['ZKTeco'],
+    tag: 'أجهزة الحضور والانصراف والأكسس كنترول',
+    desc: 'أجهزة بصمة ووجه للحضور والانصراف والتحكم في دخول الأبواب: موديلات USB بسيطة، وموديلات شبكة TCP/IP، وأجهزة بشاشة وكاميرا وقارئ كارت.',
   },
   tplink: {
-    en: 'TP-Link', ar: 'تي بي لينك',
-    tag: 'كاميرات Tapo، راوترات، مقويات شبكة، سويتشات، وكروت شبكة',
-    desc: 'خط TP-Link الكامل: كاميرات Tapo المنزلية، راوترات ADSL والراوترات اللاسلكية، مقويات الشبكة، سويتشات PoE وعادية، وكروت ومحولات الشبكة.',
+    en: 'TP-Link', ar: 'تي بي لينك', alt: ['TP-Link', 'تي بي لينك'],
+    tag: 'راوترات، مقويات شبكة، سويتشات، وكروت شبكة',
+    desc: 'شبكات TP-Link: راوترات ADSL ولاسلكية، مقويات شبكة، سويتشات PoE وعادية، وكروت ومحولات شبكة.',
+  },
+  tapo: {
+    en: 'Tapo', ar: 'تابو', alt: ['Tapo'],
+    tag: 'كاميرات منزلية واي فاي',
+    desc: 'كاميرات Tapo المنزلية بالواي فاي: رؤية ليلية، تنبيهات حركة، وتسجيل على كارت ميموري.',
   },
   mercusys: {
-    en: 'Mercusys', ar: 'ميركوسيس',
+    en: 'Mercusys', ar: 'ميركوسيس', alt: ['Mercusys'],
     tag: 'كاميرات، سويتشات، مقويات، ومحولات شبكة',
     desc: 'خط Mercusys: كاميرات مراقبة، سويتشات، مقويات شبكة، ومحولات — نفس مجموعة TP-Link باقتصادي.',
   },
@@ -39,12 +53,12 @@ const BRANDS = {
 
 const CATS = {
   'uniview|ip-cameras': ['كاميرات IP', 'كاميرات شبكة بدقة 5 ميجابكسل، PoE، تسجيل على كارت ميموري أو على الـNVR.'],
-  'uniview|hd-cameras': ['كاميرات HD أنالوج', 'كاميرات توريت وبوليت بخرج BNC تدعم TVI / AHD / CVI / CVBS — تتوصل على مسجلات XVR.'],
+  'uniview|hd-cameras': ['كاميرات أنالوج HD (AHD/TVI)', 'كاميرات توريت وبوليت بخرج BNC تدعم TVI / AHD / CVI / CVBS — تتوصل على مسجلات DVR الهجينة (XVR).'],
   'uniview|nvr': ['مسجلات NVR', 'مسجلات شبكة لتسجيل كاميرات IP — من 4 قنوات لحد 32 قناة.'],
-  'uniview|xvr': ['مسجلات XVR', 'مسجلات هجينة تجمع الكاميرات الأنالوج وكاميرات IP على جهاز واحد.'],
+  'uniview|xvr': ['مسجلات DVR هجين (XVR)', 'مسجلات DVR هجينة تجمع الكاميرات الأنالوج وكاميرات IP على جهاز واحد.'],
   'zkteco|time-attendance': ['الحضور والانصراف', 'أجهزة بصمة لتسجيل حضور الموظفين وتقارير الرواتب.'],
-  'zkteco|access-control': ['بصمة ووجه للتحكم في الدخول', 'أجهزة تحكم في دخول الأبواب بالوجه والبصمة والكارت.'],
-  'tplink|tapo-cameras': ['كاميرات Tapo', 'كاميرات مراقبة منزلية من Tapo — Wi-Fi، رؤية ليلية، وكشف حركة.'],
+  'zkteco|access-control': ['أكسس كنترول (بصمة ووجه)', 'أجهزة تحكم في دخول الأبواب بالوجه والبصمة والكارت.'],
+  'tapo|tapo-cameras': ['كاميرات Tapo', 'كاميرات مراقبة منزلية من Tapo — Wi-Fi، رؤية ليلية، وكشف حركة.'],
   'tplink|routers': ['راوترات', 'راوترات لاسلكية وراوترات ADSL/VDSL.'],
   'tplink|extenders': ['مقويات الشبكة', 'مقويات Wi-Fi لتوسيع التغطية في المنزل أو المكتب.'],
   'tplink|switches': ['سويتشات', 'سويتشات شبكة عادية وسويتشات PoE لتغذية الكاميرات.'],
@@ -53,6 +67,24 @@ const CATS = {
   'mercusys|switches': ['سويتشات', 'سويتشات شبكة Mercusys.'],
   'mercusys|extenders': ['مقويات', 'مقويات شبكة Mercusys.'],
   'mercusys|adapters': ['محولات', 'محولات شبكة Mercusys.'],
+};
+
+/* Brand/category copy lives in data/meta.json, generated by data/models.py. */
+try {
+  const meta = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'meta.json'), 'utf8'));
+  (meta.brands || []).forEach((b) => {
+    if (!BRANDS[b.id]) BRANDS[b.id] = {};
+    Object.assign(BRANDS[b.id], { en: b.name_en, ar: b.name_ar, tag: b.tag_ar, desc: b.desc_ar });
+  });
+  (meta.categories || []).forEach((c) => { CATS[c.brand + '|' + c.id] = [c.name_ar, c.desc_ar]; });
+} catch (e) { /* fall back to the inline copy above */ }
+
+const TRUST = {
+  warranty: 'ضمان المورّد — مدة الضمان لكل براند بتتأكد معاك في عرض السعر',
+  wholesale: 'أسعار جملة للتجار والموزعين والمقاولين — أقل كمية للطلب بتتحدد حسب الموديل',
+  delivery: 'التوريد والاستلام: من المخزن في باب اللوق أو شحن للمحافظات — التفاصيل في عرض السعر',
+  returns: 'الاستبدال في حالة عيب الصناعة حسب سياسة المورّد — بنراجع كل حالة على واتساب',
+  legal: 'بيانات قانونية (سجل تجاري / بطاقة ضريبية): تُضاف بعد تأكيدها من صاحب النشاط',
 };
 
 const esc = (s) => String(s == null ? '' : s)
@@ -87,63 +119,107 @@ function parseCSV(text) {
 }
 
 function readRows(file) {
-  const doc = JSON.parse(fs.readFileSync(file, 'utf8'));
-  const brandAr = {}; doc.brands.forEach((b) => { brandAr[b.id] = b.name_ar; });
-  const catAr = {}; doc.categories.forEach((c) => { catAr[c.id] = c.name_ar; });
-  const out = doc.models.filter((m) => m.visible !== false).map((m) => ({
-    brand: m.brand, brand_ar: brandAr[m.brand] || m.brand,
-    cat: m.category, cat_ar: catAr[m.category] || m.category,
-    model: m.model, name: m.name_ar || m.model,
-    quick: (m.quick || []).map((q) => q.ar || q.en || '').filter(Boolean),
-    specs: (m.specs || []).filter((x) => x.label_ar && x.value).map((x) => [x.label_ar, x.value]),
-    image: m.image || '', sort: m.sort || 0,
+  const recs = parseCSV(fs.readFileSync(file, 'utf8'));
+  const out = recs.filter((r) => r.model && String(r.visible).toLowerCase() !== 'false').map((r) => ({
+    brand: r.brand, cat: r.category, model: r.model,
+    name_ar: r.name_ar || r.model, name_en: r.name_en || '',
+    quick_ar: (r.quick_ar || '').split('|').map((s) => s.trim()).filter(Boolean),
+    quick_en: (r.quick_en || '').split('|').map((s) => s.trim()).filter(Boolean),
+    specs: (r.specs || '').split('||').map((chunk) => {
+      const [lab, ...rest] = chunk.split('::');
+      const val = rest.join('::').trim();
+      const [la, le] = lab.split('|').map((s) => s.trim());
+      return [la || le || '', le || la || '', val];
+    }).filter((s) => s[0] && s[2]),
+    image: r.image || '', sort: parseInt(r.sort, 10) || 0,
+    pair_with: (r.pair_with || '').split('|').map((s) => s.trim()).filter(Boolean),
   }));
   out.sort((a, b) => (a.brand < b.brand ? -1 : a.brand > b.brand ? 1 : 0) || a.sort - b.sort || (a.model < b.model ? -1 : 1));
   return out;
 }
 
-const HEAD = (title, desc) => `<!doctype html>
+/* webp dimensions straight from the file header, so every <img> carries
+   width/height and the grid cannot reflow. */
+function webpSize(file) {
+  try {
+    const b = fs.readFileSync(file);
+    if (b.toString('ascii', 0, 4) !== 'RIFF') return null;
+    const fmt = b.toString('ascii', 12, 16);
+    if (fmt === 'VP8X') return [1 + b.readUIntLE(24, 3), 1 + b.readUIntLE(27, 3)];
+    if (fmt === 'VP8L') {
+      const bits = b.readUInt32LE(21);
+      return [1 + (bits & 0x3FFF), 1 + ((bits >> 14) & 0x3FFF)];
+    }
+    if (fmt === 'VP8 ') return [b.readUInt16LE(26) & 0x3FFF, b.readUInt16LE(28) & 0x3FFF];
+  } catch (e) { /* fall through */ }
+  return null;
+}
+
+const imgPath = (f) => path.join(ROOT, 'assets', 'img', f);
+const imgOk = (f) => !!f && fs.existsSync(imgPath(f));
+
+const HEAD = (title, desc, opts) => {
+  opts = opts || {};
+  const ld = (opts.jsonld || []).map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join('\n');
+  return `<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
+${opts.noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="index,follow">'}
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="${esc(SITE_NAME)}">
 <link rel="icon" href="/assets/img/favicon.png">
 <link rel="stylesheet" href="/assets/style.css">
+${ld}
 </head>
 <body>
 <header class="site-head"><div class="wrap head-in">
-  <a class="brandmark" href="/"><img src="/assets/img/logo-ar-ink.png" alt="أوشا تريد"></a>
+  <a class="brandmark" href="/"><img src="/assets/img/logo-ar-ink.png" alt="أوشا تريد" width="120" height="40"></a>
   <nav class="nav">
     <a href="/">الرئيسية</a>
     <a href="/brands/">البراندات</a>
-    <a href="/contact/">تواصل معنا</a>
+    <a href="/models/">كل الموديلات</a>
+    <a href="/contact/">تواصل</a>
   </nav>
+  <form class="searchbox" action="/models/" method="get" role="search">
+    <input type="search" name="q" placeholder="اكتب كود الموديل — مثال IPC2315" aria-label="ابحث بكود الموديل">
+    <button type="submit" aria-label="بحث">بحث</button>
+  </form>
   <div class="head-actions">
     <a class="cart-link" href="/cart/">السلة <span class="cart-count" data-n="0">0</span></a>
   </div>
 </div></header>
 <main>
 `;
+};
 
-const FOOT = `</main>
-<!-- deploy:git -->
+const footBrands = (brandsWithModels) => brandsWithModels.map((b) =>
+  `<a href="/b/${b}/">${esc(BRANDS[b] ? BRANDS[b].ar : b)}</a>`).join('\n      ');
+
+const FOOT = (brandsWithModels) => `</main>
 <footer><div class="wrap">
+  <div class="trust">
+    <div><b>الضمان</b><span>${esc(TRUST.warranty)}</span></div>
+    <div><b>جملة</b><span>${esc(TRUST.wholesale)}</span></div>
+    <div><b>التوريد</b><span>${esc(TRUST.delivery)}</span></div>
+    <div><b>الاستبدال</b><span>${esc(TRUST.returns)}</span></div>
+  </div>
   <div class="foot-grid">
     <div>
-      <img class="foot-logo" src="/assets/img/logo-ar-white.png" alt="أوشا تريد">
+      <img class="foot-logo" src="/assets/img/logo-ar-white.png" alt="أوشا تريد" width="140" height="44">
       <p class="small muted">توريد كاميرات المراقبة وأنظمة الأمن — جملة للتجار والموزعين والمقاولين.</p>
     </div>
     <div>
       <h4>الكتالوج</h4>
       <a href="/brands/">كل البراندات</a>
-      <a href="/b/uniview/">يونيفيو</a>
-      <a href="/b/zkteco/">ZKTeco</a>
-      <a href="/b/tapo/">Tapo</a>
+      ${footBrands(brandsWithModels)}
+      <a href="/models/">كل الموديلات</a>
     </div>
     <div>
       <h4>تواصل</h4>
@@ -153,45 +229,47 @@ const FOOT = `</main>
     </div>
   </div>
   <div class="copy">
-    <span>© أوشا تريد — الأسعار عند الطلب.</span>
+    <span>© أوشا تريد — كاميرات مراقبة وأنظمة أمنية. الأسعار عند الطلب.</span>
     <span>${esc(ADDRESS)}</span>
+    <span class="legal">${esc(TRUST.legal)}</span>
   </div>
 </div></footer>
 <script src="/assets/app.js"></script>
 </body></html>
 `;
 
-const layout = (title, desc, body) => HEAD(title, desc) + body + FOOT;
-
 const CAM_SVG = '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="14" width="40" height="24" rx="4"/><path d="M16 14l3-4h10l3 4"/><circle cx="24" cy="26" r="7"/><circle cx="24" cy="26" r="2.5"/></svg>';
-
-const imgOk = (f) => !!f && fs.existsSync(path.join(ROOT, 'assets', 'img', f));
 
 function mediaBlock(m, cls) {
   cls = cls || 'model-media';
-  if (imgOk(m.image)) return `<div class="${cls}"><img src="/assets/img/${esc(m.image)}" alt="${esc(m.model)}" loading="lazy"></div>`;
+  if (imgOk(m.image)) {
+    const dim = webpSize(imgPath(m.image));
+    const wh = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
+    return `<div class="${cls}"><img src="/assets/img/${esc(m.image)}" alt="${esc(m.model)} — ${esc(m.name_ar)}" loading="lazy" decoding="async"${wh}></div>`;
+  }
   return `<div class="${cls}"><div class="media-ph">${CAM_SVG}<span>صورة قريبًا</span></div></div>`;
 }
 
+const modelUrl = (m) => `/b/${m.brand}/${m.cat}/${slug(m.model)}/`;
+
 function addData(m) {
   return JSON.stringify({
-    model: m.model, name: m.name, brand: m.brand_ar || m.brand,
-    img: imgOk(m.image) ? '/assets/img/' + m.image : '',
-    url: `/b/${m.brand}/${m.cat}/${slug(m.model)}/`,
+    model: m.model, name: m.name_ar, brand: m.brand_ar || m.brand,
+    img: imgOk(m.image) ? '/assets/img/' + m.image : '', url: modelUrl(m),
   }).replace(/'/g, '&#39;');
 }
 
 function modelCard(m) {
-  const chips = m.quick.slice(0, 4).map((c) => `<span class="chip">${esc(c)}</span>`).join('');
-  const url = `/b/${m.brand}/${m.cat}/${slug(m.model)}/`;
+  const chips = m.quick_ar.slice(0, 4).map((c) => `<span class="chip">${esc(c)}</span>`).join('');
+  const url = modelUrl(m);
   return `<article class="card model-card">
   ${mediaBlock(m)}
   <div class="model-body">
     <div class="model-code">${esc(m.model)}</div>
-    <div class="model-name">${esc(m.name)}</div>
+    <h3 class="model-name"><a href="${url}">${esc(m.name_ar)}</a></h3>
+    ${m.name_en ? `<div class="model-en" dir="ltr">${esc(m.name_en)}</div>` : ''}
     <div class="chips">${chips}</div>
     <div class="model-actions">
-      <a class="btn btn-ghost btn-sm" href="${url}">التفاصيل</a>
       <button class="btn btn-primary btn-sm" type="button" data-add='${addData(m)}'>أضف للسلة</button>
     </div>
   </div>
@@ -204,10 +282,81 @@ function crumbs(items) {
   ).join('') + '</nav></div>';
 }
 
+function crumbLD(items) {
+  return {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: items.map(([label, href], i) => ({
+      '@type': 'ListItem', position: i + 1, name: label,
+      ...(href ? { item: BASE + href } : {}),
+    })),
+  };
+}
+
+function itemListLD(items, name) {
+  return {
+    '@context': 'https://schema.org', '@type': 'ItemList', name,
+    numberOfItems: items.length,
+    itemListElement: items.map((it, i) => ({
+      '@type': 'ListItem', position: i + 1, name: it.name, url: BASE + it.url,
+    })),
+  };
+}
+
+const ORG_LD = {
+  '@context': 'https://schema.org',
+  '@type': ['Organization', 'LocalBusiness', 'ElectronicsStore'],
+  name: 'أوشا تريد',
+  alternateName: 'Osha Trade',
+  description: 'أوشا تريد — موزع معتمد يونيفيو (UNV) — توريد كاميرات مراقبة وأنظمة أمنية بالجملة للتجار والموزعين والمقاولين.',
+  url: BASE,
+  telephone: '+20' + PHONE_INTL.slice(2),
+  image: BASE + '/assets/img/logo-ar-ink.png',
+  logo: BASE + '/assets/img/logo-ar-ink.png',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'باب اللوق',
+    addressLocality: 'القاهرة',
+    addressRegion: 'القاهرة',
+    addressCountry: 'EG',
+  },
+  areaServed: { '@type': 'Country', name: 'مصر' },
+  currenciesAccepted: 'EGP',
+  brands: Object.keys(BRANDS).map((b) => ({ '@type': 'Brand', name: BRANDS[b].en })),
+  sameAs: ['https://wa.me/' + PHONE_INTL],
+};
+
+function productLD(m, catName, brandName) {
+  const o = {
+    '@context': 'https://schema.org', '@type': 'Product',
+    name: `${m.model} — ${m.name_ar}`,
+    sku: m.model, mpn: m.model,
+    description: `${m.name_ar}. ${m.name_en || ''} — ${catName} من ${brandName}. السعر عند الطلب.`.trim(),
+    brand: { '@type': 'Brand', name: brandName },
+    category: catName,
+    additionalProperty: m.specs.slice(0, 20).map(([la, le, v]) => ({
+      '@type': 'PropertyValue', name: le || la, value: v,
+    })),
+  };
+  if (imgOk(m.image)) o.image = BASE + '/assets/img/' + m.image;
+  return o; // no offers block: there is no published price, and a fake one is worse than none
+}
+
 function write(p, content) {
   const full = p.endsWith('/') ? path.join(OUT, p.replace(/^\/|\/$/g, ''), 'index.html') : path.join(OUT, p.replace(/^\//, ''));
   fs.mkdirSync(path.dirname(full), { recursive: true });
   fs.writeFileSync(full, content, 'utf8');
+}
+
+/* Compatible recorders for a camera: the recorder's own limits decide, so a
+   5MP analog camera never points at a box that records 1080P Lite. */
+function recordersFor(m, all) {
+  if (m.pair_with.length) return all.filter((x) => m.pair_with.includes(x.model));
+  if (m.cat === 'hd-cameras') {
+    const five = /5MP/i.test(m.name_en || '');
+    return all.filter((x) => x.cat === 'xvr' && (!five || /5MP/i.test(x.specs.map((s) => s[2]).join(' '))));
+  }
+  if (m.cat === 'ip-cameras') return all.filter((x) => x.cat === 'nvr');
+  return [];
 }
 
 function build(rows) {
@@ -216,15 +365,18 @@ function build(rows) {
   fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true });
 
   const byBrand = {};
-  Object.keys(BRANDS).forEach((b) => { byBrand[b] = []; });
   rows.forEach((m) => { (byBrand[m.brand] = byBrand[m.brand] || []).push(m); });
-  const brandsWithModels = Object.keys(byBrand).filter((b) => byBrand[b].length);
+  const brandsWithModels = Object.keys(BRANDS).filter((b) => (byBrand[b] || []).length);
   const n = rows.length;
+  const withImg = rows.filter((m) => imgOk(m.image)).length;
+  const layout = (title, desc, body, opts) => HEAD(title, desc, opts) + body + FOOT(brandsWithModels);
+  const waAsk = `https://wa.me/${PHONE_INTL}`;
+  const catName = (b, c) => (CATS[b + '|' + c] || [c, ''])[0];
 
-  const brandCards = Object.keys(BRANDS).map((b) => {
-    const ms = byBrand[b] || [];
+  /* ---------------- home ---------------- */
+  const brandCards = brandsWithModels.map((b) => {
+    const ms = byBrand[b]; const meta = BRANDS[b];
     const cats = new Set(ms.map((m) => m.cat));
-    const meta = BRANDS[b];
     return `<a class="card" href="/b/${b}/">
   <div class="kicker">${esc(meta.en)}</div>
   <h3>${esc(meta.ar)}</h3>
@@ -233,25 +385,33 @@ function build(rows) {
 </a>`;
   }).join('');
 
-  write('index.html', layout(`${SITE_NAME} — توريد كاميرات مراقبة وأنظمة أمنية`,
-    'أوشا تريد: توريد كاميرات مراقبة وأنظمة أمنية بأسعار الجملة — كتالوج براندات وفئات وموديلات، والطلب بعرض سعر على واتساب.', `
+  const featured = rows.filter((m) => imgOk(m.image)).slice(0, 8);
+  const catBlocks = brandsWithModels.flatMap((b) => {
+    const cats = [...new Set(byBrand[b].map((m) => m.cat))];
+    return cats.map((c) => ({ b, c, n: byBrand[b].filter((m) => m.cat === c).length }));
+  }).map(({ b, c, n: cn }) => `<a class="card cat-card" href="/b/${b}/${c}/">
+  <div class="kicker">${esc(BRANDS[b].en)}</div><h3>${esc(catName(b, c))}</h3>
+  <div class="count">${cn} موديل</div></a>`).join('');
+
+  write('index.html', layout(T('توريد كاميرات مراقبة وأنظمة أمنية بالجملة — القاهرة'),
+    'أوشا تريد: توريد كاميرات مراقبة وأنظمة أمنية بالجملة — كتالوج براندات وفئات وموديلات بمواصفات من كتالوج المُصنّع، والطلب بعرض سعر على واتساب.', `
 <section class="hero"><div class="wrap hero-in hero-grid">
   <div>
   <div class="eyebrow">توريد جملة — ${esc(ADDRESS)}</div>
   <h1>كاميرات مراقبة وأنظمة أمنية — توريد للتجار والموزعين</h1>
-  <p class="lead">أوشا تريد بتورّد كاميرات المراقبة وأجهزة الحضور والتحكم في الدخول بأسعار الجملة. الكتالوج مقسّم براند ← فئة ← موديل، وكل موديل بصفحة فيها مواصفاته. السعر بيتبعت بعرض على واتساب.</p>
+  <p class="lead">أوشا تريد موزع معتمد يونيفيو (UNV) وبتورّد كاميرات المراقبة وأجهزة الحضور والأكسس كنترول بأسعار الجملة. الكتالوج مقسّم براند ← فئة ← موديل، وكل موديل بصفحة فيها مواصفاته من كتالوج المُصنّع. السعر بيتبعت بعرض على واتساب.</p>
   <div class="hero-cta">
     <a class="btn btn-primary" href="/brands/">تصفح الكتالوج</a>
     <a class="btn btn-ghost" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">كلّمنا على واتساب</a>
   </div>
   </div>
-  <div class="hero-art"><img src="/assets/img/ipc2125lb.webp" alt="كاميرا يونيفيو IPC2125LB-AF40K-A2"></div>
+  <div class="hero-art"><img src="/assets/img/ipc2125lb.webp" alt="كاميرا يوني فيو IPC2125LB-AF40K-A2" width="1000" height="428"></div>
 </div>
 <div class="wrap">
   <div class="stats">
     <div class="stat"><b>${brandsWithModels.length}</b><span>براندات في الكتالوج</span></div>
     <div class="stat"><b>${n}</b><span>موديل بصفحة ومواصفات</span></div>
-    <div class="stat"><b>عرض سعر</b><span>الطلب على واتساب</span></div>
+    <div class="stat"><b>${withImg}</b><span>موديل بصورته الرسمية</span></div>
     <div class="stat"><b dir="ltr">${esc(PHONE_LOCAL)}</b><span>للطلب والاستفسار</span></div>
   </div>
 </div></section>
@@ -262,6 +422,17 @@ function build(rows) {
     <a class="btn btn-ghost btn-sm" href="/brands/">كل البراندات</a>
   </div>
   <div class="grid grid-brands">${brandCards}</div>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <div class="sec-head"><div><h2>الفئات</h2><p>كاميرات، مسجلات، حضور وانصراف، أكسس كنترول، وشبكات.</p></div></div>
+  <div class="grid grid-cats">${catBlocks}</div>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <div class="sec-head"><div><h2>موديلات مختارة</h2><p>أكثر الموديلات طلبًا عند التجار.</p></div>
+  <a class="btn btn-ghost btn-sm" href="/models/">كل الموديلات</a></div>
+  <div class="grid grid-models">${featured.map(modelCard).join('')}</div>
 </div></section>
 
 <section class="block"><div class="wrap">
@@ -281,97 +452,97 @@ function build(rows) {
     <div class="info"><span>الطلب</span><b>عرض سعر على واتساب</b></div>
   </div>
 </div></section>
-`));
+`, { jsonld: [ORG_LD, crumbLD([['الرئيسية', '/']])] }));
 
-  const allBrandCards = Object.keys(BRANDS).map((b) => {
-    const ms = byBrand[b] || [];
-    const meta = BRANDS[b];
+  /* ---------------- /brands/ ---------------- */
+  const allBrandCards = brandsWithModels.map((b) => {
+    const ms = byBrand[b]; const meta = BRANDS[b];
     return `<a class="card" href="/b/${b}/">
   <div class="kicker">${esc(meta.en)}</div><h3>${esc(meta.ar)}</h3>
   <p class="small muted">${esc(meta.desc)}</p>
   <div class="count">${ms.length} موديل</div></a>`;
   }).join('');
-
-  write('brands/index.html', layout('البراندات — ' + SITE_NAME, 'براندات أوشا تريد: Uniview و ZKTeco و Tapo.',
-    crumbs([['الرئيسية', '/'], ['البراندات', null]]) + `
+  write('brands/index.html', layout(T('البراندات'),
+    'براندات أوشا تريد في كاميرات المراقبة وأنظمة الأمن: ' + brandsWithModels.map((b) => BRANDS[b].en).join(' و ') + '.', crumbs([['الرئيسية', '/'], ['البراندات', null]]) + `
 <div class="wrap page-head"><h1>البراندات</h1>
 <p>اختار البراند، وبعدين الفئة، وبعدين الموديل.</p></div>
-<section class="block" style="border-bottom:0"><div class="wrap"><div class="grid grid-brands">${allBrandCards}</div></div></section>`));
+<section class="block" style="border-bottom:0"><div class="wrap"><div class="grid grid-brands">${allBrandCards}</div></div></section>`,
+  { jsonld: [crumbLD([['الرئيسية', '/'], ['البراندات', '/brands/']]),
+    itemListLD(brandsWithModels.map((b) => ({ name: BRANDS[b].ar, url: `/b/${b}/` })), 'البراندات')] }));
 
-  const waAsk = `https://wa.me/${PHONE_INTL}`;
-
-  Object.keys(BRANDS).forEach((b) => {
+  /* ---------------- brand + category + model pages ---------------- */
+  brandsWithModels.forEach((b) => {
     const meta = BRANDS[b];
-    const ms = byBrand[b] || [];
+    const ms = byBrand[b];
     const cats = {};
     ms.forEach((m) => { (cats[m.cat] = cats[m.cat] || []).push(m); });
-    if (!Object.keys(cats).length) {
-      Object.keys(CATS).filter((k) => k.startsWith(b + '|')).forEach((k) => { cats[k.split('|')[1]] = []; });
-    }
+    const catKeys = Object.keys(cats);
 
-    const catCards = Object.keys(cats).map((c) => {
-      const cm = CATS[b + '|' + c] || [c, ''];
-      return `<a class="card" href="/b/${b}/${c}/">
-  <div class="kicker">${cats[c].length} موديل</div><h3>${esc(cm[0])}</h3>
-  <p class="small muted">${esc(cm[1])}</p></a>`;
-    }).join('');
+    const catCards = catKeys.map((c) => `<a class="card" href="/b/${b}/${c}/">
+  <div class="kicker">${cats[c].length} موديل</div><h3>${esc(catName(b, c))}</h3>
+  <p class="small muted">${esc((CATS[b + '|' + c] || ['', ''])[1])}</p></a>`).join('');
 
-    let modelGrid = ms.map(modelCard).join('');
-    if (!ms.length) {
-      modelGrid = `<div class="empty" style="grid-column:1/-1">
-  <h2>الكتالوج قيد الإضافة</h2>
-  <p>موديلات البراند ده لسه بتتضاف. ابعتلنا الموديل اللي محتاجه على واتساب ونقولك المتاح والسعر.</p>
-  <p style="margin-top:16px"><a class="btn btn-primary" href="${waAsk}" target="_blank" rel="noopener">اسأل عن موديل</a></p>
-</div>`;
-    }
+    const altLine = meta.alt && meta.alt.length > 1
+      ? `<p class="muted small">يُكتب أيضًا: ${meta.alt.join(' — ')}</p>` : '';
 
-    write(`b/${b}/index.html`, layout(`${meta.ar} — ${SITE_NAME}`, `${meta.en}: ${meta.tag}`,
+    write(`b/${b}/index.html`, layout(T(`${meta.ar} ${CORE} — ${meta.en}`),
+      `${meta.en} (${meta.ar}): ${meta.tag}. ${ms.length} موديل بمواصفات من كتالوج المُصنّع، والسعر بعرض على واتساب.`,
       crumbs([['الرئيسية', '/'], ['البراندات', '/brands/'], [meta.ar, null]]) + `
 <div class="wrap page-head"><div class="kicker" style="color:var(--orange);font-size:13px;font-weight:600;margin-bottom:8px">${esc(meta.en)}</div>
-<h1>${esc(meta.ar)}</h1><p>${esc(meta.desc)}</p></div>
+<h1>${esc(meta.ar)} — ${CORE}</h1><p>${esc(meta.desc)}</p>${altLine}</div>
 <section class="block"><div class="wrap">
   <div class="sec-head"><div><h2>الفئات</h2></div></div>
   <div class="grid grid-cats">${catCards}</div>
 </div></section>
 <section class="block" style="border-bottom:0"><div class="wrap">
   <div class="sec-head"><div><h2>الموديلات</h2><p>${ms.length} موديل في الكتالوج.</p></div></div>
-  <div class="grid grid-models">${modelGrid}</div>
-</div></section>`));
+  <div class="grid grid-models">${ms.map(modelCard).join('')}</div>
+</div></section>`,
+      { jsonld: [crumbLD([['الرئيسية', '/'], ['البراندات', '/brands/'], [meta.ar, `/b/${b}/`]]),
+        itemListLD(ms.map((m) => ({ name: m.model, url: modelUrl(m) })), `${meta.ar} — ${CORE}`)] }));
 
-    Object.keys(cats).forEach((c) => {
+    catKeys.forEach((c) => {
       const cms = cats[c];
-      const cm = CATS[b + '|' + c] || [c, ''];
-      let grid = cms.map(modelCard).join('');
-      if (!cms.length) {
-        grid = `<div class="empty" style="grid-column:1/-1">
-  <h2>الفئة قيد الإضافة</h2><p>ابعتلنا الموديل اللي محتاجه على واتساب ونقولك المتاح والسعر.</p>
-  <p style="margin-top:16px"><a class="btn btn-primary" href="${waAsk}" target="_blank" rel="noopener">اسأل عن موديل</a></p></div>`;
-      }
-      write(`b/${b}/${c}/index.html`, layout(`${cm[0]} ${meta.ar} — ${SITE_NAME}`, cm[1] || cm[0],
-        crumbs([['الرئيسية', '/'], ['البراندات', '/brands/'], [meta.ar, `/b/${b}/`], [cm[0], null]]) + `
-<div class="wrap page-head"><h1>${esc(cm[0])} — ${esc(meta.ar)}</h1><p>${esc(cm[1])}</p></div>
+      const cn = catName(b, c);
+      const cdesc = (CATS[b + '|' + c] || ['', ''])[1];
+      write(`b/${b}/${c}/index.html`, layout(T(`${cn} ${meta.ar} — ${CORE}`), `${cn} من ${meta.ar}: ${cdesc} ${cms.length} موديل بمواصفات منشورة.`,
+        crumbs([['الرئيسية', '/'], ['البراندات', '/brands/'], [meta.ar, `/b/${b}/`], [cn, null]]) + `
+<div class="wrap page-head"><h1>${esc(cn)} — ${esc(meta.ar)}</h1><p>${esc(cdesc)}</p></div>
 <section class="block" style="border-bottom:0"><div class="wrap">
-  <div class="grid grid-models">${grid}</div>
-</div></section>`));
+  <div class="grid grid-models">${cms.map(modelCard).join('')}</div>
+</div></section>`,
+        { jsonld: [crumbLD([['الرئيسية', '/'], ['البراندات', '/brands/'], [meta.ar, `/b/${b}/`], [cn, `/b/${b}/${c}/`]]),
+          itemListLD(cms.map((m) => ({ name: m.model, url: modelUrl(m) })), `${cn} — ${meta.ar}`)] }));
 
       cms.forEach((m) => {
-        const specs = m.specs.map(([k, v]) => `<div class="spec-row"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('');
-        const chips = m.quick.map((q) => `<span class="chip">${esc(q)}</span>`).join('');
-        const waMsg = encodeURIComponent(`عايز أعرف سعر وتوافر: ${m.brand_ar || m.brand} ${m.model}`);
+        const specs = m.specs.map(([la, le, v]) => `<div class="spec-row"><dt>${esc(la)}</dt><dd>${esc(v)}</dd></div>`).join('');
+        const chips = m.quick_ar.map((q) => `<span class="chip">${esc(q)}</span>`).join('');
+        const waMsg = encodeURIComponent(`عايز أعرف سعر وتوافر: ${meta.ar} ${m.model}`);
+        const pairs = recordersFor(m, rows);
+        const pairHtml = pairs.length ? `<section class="pairs"><div class="wrap">
+  <h2>مسجلات متوافقة</h2>
+  <p class="small muted">${/5MP/i.test(m.name_en || '') && m.cat === 'hd-cameras'
+    ? 'الكاميرا دي 5 ميجا على القناة الأنالوج — محتاجة مسجل بيسجل 5MP على القناة الأنالوج. المسجلات اللي بتسجل 1080P Lite مش هتاخد الدقة كاملة.'
+    : 'المسجلات دي بتسجل الكاميرا دي بنفس الدقة والبروتوكول.'}</p>
+  <div class="pair-list">${pairs.map((p) => `<a class="pair" href="${modelUrl(p)}">
+    <b dir="ltr">${esc(p.model)}</b><span>${esc(p.name_ar)}</span>
+    <em>${esc((p.specs.find((s) => s[1] === 'Recording resolution') || [])[2] || '')}</em></a>`).join('')}</div>
+</div></section>` : '';
         const rel = cms.filter((x) => x.model !== m.model).slice(0, 3);
         const relHtml = rel.length ? `<section class="block" style="border-bottom:0"><div class="wrap">
   <div class="sec-head"><div><h2>موديلات تانية في نفس الفئة</h2></div></div>
   <div class="grid grid-models">${rel.map(modelCard).join('')}</div></div></section>` : '';
         write(`b/${b}/${c}/${slug(m.model)}/index.html`,
-          layout(`${m.model} — ${m.name} | ${SITE_NAME}`,
-            `${m.model} من ${meta.ar}: ${m.name}. المواصفات والسعر عند الطلب على واتساب.`,
-            crumbs([['الرئيسية', '/'], ['البراندات', '/brands/'], [meta.ar, `/b/${b}/`], [cm[0], `/b/${b}/${c}/`], [m.model, null]]) + `
+          layout(T(`${m.model} — ${m.name_ar}`),
+            `${m.model} من ${meta.ar}: ${m.name_ar}. المواصفات من كتالوج المُصنّع، والسعر عند الطلب على واتساب.`,
+            crumbs([['الرئيسية', '/'], ['البراندات', '/brands/'], [meta.ar, `/b/${b}/`], [cn, `/b/${b}/${c}/`], [m.model, null]]) + `
 <div class="wrap"><div class="detail">
   <div>${mediaBlock(m, 'detail-media')}</div>
   <div>
-    <div class="kicker" style="color:var(--orange);font-size:13px;font-weight:600;margin-bottom:8px">${esc(meta.ar)} — ${esc(cm[0])}</div>
-    <h1>${esc(m.model)}</h1>
-    <div class="sub">${esc(m.name)}</div>
+    <div class="kicker" style="color:var(--orange);font-size:13px;font-weight:600;margin-bottom:8px">${esc(meta.ar)} — ${esc(cn)}</div>
+    <h1 dir="ltr">${esc(m.model)}</h1>
+    <div class="sub">${esc(m.name_ar)}</div>
+    ${m.name_en ? `<div class="sub-en" dir="ltr">${esc(m.name_en)}</div>` : ''}
     <div class="chips" style="margin-top:14px">${chips}</div>
     <div class="price-note">السعر عند الطلب — بنبعت عرض سعر على واتساب</div>
     <div class="buybox">
@@ -383,6 +554,7 @@ function build(rows) {
       </div>
       <a class="btn btn-ghost btn-block" href="https://wa.me/${PHONE_INTL}?text=${waMsg}" target="_blank" rel="noopener">اسأل عن السعر على واتساب</a>
     </div>
+    <div class="trust-line">${esc(TRUST.warranty)} · ${esc(TRUST.wholesale)}</div>
   </div>
 </div>
 <div class="specs">
@@ -391,12 +563,47 @@ function build(rows) {
   <div class="note">المواصفات منشورة من كتالوج المُصنّع. التوافر والسعر بيتأكدوا معاك على واتساب قبل الطلب.</div>
 </div>
 <div style="height:48px"></div></div>
-${relHtml}`));
+${pairHtml}
+${relHtml}`,
+            { jsonld: [crumbLD([['الرئيسية', '/'], ['البراندات', '/brands/'], [meta.ar, `/b/${b}/`], [cn, `/b/${b}/${c}/`], [m.model, modelUrl(m)]]),
+              productLD(m, cn, meta.ar)] }));
       });
     });
   });
 
-  write('cart/index.html', layout('سلة الطلب — ' + SITE_NAME, 'سلة طلب أوشا تريد: ضيف الموديلات وابعت القايمة على واتساب.',
+  /* ---------------- /models/ : the code-first index ---------------- */
+  const index = rows.map((m) => ({ c: m.model, n: m.name_ar, e: m.name_en, u: modelUrl(m), b: BRANDS[m.brand] ? BRANDS[m.brand].ar : m.brand, k: catName(m.brand, m.cat) }));
+  write('models/index.html', layout(T('كل الموديلات — بحث بكود الموديل'),
+    'كل موديلات أوشا تريد في صفحة واحدة — ابحث بكود الموديل أو الاسم وروح لصفحة المواصفات على طول.', `
+<div class="wrap page-head"><h1>كل الموديلات</h1>
+<p>${n} موديل. اكتب كود الموديل (مثال IPC2315 أو K50) أو اسم الفئة، والنتيجة تظهر تحت.</p></div>
+<section class="block" style="border-bottom:0"><div class="wrap">
+  <div class="filterbar">
+    <input id="model-filter" type="search" placeholder="كود الموديل أو الاسم…" aria-label="فلترة الموديلات">
+    <span class="small muted" id="model-count">${n} موديل</span>
+  </div>
+  <ul class="allmodels" id="allmodels">
+${index.map((it) => `    <li data-s="${esc((it.c + ' ' + it.n + ' ' + it.e + ' ' + it.b + ' ' + it.k).toLowerCase())}"><a href="${it.u}"><b dir="ltr">${esc(it.c)}</b><span>${esc(it.n)}</span><em>${esc(it.b)} — ${esc(it.k)}</em></a></li>`).join('\n')}
+  </ul>
+</div></section>
+<script>
+(function(){
+  var q=document.getElementById('model-filter'), list=document.getElementById('allmodels'),
+      cnt=document.getElementById('model-count'), items=[].slice.call(list.children);
+  var pre=new URLSearchParams(location.search).get('q'); if(pre){q.value=pre;}
+  function run(){
+    var t=(q.value||'').trim().toLowerCase(), shown=0;
+    items.forEach(function(li){var hit=!t||li.getAttribute('data-s').indexOf(t)>-1;li.style.display=hit?'':'none';if(hit)shown++;});
+    cnt.textContent=shown+' موديل';
+  }
+  q.addEventListener('input',run); run();
+})();
+</script>`,
+  { jsonld: [crumbLD([['الرئيسية', '/'], ['كل الموديلات', '/models/']]),
+    itemListLD(rows.map((m) => ({ name: m.model, url: modelUrl(m) })), 'كل الموديلات')] }));
+
+  /* ---------------- /cart/ : never indexed ---------------- */
+  write('cart/index.html', layout('سلة الطلب', 'سلة طلب أوشا تريد: ضيف الموديلات وابعت القايمة على واتساب.',
     crumbs([['الرئيسية', '/'], ['السلة', null]]) + `
 <div class="wrap page-head"><h1>سلة الطلب</h1>
 <p>ضيف الموديلات والكميات، وابعت القايمة على واتساب — مفيش دفع أونلاين، بنرد بعرض السعر والتوافر.</p></div>
@@ -418,10 +625,11 @@ ${relHtml}`));
 <div id="cart-empty" style="display:none;padding-bottom:70px">
   <div class="empty"><h2>السلة فاضية</h2><p>اختار موديل من الكتالوج واضغط «أضف للسلة».</p>
   <p style="margin-top:16px"><a class="btn btn-primary" href="/brands/">تصفح الكتالوج</a></p></div>
-</div></div>`));
+</div></div>`, { noindex: true }));
 
-  write('contact/index.html', layout('تواصل معنا — ' + SITE_NAME, 'تليفون وواتساب وعنوان أوشا تريد — باب اللوق، وسط البلد، القاهرة.',
-    crumbs([['الرئيسية', '/'], ['تواصل معنا', null]]) + `
+  /* ---------------- /contact/ ---------------- */
+  write('contact/index.html', layout(T('تواصل معنا — عنوان وتليفون'),
+    'تليفون وواتساب وعنوان أوشا تريد لتوريد كاميرات المراقبة — باب اللوق، وسط البلد، القاهرة.', crumbs([['الرئيسية', '/'], ['تواصل معنا', null]]) + `
 <div class="wrap page-head"><h1>تواصل معنا</h1><p>للطلب والاستفسار عن الأسعار والتوافر.</p></div>
 <section class="block" style="border-bottom:0"><div class="wrap">
   <div class="info-grid">
@@ -429,30 +637,61 @@ ${relHtml}`));
     <div class="info"><span>واتساب</span><b><a href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">ابعت رسالة</a></b></div>
     <div class="info"><span>العنوان</span><b>${esc(ADDRESS)}</b></div>
   </div>
-  <p class="muted" style="margin-top:26px;max-width:70ch">أوشا تريد بتورّد كاميرات المراقبة وأنظمة الأمن للتجار والموزعين والمقاولين. الأسعار بتتبعت بعرض سعر على واتساب حسب الكميات والموديلات.</p>
-</div></section>`));
+  <p class="muted" style="margin-top:26px;max-width:70ch">أوشا تريد موزع معتمد يونيفيو (UNV) وبتورّد كاميرات المراقبة وأنظمة الأمن للتجار والموزعين والمقاولين. الأسعار بتتبعت بعرض سعر على واتساب حسب الكميات والموديلات.</p>
+  <div class="terms">
+    <h2>شروط التوريد</h2>
+    <dl>
+      <div><dt>الضمان</dt><dd>${esc(TRUST.warranty)}</dd></div>
+      <div><dt>الجملة</dt><dd>${esc(TRUST.wholesale)}</dd></div>
+      <div><dt>التوريد</dt><dd>${esc(TRUST.delivery)}</dd></div>
+      <div><dt>الاستبدال</dt><dd>${esc(TRUST.returns)}</dd></div>
+      <div><dt>البيانات القانونية</dt><dd>${esc(TRUST.legal)}</dd></div>
+    </dl>
+  </div>
+</div></section>`,
+  { jsonld: [ORG_LD, crumbLD([['الرئيسية', '/'], ['تواصل معنا', '/contact/']])] }));
 
-  write('404.html', layout('الصفحة مش موجودة — ' + SITE_NAME, '404', `<div class="wrap" style="padding:90px 20px;text-align:center">
+  write('404.html', layout('الصفحة مش موجودة', '404', `<div class="wrap" style="padding:90px 20px;text-align:center">
 <h1 style="font-size:32px">الصفحة مش موجودة</h1>
 <p class="muted" style="margin:14px 0 26px">يمكن اللينك قديم أو الموديل اتغيّر اسمه.</p>
-<a class="btn btn-primary" href="/">الرئيسية</a></div>`));
+<a class="btn btn-primary" href="/models/">كل الموديلات</a></div>`, { noindex: true }));
 
-  const urls = ['/', '/brands/', '/cart/', '/contact/'];
-  Object.keys(BRANDS).forEach((b) => {
+  /* ---------------- headers, sitemap, robots ---------------- */
+  fs.writeFileSync(path.join(OUT, '_headers'), [
+    '/*',
+    '  X-Content-Type-Options: nosniff',
+    '  Referrer-Policy: strict-origin-when-cross-origin',
+    '',
+    '/assets/*',
+    '  Cache-Control: public, max-age=31536000, immutable',
+    '',
+    '/cart/*',
+    '  X-Robots-Tag: noindex, follow',
+    '  Cache-Control: no-store',
+    '',
+    '/*.html',
+    '  Cache-Control: public, max-age=0, must-revalidate',
+    '',
+  ].join('\n'), 'utf8');
+
+  const urls = ['/', '/brands/', '/models/', '/contact/'];
+  brandsWithModels.forEach((b) => {
     urls.push(`/b/${b}/`);
-    (byBrand[b] || []).forEach((m) => {
-      urls.push(`/b/${b}/${m.cat}/`);
-      urls.push(`/b/${b}/${m.cat}/${slug(m.model)}/`);
+    const seen = new Set();
+    byBrand[b].forEach((m) => {
+      const cu = `/b/${b}/${m.cat}/`;
+      if (!seen.has(cu)) { seen.add(cu); urls.push(cu); }
+      urls.push(modelUrl(m));
     });
   });
   const uniq = [...new Set(urls)];
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'),
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    uniq.map((u) => `  <url><loc>${BASE.replace(/\/$/, '')}${u}</loc></url>`).join('\n') + '\n</urlset>\n', 'utf8');
+    uniq.map((u) => `  <url><loc>${BASE}${u}</loc></url>`).join('\n') + '\n</urlset>\n', 'utf8');
   fs.writeFileSync(path.join(OUT, 'robots.txt'),
-    `User-agent: *\nAllow: /\nSitemap: ${BASE.replace(/\/$/, '')}/sitemap.xml\n`, 'utf8');
+    `User-agent: *\nAllow: /\nDisallow: /cart/\nSitemap: ${BASE}/sitemap.xml\n`, 'utf8');
 
-  console.log(`built ${uniq.length} urls, ${rows.length} models -> ${OUT}`);
+  console.log(`built ${uniq.length} urls, ${rows.length} models (${withImg} with images), ${brandsWithModels.length} brands -> ${OUT}`);
 }
 
 build(readRows(DATA));

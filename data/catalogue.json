@@ -3,11 +3,11 @@
   {
    "id": "uniview",
    "name_en": "Uniview",
-   "name_ar": "يونيفيو",
-   "tag_en": "IP cameras, HD analog cameras, NVR and XVR recorders",
-   "tag_ar": "كاميرات IP وكاميرات HD أنالوج ومسجلات NVR وXVR",
-   "desc_en": "The full Uniview line: 5MP IP cameras, analog turret and bullet cameras with TVI/AHD/CVI/CVBS output, and NVR/XVR recorders from 4 to 32 channels.",
-   "desc_ar": "خط يونيفيو الكامل: كاميرات IP بدقة 5 ميجابكسل، كاميرات توريت وبوليت أنالوج بخرج TVI/AHD/CVI/CVBS، ومسجلات NVR وXVR من 4 قنوات لحد 32 قناة."
+   "name_ar": "يوني فيو",
+   "tag_en": "Authorised Uniview (UNV) distributor — IP cameras, HD analog cameras, NVR and XVR recorders",
+   "tag_ar": "موزع معتمد يونيفيو (UNV) — كاميرات IP وكاميرات أنالوج HD ومسجلات NVR وXVR",
+   "desc_en": "Authorised Uniview (UNV) distributor. The full line: 5MP IP cameras, analog turret and bullet cameras with TVI/AHD/CVI/CVBS output, and NVR/XVR recorders from 4 to 32 channels.",
+   "desc_ar": "موزع معتمد يونيفيو (UNV). خط يوني فيو الكامل: كاميرات IP بدقة 5 ميجابكسل، كاميرات توريت وبوليت أنالوج بخرج TVI/AHD/CVI/CVBS، ومسجلات NVR وDVR هجينة من 4 قنوات لحد 32 قناة."
   },
   {
    "id": "zkteco",
@@ -22,10 +22,19 @@
    "id": "tplink",
    "name_en": "TP-Link",
    "name_ar": "تي بي لينك",
-   "tag_en": "Tapo cameras, routers, range extenders, switches, adapters",
-   "tag_ar": "كاميرات Tapo، راوترات، مقويات شبكة، سويتشات، وكروت شبكة",
-   "desc_en": "The full TP-Link line: Tapo home cameras, wireless and ADSL routers, range extenders, PoE and unmanaged switches, and network adapters.",
-   "desc_ar": "خط TP-Link الكامل: كاميرات Tapo المنزلية، راوترات لاسلكية وADSL، مقويات شبكة، سويتشات PoE وعادية، وكروت ومحولات شبكة."
+   "tag_en": "Routers, range extenders, switches, adapters",
+   "tag_ar": "راوترات، مقويات شبكة، سويتشات، وكروت شبكة",
+   "desc_en": "TP-Link networking: wireless and ADSL routers, range extenders, PoE and unmanaged switches, and network adapters.",
+   "desc_ar": "خط TP-Link الكامل: راوترات لاسلكية وADSL، مقويات شبكة، سويتشات PoE وعادية، وكروت ومحولات شبكة."
+  },
+  {
+   "id": "tapo",
+   "name_en": "Tapo",
+   "name_ar": "تابو",
+   "tag_en": "Wi-Fi home cameras from TP-Link's Tapo line",
+   "tag_ar": "كاميرات منزلية واي فاي من خط Tapo من TP-Link",
+   "desc_en": "Tapo Wi-Fi home cameras: plug-in and battery models with night vision, motion alerts and recording to a memory card.",
+   "desc_ar": "كاميرات Tapo المنزلية بالواي فاي: موديلات بالكهرباء وبالبطارية، رؤية ليلية، تنبيهات حركة، وتسجيل على كارت ميموري."
   },
   {
    "id": "mercusys",
@@ -49,10 +58,10 @@
   {
    "id": "hd-cameras",
    "brand": "uniview",
-   "name_ar": "كاميرات HD أنالوج",
-   "name_en": "HD Analog Cameras",
-   "desc_ar": "كاميرات توريت وبوليت بخرج BNC تدعم TVI / AHD / CVI / CVBS وتتوصل على مسجلات XVR.",
-   "desc_en": "Turret and bullet cameras with BNC output supporting TVI / AHD / CVI / CVBS, wired to XVR recorders."
+   "name_ar": "كاميرات أنالوج HD (AHD/TVI)",
+   "name_en": "HD Analog Cameras (AHD/TVI)",
+   "desc_ar": "كاميرات توريت وبوليت بخرج BNC تدعم TVI / AHD / CVI / CVBS وتتوصل على مسجلات DVR الهجينة (XVR).",
+   "desc_en": "Turret and bullet cameras with BNC output supporting TVI / AHD / CVI / CVBS, wired to hybrid DVR (XVR) recorders."
   },
   {
    "id": "nvr",
@@ -65,10 +74,10 @@
   {
    "id": "xvr",
    "brand": "uniview",
-   "name_ar": "مسجلات XVR",
-   "name_en": "XVR Recorders",
-   "desc_ar": "مسجلات هجينة تجمع الكاميرات الأنالوج وكاميرات IP على جهاز واحد.",
-   "desc_en": "Hybrid recorders that take analog cameras and IP cameras on one box."
+   "name_ar": "مسجلات DVR هجين (XVR)",
+   "name_en": "Hybrid DVR Recorders (XVR)",
+   "desc_ar": "مسجلات DVR هجينة تجمع الكاميرات الأنالوج وكاميرات IP على جهاز واحد.",
+   "desc_en": "Hybrid DVR recorders that take analog cameras and IP cameras on one box."
   },
   {
    "id": "time-attendance",
@@ -81,14 +90,14 @@
   {
    "id": "access-control",
    "brand": "zkteco",
-   "name_ar": "تحكم في الدخول",
-   "name_en": "Access Control",
-   "desc_ar": "أجهزة تحكم في دخول الأبواب بالوجه والبصمة والكارت.",
-   "desc_en": "Door access terminals using face, fingerprint and card."
+   "name_ar": "أكسس كنترول (بصمة ووجه)",
+   "name_en": "Access Control (Fingerprint & Face)",
+   "desc_ar": "أجهزة أكسس كنترول لدخول الأبواب بالوجه والبصمة والكارت.",
+   "desc_en": "Access control terminals for door entry using face, fingerprint and card."
   },
   {
    "id": "tapo-cameras",
-   "brand": "tplink",
+   "brand": "tapo",
    "name_ar": "كاميرات Tapo",
    "name_en": "Tapo Cameras",
    "desc_ar": "كاميرات مراقبة منزلية من Tapo — Wi-Fi، رؤية ليلية، وكشف حركة.",
@@ -171,8 +180,8 @@
      "en": "4.0mm F1.0"
     },
     {
-     "ar": "إضاءة 30 م",
-     "en": "30m light"
+     "ar": "ضوء أبيض 30 م",
+     "en": "White 30m"
     },
     {
      "ar": "PoE",
@@ -233,7 +242,12 @@
     {
      "label_ar": "الحماية",
      "label_en": "Protection",
-     "value": "IP67 — تحمل صدمات 4KV"
+     "value": "IP67 (IEC 60529)"
+    },
+    {
+     "label_ar": "حماية من الصدمات الكهربائية",
+     "label_en": "Surge protection",
+     "value": "4KV"
     },
     {
      "label_ar": "الأبعاد",
@@ -249,6 +263,21 @@
      "label_ar": "بيئة التشغيل",
      "label_en": "Operating environment",
      "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "ONVIF Profile S/G/T — RTSP — API/SDK"
+    },
+    {
+     "label_ar": "التوافق مع المسجلات",
+     "label_en": "Recorder compatibility",
+     "value": "تعمل على أي NVR يدعم ONVIF/RTSP، أو تسجل على كارت ميموري"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -333,7 +362,12 @@
     {
      "label_ar": "الحماية",
      "label_en": "Protection",
-     "value": "IP67 — تحمل صدمات 4KV"
+     "value": "IP67 (IEC 60529)"
+    },
+    {
+     "label_ar": "حماية من الصدمات الكهربائية",
+     "label_en": "Surge protection",
+     "value": "4KV"
     },
     {
      "label_ar": "الأبعاد",
@@ -349,6 +383,21 @@
      "label_ar": "بيئة التشغيل",
      "label_en": "Operating environment",
      "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "ONVIF Profile S/G/T — RTSP — API/SDK"
+    },
+    {
+     "label_ar": "التوافق مع المسجلات",
+     "label_en": "Recorder compatibility",
+     "value": "تعمل على أي NVR يدعم ONVIF/RTSP، أو تسجل على كارت ميموري"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -429,6 +478,21 @@
      "label_ar": "الوزن",
      "label_en": "Weight",
      "value": "0.24 كجم"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "ONVIF Profile S/G/T — RTSP — API/SDK"
+    },
+    {
+     "label_ar": "التوافق مع المسجلات",
+     "label_en": "Recorder compatibility",
+     "value": "تعمل على أي NVR يدعم ONVIF/RTSP، أو تسجل على كارت ميموري"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -524,6 +588,16 @@
      "label_ar": "التثبيت",
      "label_en": "Mount",
      "value": "سقف (افتراضي) — حامل حائط أو عمود اختياري"
+    },
+    {
+     "label_ar": "التوافق مع المسجلات",
+     "label_en": "Recorder compatibility",
+     "value": "تسجيل 5 ميجا على القناة الأنالوج يحتاج مسجل يدعم 5MP مثل XVR301-16G3 (5MP Lite@6fps) — مسجلات XVR301-04F/08F تسجل حتى 1080P Lite فقط"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -603,7 +677,12 @@
     {
      "label_ar": "الحماية",
      "label_en": "Protection",
-     "value": "IP67 — تحمل صدمات 4KV"
+     "value": "IP67 (IEC 60529)"
+    },
+    {
+     "label_ar": "حماية من الصدمات الكهربائية",
+     "label_en": "Surge protection",
+     "value": "4KV"
     },
     {
      "label_ar": "الأبعاد",
@@ -619,6 +698,16 @@
      "label_ar": "بيئة التشغيل",
      "label_en": "Operating environment",
      "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
+    },
+    {
+     "label_ar": "التوافق مع المسجلات",
+     "label_en": "Recorder compatibility",
+     "value": "تعمل على كل مسجلات DVR الهجينة (XVR) التي تسجل 1080P — مثل XVR301-04F و XVR301-08F"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -709,6 +798,16 @@
      "label_ar": "الوزن",
      "label_en": "Weight",
      "value": "182 جرام"
+    },
+    {
+     "label_ar": "التوافق مع المسجلات",
+     "label_en": "Recorder compatibility",
+     "value": "تعمل على كل مسجلات DVR الهجينة (XVR) التي تسجل 1080P — مثل XVR301-04F و XVR301-08F"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -799,6 +898,16 @@
      "label_ar": "الوزن",
      "label_en": "Weight",
      "value": "135 جرام"
+    },
+    {
+     "label_ar": "التوافق مع المسجلات",
+     "label_en": "Recorder compatibility",
+     "value": "تعمل على كل مسجلات DVR الهجينة (XVR) التي تسجل 1080P — مثل XVR301-04F و XVR301-08F"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -884,6 +993,16 @@
      "label_ar": "الوزن",
      "label_en": "Weight",
      "value": "135 جرام"
+    },
+    {
+     "label_ar": "التوافق مع المسجلات",
+     "label_en": "Recorder compatibility",
+     "value": "تعمل على كل مسجلات DVR الهجينة (XVR) التي تسجل 1080P — مثل XVR301-04F و XVR301-08F"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -928,7 +1047,7 @@
     {
      "label_ar": "الحساس",
      "label_en": "Sensor",
-     "value": "1/3 بوصة CMOS — 0.02 لوكس (F2.0) / 0 لوكس مع الإضاءة البيضاء"
+     "value": "1/3 بوصة CMOS — 0.01 لوكس (F1.6, AGC ON) / 0 لوكس مع الإضاءة البيضاء"
     },
     {
      "label_ar": "العدسة",
@@ -969,6 +1088,16 @@
      "label_ar": "الوزن",
      "label_en": "Weight",
      "value": "145 جرام"
+    },
+    {
+     "label_ar": "التوافق مع المسجلات",
+     "label_en": "Recorder compatibility",
+     "value": "تعمل على كل مسجلات DVR الهجينة (XVR) التي تسجل 1080P — مثل XVR301-04F و XVR301-08F"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -1054,6 +1183,16 @@
      "label_ar": "الوزن",
      "label_en": "Weight",
      "value": "135 جرام"
+    },
+    {
+     "label_ar": "التوافق مع المسجلات",
+     "label_en": "Recorder compatibility",
+     "value": "تسجيل 5 ميجا على القناة الأنالوج يحتاج مسجل يدعم 5MP مثل XVR301-16G3 (5MP Lite@6fps) — مسجلات XVR301-04F/08F تسجل حتى 1080P Lite فقط"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -1098,7 +1237,7 @@
     {
      "label_ar": "الحساس",
      "label_en": "Sensor",
-     "value": "1/2.7 بوصة CMOS — 0.02 لوكس (F2.0) / 0 لوكس مع الإضاءة البيضاء"
+     "value": "1/2.7 بوصة CMOS — 0.01 لوكس (F1.6, AGC ON) / 0 لوكس مع الإضاءة البيضاء"
     },
     {
      "label_ar": "العدسة",
@@ -1139,6 +1278,16 @@
      "label_ar": "الوزن",
      "label_en": "Weight",
      "value": "145 جرام"
+    },
+    {
+     "label_ar": "التوافق مع المسجلات",
+     "label_en": "Recorder compatibility",
+     "value": "تسجيل 5 ميجا على القناة الأنالوج يحتاج مسجل يدعم 5MP مثل XVR301-16G3 (5MP Lite@6fps) — مسجلات XVR301-04F/08F تسجل حتى 1080P Lite فقط"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -1183,7 +1332,7 @@
     {
      "label_ar": "الحساس",
      "label_en": "Sensor",
-     "value": "1/2.7 بوصة CMOS — 0 لوكس مع الإضاءة البيضاء"
+     "value": "1/2.7 بوصة CMOS — 0.01 لوكس (F1.6, AGC ON) / 0 لوكس مع الإضاءة البيضاء"
     },
     {
      "label_ar": "العدسة",
@@ -1224,6 +1373,16 @@
      "label_ar": "الوزن",
      "label_en": "Weight",
      "value": "205 جرام"
+    },
+    {
+     "label_ar": "التوافق مع المسجلات",
+     "label_en": "Recorder compatibility",
+     "value": "تسجيل 5 ميجا على القناة الأنالوج يحتاج مسجل يدعم 5MP مثل XVR301-16G3 (5MP Lite@6fps) — مسجلات XVR301-04F/08F تسجل حتى 1080P Lite فقط"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -1281,9 +1440,19 @@
      "value": "Ultra 265 / H.265 / H.264"
     },
     {
-     "label_ar": "التخزين",
-     "label_en": "Storage",
-     "value": "4 أقراص SATA — حتى 10 تيرابايت لكل قرص"
+     "label_ar": "الأقراص",
+     "label_en": "HDD",
+     "value": "4 أقراص SATA — حتى 10 تيرابايت لكل قرص (40 تيرابايت إجمالي)"
+    },
+    {
+     "label_ar": "PoE",
+     "label_en": "PoE",
+     "value": "لا يوجد PoE — الكاميرات تُغذى من سويتش PoE"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "ONVIF + RTSP"
     },
     {
      "label_ar": "مخارج الفيديو",
@@ -1314,6 +1483,11 @@
      "label_ar": "الوزن",
      "label_en": "Weight",
      "value": "3.4 كجم"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -1371,14 +1545,24 @@
      "value": "Ultra 265 / H.265 / H.264"
     },
     {
-     "label_ar": "التخزين",
-     "label_en": "Storage",
-     "value": "قرص SATA واحد"
+     "label_ar": "الأقراص",
+     "label_en": "HDD",
+     "value": "قرص SATA واحد — حتى 8 تيرابايت (8 تيرابايت إجمالي)"
+    },
+    {
+     "label_ar": "PoE",
+     "label_en": "PoE",
+     "value": "لا يوجد PoE — الكاميرات تُغذى بمحول منفصل أو من سويتش PoE"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "ONVIF Profile S/G/T + RTSP"
     },
     {
      "label_ar": "مخارج الفيديو",
      "label_en": "Video output",
-     "value": "HDMI + VGA"
+     "value": "HDMI حتى 4K + VGA"
     },
     {
      "label_ar": "الشبكة",
@@ -1409,6 +1593,11 @@
      "label_ar": "بيئة التشغيل",
      "label_en": "Operating environment",
      "value": "-10° إلى 55° مئوية — رطوبة حتى 90%"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -1466,14 +1655,24 @@
      "value": "Ultra 265 / H.265 / H.264"
     },
     {
-     "label_ar": "التخزين",
-     "label_en": "Storage",
-     "value": "قرص SATA واحد"
+     "label_ar": "الأقراص",
+     "label_en": "HDD",
+     "value": "قرص SATA واحد — حتى 8 تيرابايت (8 تيرابايت إجمالي)"
+    },
+    {
+     "label_ar": "PoE",
+     "label_en": "PoE",
+     "value": "لا يوجد PoE — الكاميرات تُغذى بمحول منفصل أو من سويتش PoE"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "ONVIF Profile S/G/T + RTSP"
     },
     {
      "label_ar": "مخارج الفيديو",
      "label_en": "Video output",
-     "value": "HDMI + VGA"
+     "value": "HDMI حتى 4K + VGA"
     },
     {
      "label_ar": "الشبكة",
@@ -1504,6 +1703,11 @@
      "label_ar": "بيئة التشغيل",
      "label_en": "Operating environment",
      "value": "-10° إلى 55° مئوية — رطوبة حتى 90%"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -1548,27 +1752,42 @@
     {
      "label_ar": "دقة التسجيل",
      "label_en": "Recording resolution",
-     "value": "1080P Lite / 720P / D1"
+     "value": "تسجيل حتى 1080P Lite@25fps — لا يسجل 5 ميجا"
     },
     {
-     "label_ar": "الخرج",
-     "label_en": "Video output",
-     "value": "TVI / AHD / CVI / CVBS حتى 1080P@30fps"
+     "label_ar": "مدخلات الفيديو الأنالوج",
+     "label_en": "Analog video input",
+     "value": "TVI / AHD / CVI / CVBS — دخل أنالوج حتى 1080P@25fps"
     },
     {
      "label_ar": "مخارج الفيديو",
      "label_en": "Video output",
-     "value": "HDMI + VGA حتى 1920×1080"
+     "value": "HDMI + VGA حتى 1920×1080 (خرج)"
     },
     {
-     "label_ar": "التخزين",
-     "label_en": "Storage",
+     "label_ar": "الأقراص",
+     "label_en": "HDD",
      "value": "قرص SATA واحد — حتى 6 تيرابايت"
+    },
+    {
+     "label_ar": "PoE",
+     "label_en": "PoE",
+     "value": "لا يوجد PoE — كل كاميرا تُغذى بمحول 12V منفصل"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "ONVIF + RTSP — دخل IP حتى 2 قناة"
     },
     {
      "label_ar": "الطاقة",
      "label_en": "Power",
      "value": "DC 12V/1.5A"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -1613,27 +1832,42 @@
     {
      "label_ar": "دقة التسجيل",
      "label_en": "Recording resolution",
-     "value": "1080P Lite / 720P / D1"
+     "value": "تسجيل حتى 1080P Lite@15fps — لا يسجل 5 ميجا"
     },
     {
-     "label_ar": "الخرج",
-     "label_en": "Video output",
-     "value": "TVI / AHD / CVI / CVBS حتى 1080P@30fps"
+     "label_ar": "مدخلات الفيديو الأنالوج",
+     "label_en": "Analog video input",
+     "value": "TVI / AHD / CVI / CVBS — دخل أنالوج حتى 1080P@15fps"
     },
     {
      "label_ar": "مخارج الفيديو",
      "label_en": "Video output",
-     "value": "HDMI + VGA حتى 1920×1080"
+     "value": "HDMI + VGA حتى 1920×1080 (خرج)"
     },
     {
-     "label_ar": "التخزين",
-     "label_en": "Storage",
+     "label_ar": "الأقراص",
+     "label_en": "HDD",
      "value": "قرص SATA واحد — حتى 6 تيرابايت"
+    },
+    {
+     "label_ar": "PoE",
+     "label_en": "PoE",
+     "value": "لا يوجد PoE — كل كاميرا تُغذى بمحول 12V منفصل"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "ONVIF + RTSP — دخل IP حتى 2 قناة"
     },
     {
      "label_ar": "الطاقة",
      "label_en": "Power",
      "value": "DC 12V/1.5A"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -1678,22 +1912,42 @@
     {
      "label_ar": "دقة التسجيل",
      "label_en": "Recording resolution",
-     "value": "حتى 5 ميجابكسل"
+     "value": "5MP Lite@6fps / 4MP Lite / 1080P Lite / 720P / D1 — تسجيل 5 ميجا لايت وليس 5 ميجا كامل"
+    },
+    {
+     "label_ar": "مدخلات الفيديو الأنالوج",
+     "label_en": "Analog video input",
+     "value": "TVI / AHD / CVI حتى 5MP@12fps + CVBS"
     },
     {
      "label_ar": "مخارج الفيديو",
      "label_en": "Video output",
-     "value": "HDMI + VGA حتى 1920×1080"
+     "value": "HDMI + VGA حتى 1920×1080 (خرج)"
     },
     {
-     "label_ar": "التخزين",
-     "label_en": "Storage",
+     "label_ar": "الأقراص",
+     "label_en": "HDD",
      "value": "قرص SATA واحد — حتى 8 تيرابايت"
+    },
+    {
+     "label_ar": "PoE",
+     "label_en": "PoE",
+     "value": "لا يوجد PoE — كل كاميرا تُغذى بمحول 12V منفصل"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "ONVIF + RTSP — دخل IP 8 قنوات (حتى 16 بعد تحويل الأنالوج)"
     },
     {
      "label_ar": "الطاقة",
      "label_en": "Power",
      "value": "أقصى استهلاك 10 وات بدون قرص"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -1789,6 +2043,21 @@
      "label_ar": "بيئة التشغيل",
      "label_en": "Operating environment",
      "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "ONVIF Profile S/G/T — RTSP — API/SDK"
+    },
+    {
+     "label_ar": "التوافق مع المسجلات",
+     "label_en": "Recorder compatibility",
+     "value": "تعمل على أي NVR يدعم ONVIF/RTSP، أو تسجل على كارت ميموري"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -1884,6 +2153,21 @@
      "label_ar": "بيئة التشغيل",
      "label_en": "Operating environment",
      "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "ONVIF Profile S/G/T — RTSP — API/SDK"
+    },
+    {
+     "label_ar": "التوافق مع المسجلات",
+     "label_en": "Recorder compatibility",
+     "value": "تعمل على أي NVR يدعم ONVIF/RTSP، أو تسجل على كارت ميموري"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -1979,6 +2263,21 @@
      "label_ar": "بيئة التشغيل",
      "label_en": "Operating environment",
      "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "ONVIF Profile S/G/T — RTSP — API/SDK"
+    },
+    {
+     "label_ar": "التوافق مع المسجلات",
+     "label_en": "Recorder compatibility",
+     "value": "تعمل على أي NVR يدعم ONVIF/RTSP، أو تسجل على كارت ميموري"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -2074,6 +2373,21 @@
      "label_ar": "بيئة التشغيل",
      "label_en": "Operating environment",
      "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "ONVIF Profile S/G/T — RTSP — API/SDK"
+    },
+    {
+     "label_ar": "التوافق مع المسجلات",
+     "label_en": "Recorder compatibility",
+     "value": "تعمل على أي NVR يدعم ONVIF/RTSP، أو تسجل على كارت ميموري"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "uniview",
@@ -2108,26 +2422,21 @@
     {
      "label_ar": "النوع",
      "label_en": "Type",
-     "value": "جهاز بصمة للحضور والانصراف مع تحكم دخول بسيط"
+     "value": "جهاز بصمة للحضور والانصراف مع أكسس كنترول بسيط"
     },
     {
-     "label_ar": "الحساس",
-     "label_en": "Sensor",
-     "value": "قارئ بصمة SSR"
-    },
-    {
-     "label_ar": "القنوات",
-     "label_en": "Channels",
+     "label_ar": "السعة",
+     "label_en": "Capacity",
      "value": "3,000 بصمة — 3,000 كارت (أو 1,000 مع SSR)"
     },
     {
-     "label_ar": "التخزين",
-     "label_en": "Storage",
+     "label_ar": "المعاملات المسجلة",
+     "label_en": "Logged transactions",
      "value": "100,000 عملية مسجلة"
     },
     {
-     "label_ar": "قائمة OSD",
-     "label_en": "OSD",
+     "label_ar": "الشاشة",
+     "label_en": "Display",
      "value": "شاشة TFT 2.8 بوصة"
     },
     {
@@ -2136,9 +2445,14 @@
      "value": "TCP/IP — USB Host"
     },
     {
-     "label_ar": "الذكاء",
-     "label_en": "Analytics",
-     "value": "جرس — إدخال T9 — كود مستخدم 9 أرقام — ADMS — بطارية داخلية"
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "جرس خارجي — إدخال T9 — كود مستخدم 9 أرقام — ADMS — تقرير SSR Excel مدمج (اختياري) — بطارية داخلية"
+    },
+    {
+     "label_ar": "واجهة القفل",
+     "label_en": "Lock interface",
+     "value": "مخرج قفل كهربائي + زر خروج"
     },
     {
      "label_ar": "الطاقة",
@@ -2146,9 +2460,9 @@
      "value": "DC 5V/0.8A"
     },
     {
-     "label_ar": "الواجهة",
-     "label_en": "Interface",
-     "value": "مخرج لقفل كهربائي وزر خروج"
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "zkteco",
@@ -2183,21 +2497,21 @@
     {
      "label_ar": "النوع",
      "label_en": "Type",
-     "value": "جهاز بصمة للحضور والانصراف مع تحكم دخول بسيط"
+     "value": "جهاز بصمة للحضور والانصراف مع أكسس كنترول بسيط"
     },
     {
-     "label_ar": "القنوات",
-     "label_en": "Channels",
+     "label_ar": "السعة",
+     "label_en": "Capacity",
      "value": "3,000 بصمة — 3,000 كارت (أو 1,000 مع SSR)"
     },
     {
-     "label_ar": "التخزين",
-     "label_en": "Storage",
+     "label_ar": "المعاملات المسجلة",
+     "label_en": "Logged transactions",
      "value": "200,000 عملية مسجلة"
     },
     {
-     "label_ar": "قائمة OSD",
-     "label_en": "OSD",
+     "label_ar": "الشاشة",
+     "label_en": "Display",
      "value": "شاشة TFT 2.8 بوصة"
     },
     {
@@ -2206,9 +2520,14 @@
      "value": "TCP/IP — USB Host — واي فاي"
     },
     {
-     "label_ar": "الذكاء",
-     "label_en": "Analytics",
-     "value": "جرس — إدخال T9 — كود مستخدم 9 أرقام — ADMS — SSR — بطارية داخلية"
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "جرس خارجي — إدخال T9 — كود مستخدم 9 أرقام — ADMS — تقرير SSR Excel مدمج — بطارية داخلية"
+    },
+    {
+     "label_ar": "واجهة القفل",
+     "label_en": "Lock interface",
+     "value": "مخرج قفل كهربائي + زر خروج"
     },
     {
      "label_ar": "الطاقة",
@@ -2216,9 +2535,9 @@
      "value": "DC 12V/1.5A"
     },
     {
-     "label_ar": "الواجهة",
-     "label_en": "Interface",
-     "value": "مخرج لقفل كهربائي وزر خروج"
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "zkteco",
@@ -2228,6 +2547,311 @@
    "name_en": "K60 Pro Fingerprint Time Attendance Terminal (Wi-Fi)",
    "image": "zkteco-k60-pro.webp",
    "sort": 210,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "بصمة",
+     "en": "Fingerprint"
+    },
+    {
+     "ar": "3,000 مستخدم",
+     "en": "3,000 users"
+    },
+    {
+     "ar": "TCP/IP",
+     "en": "TCP/IP"
+    },
+    {
+     "ar": "كارت ID",
+     "en": "ID card"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "جهاز بصمة للحضور والانصراف مع قارئ كارت"
+    },
+    {
+     "label_ar": "السعة",
+     "label_en": "Capacity",
+     "value": "3,000 بصمة — 3,000 كارت (أو 1,000 مع SSR)"
+    },
+    {
+     "label_ar": "المعاملات المسجلة",
+     "label_en": "Logged transactions",
+     "value": "200,000 عملية مسجلة"
+    },
+    {
+     "label_ar": "الشاشة",
+     "label_en": "Display",
+     "value": "شاشة TFT 2.8 بوصة"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "TCP/IP — USB Host"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "تقرير SSR Excel مدمج (اختياري) — مفاتيح سريعة لاختيار IN/OUT — بطارية داخلية"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 5V/800mA"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "0 إلى 45 درجة مئوية"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "183.8 × 135 × 47.76 مم"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "zkteco",
+   "category": "time-attendance",
+   "model": "K20 Pro ID",
+   "name_ar": "جهاز بصمة — حضور وانصراف K20 Pro بقارئ ID",
+   "name_en": "K20 Pro Fingerprint Time Attendance Terminal (ID)",
+   "image": "zkteco-k20-pro.webp",
+   "sort": 270,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "بصمة",
+     "en": "Fingerprint"
+    },
+    {
+     "ar": "500 مستخدم",
+     "en": "500 users"
+    },
+    {
+     "ar": "USB",
+     "en": "USB"
+    },
+    {
+     "ar": "2.8 بوصة",
+     "en": "2.8\""
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "جهاز بصمة اقتصادي للحضور والانصراف — USB فقط بدون شبكة"
+    },
+    {
+     "label_ar": "السعة",
+     "label_en": "Capacity",
+     "value": "500 مستخدم — 500 بصمة"
+    },
+    {
+     "label_ar": "المعاملات المسجلة",
+     "label_en": "Logged transactions",
+     "value": "50,000 عملية مسجلة"
+    },
+    {
+     "label_ar": "الشاشة",
+     "label_en": "Display",
+     "value": "شاشة TFT 2.8 بوصة"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "USB Host / USB Client — لا يوجد منفذ شبكة"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "تقرير SSR محفوظ على الجهاز — تصدير Excel — جرس — إدخال T9"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "5V 800mA"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "185 × 140 × 30 مم"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "zkteco",
+   "category": "time-attendance",
+   "model": "LX15",
+   "name_ar": "جهاز بصمة — حضور وانصراف LX15",
+   "name_en": "LX15 Fingerprint Time Attendance Terminal",
+   "image": "zkteco-lx15.webp",
+   "sort": 280,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "بصمة",
+     "en": "Fingerprint"
+    },
+    {
+     "ar": "500 مستخدم",
+     "en": "500 users"
+    },
+    {
+     "ar": "USB",
+     "en": "USB"
+    },
+    {
+     "ar": "2.8 بوصة",
+     "en": "2.8\""
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "جهاز بصمة اقتصادي للحضور والانصراف — USB فقط بدون شبكة"
+    },
+    {
+     "label_ar": "السعة",
+     "label_en": "Capacity",
+     "value": "500 مستخدم — 500 بصمة"
+    },
+    {
+     "label_ar": "المعاملات المسجلة",
+     "label_en": "Logged transactions",
+     "value": "50,000 عملية مسجلة"
+    },
+    {
+     "label_ar": "الشاشة",
+     "label_en": "Display",
+     "value": "شاشة TFT 2.8 بوصة"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "USB Host / USB Client — لا يوجد منفذ شبكة"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "تقرير SSR محفوظ على الجهاز — تصدير Excel — جرس — إدخال T9"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "5V 800mA"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "185 × 140 × 30 مم"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "zkteco",
+   "category": "time-attendance",
+   "model": "LX17",
+   "name_ar": "جهاز بصمة — حضور وانصراف LX17",
+   "name_en": "LX17 Fingerprint Time Attendance Terminal",
+   "image": "zkteco-lx17.webp",
+   "sort": 290,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "بصمة",
+     "en": "Fingerprint"
+    },
+    {
+     "ar": "500 مستخدم",
+     "en": "500 users"
+    },
+    {
+     "ar": "USB",
+     "en": "USB"
+    },
+    {
+     "ar": "2.8 بوصة",
+     "en": "2.8\""
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "جهاز بصمة اقتصادي للحضور والانصراف — USB فقط بدون شبكة"
+    },
+    {
+     "label_ar": "السعة",
+     "label_en": "Capacity",
+     "value": "500 مستخدم — 500 بصمة"
+    },
+    {
+     "label_ar": "المعاملات المسجلة",
+     "label_en": "Logged transactions",
+     "value": "50,000 عملية مسجلة"
+    },
+    {
+     "label_ar": "الشاشة",
+     "label_en": "Display",
+     "value": "شاشة TFT 2.8 بوصة"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "USB Host / USB Client — لا يوجد منفذ شبكة"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "تقرير SSR محفوظ على الجهاز — تصدير Excel — جرس — إدخال T9"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "5V 800mA"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "185 × 135 × 36 مم"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "zkteco",
+   "category": "time-attendance",
+   "model": "LX90",
+   "name_ar": "جهاز بصمة — حضور وانصراف LX90",
+   "name_en": "LX90 Fingerprint Time Attendance Terminal",
+   "image": "zkteco-lx90.webp",
+   "sort": 300,
    "visible": true
   },
   {
@@ -2253,38 +2877,58 @@
     {
      "label_ar": "النوع",
      "label_en": "Type",
-     "value": "جهاز متعدد البصمات للتحكم في الدخول والحضور"
+     "value": "جهاز بصمة ووجه للتحكم في الدخول والحضور"
     },
     {
-     "label_ar": "القنوات",
-     "label_en": "Channels",
+     "label_ar": "السعة",
+     "label_en": "Capacity",
      "value": "2,000 وجه — 3,000 بصمة — 3,000 كارت ID"
     },
     {
-     "label_ar": "التخزين",
-     "label_en": "Storage",
+     "label_ar": "المعاملات المسجلة",
+     "label_en": "Logged transactions",
      "value": "100,000 عملية مسجلة"
     },
     {
-     "label_ar": "قائمة OSD",
-     "label_en": "OSD",
+     "label_ar": "الشاشة",
+     "label_en": "Display",
      "value": "شاشة TFT 2.8 بوصة"
-    },
-    {
-     "label_ar": "الذكاء",
-     "label_en": "Analytics",
-     "value": "خوارزمية ZKFinger 10.0 / ZKFace 7.0 — قارئ BioID — منع تسجيل الوجه المكرر — كشف الوجه المزيف — تشغيل تلقائي بالأشعة"
     },
     {
      "label_ar": "الشبكة",
      "label_en": "Network",
      "value": "TCP/IP — USB"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "خوارزمية ZKFinger 10.0 / ZKFace 7.0 — قارئ BioID — منع تسجيل الوجه المكرر — كشف الوجه المزيف — تشغيل تلقائي عند كشف الوجه"
+    },
+    {
+     "label_ar": "واجهة القفل",
+     "label_en": "Lock interface",
+     "value": "واجهة قفل: قفل كهربائي + حساس باب + زر خروج + إنذار"
+    },
+    {
+     "label_ar": "البرنامج",
+     "label_en": "Software",
+     "value": "ZKTime.web — إدارة الحضور والتقارير"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V 1.5A"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "zkteco",
    "category": "access-control",
    "model": "MB2000",
-   "name_ar": "جهاز بصمة ووجه — تحكم دخول MB2000",
+   "name_ar": "جهاز بصمة ووجه — أكسس كنترول MB2000",
    "name_en": "MB2000 Multi-Biometric Access Control Terminal",
    "image": "zkteco-mb2000.webp",
    "sort": 220,
@@ -2316,30 +2960,45 @@
      "value": "جهاز بصمة ووجه للتحكم في الدخول والحضور"
     },
     {
-     "label_ar": "القنوات",
-     "label_en": "Channels",
-     "value": "1,500 وجه — 2,000 بصمة — 2,000 كارت"
+     "label_ar": "السعة",
+     "label_en": "Capacity",
+     "value": "1,500 وجه — 2,000 بصمة — 2,000 كارت (ID أو Mifare)"
     },
     {
-     "label_ar": "التخزين",
-     "label_en": "Storage",
+     "label_ar": "المعاملات المسجلة",
+     "label_en": "Logged transactions",
      "value": "100,000 عملية مسجلة"
-    },
-    {
-     "label_ar": "الذكاء",
-     "label_en": "Analytics",
-     "value": "تحقق أقل من ثانية — طرق تحقق متعددة (وجه / بصمة / كارت / رقم سري)"
     },
     {
      "label_ar": "الشبكة",
      "label_en": "Network",
-     "value": "TCP/IP — USB Host — واي فاي (اختياري)"
+     "value": "TCP/IP — USB Host — واي فاي اختياري — GPRS/3G/4G اختياري"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "تحقق أقل من ثانية — طرق تحقق متعددة (وجه / بصمة / كارت / رقم سري) — جرس وطابعة خارجية (كابل اختياري)"
+    },
+    {
+     "label_ar": "واجهة القفل",
+     "label_en": "Lock interface",
+     "value": "واجهة قفل: قفل كهربائي خارجي + زر خروج + إنذار"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V 1.5A"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "zkteco",
    "category": "access-control",
    "model": "MB5000",
-   "name_ar": "جهاز بصمة ووجه — تحكم دخول MB5000",
+   "name_ar": "جهاز بصمة ووجه — أكسس كنترول MB5000",
    "name_en": "MB5000 Multi-Biometric Access Control Terminal",
    "image": "zkteco-mb5000.webp",
    "sort": 230,
@@ -2360,29 +3019,29 @@
      "en": "3,000 prints"
     },
     {
-     "ar": "RS485",
-     "en": "RS485"
+     "ar": "RS232/485",
+     "en": "RS232/485"
     }
    ],
    "specs": [
     {
      "label_ar": "النوع",
      "label_en": "Type",
-     "value": "جهاز متعدد البصمات للتحكم في الدخول والحضور"
+     "value": "جهاز بصمة ووجه للتحكم في الدخول والحضور — بمنفذ تسلسلي"
     },
     {
-     "label_ar": "القنوات",
-     "label_en": "Channels",
+     "label_ar": "السعة",
+     "label_en": "Capacity",
      "value": "2,000 وجه — 3,000 بصمة — 3,000 كارت ID"
     },
     {
-     "label_ar": "التخزين",
-     "label_en": "Storage",
+     "label_ar": "المعاملات المسجلة",
+     "label_en": "Logged transactions",
      "value": "100,000 عملية مسجلة"
     },
     {
-     "label_ar": "قائمة OSD",
-     "label_en": "OSD",
+     "label_ar": "الشاشة",
+     "label_en": "Display",
      "value": "شاشة TFT 2.8 بوصة"
     },
     {
@@ -2391,18 +3050,38 @@
      "value": "RS232/485 — TCP/IP — USB Host"
     },
     {
-     "label_ar": "الذكاء",
-     "label_en": "Analytics",
-     "value": "قارئ BioID — منع تسجيل الوجه المكرر — كشف الوجه المزيف — تشغيل تلقائي بالأشعة"
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "قارئ BioID — منع تسجيل الوجه المكرر — كشف الوجه المزيف — تشغيل تلقائي عند كشف الوجه"
+    },
+    {
+     "label_ar": "واجهة القفل",
+     "label_en": "Lock interface",
+     "value": "واجهة قفل: قفل كهربائي + حساس باب + زر خروج + إنذار — خرج Wiegand"
+    },
+    {
+     "label_ar": "البرنامج",
+     "label_en": "Software",
+     "value": "ZKTime.Net 3.0 — إدارة الحضور والتقارير"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V 3A"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "zkteco",
    "category": "access-control",
-   "model": "MB6000 ID",
-   "name_ar": "جهاز بصمة ووجه — تحكم دخول MB6000 بقارئ ID",
-   "name_en": "MB6000 Multi-Biometric Access Control Terminal (ID)",
-   "image": "zkteco-mb6000.webp",
-   "sort": 240,
+   "model": "MB1000",
+   "name_ar": "جهاز بصمة ووجه — أكسس كنترول MB1000",
+   "name_en": "MB1000 Multi-Biometric Access Control Terminal",
+   "image": "zkteco-mb1000.webp",
+   "sort": 250,
    "visible": true
   },
   {
@@ -2416,53 +3095,73 @@
      "en": "2,000 faces"
     },
     {
-     "ar": "3,000 بصمة",
-     "en": "3,000 prints"
+     "ar": "قارئ ID مدمج",
+     "en": "Built-in ID reader"
     },
     {
-     "ar": "TCP/IP",
-     "en": "TCP/IP"
+     "ar": "Wiegand",
+     "en": "Wiegand"
     }
    ],
    "specs": [
     {
      "label_ar": "النوع",
      "label_en": "Type",
-     "value": "جهاز متعدد البصمات للتحكم في الدخول والحضور"
+     "value": "جهاز بصمة ووجه للتحكم في الدخول والحضور — بقارئ كارت ID مدمج"
     },
     {
-     "label_ar": "القنوات",
-     "label_en": "Channels",
-     "value": "2,000 وجه — 3,000 بصمة — 3,000 كارت ID"
+     "label_ar": "السعة",
+     "label_en": "Capacity",
+     "value": "2,000 وجه — 3,000 بصمة — 3,000 كارت ID (قارئ 125 كيلوهرتز مدمج)"
     },
     {
-     "label_ar": "التخزين",
-     "label_en": "Storage",
+     "label_ar": "المعاملات المسجلة",
+     "label_en": "Logged transactions",
      "value": "100,000 عملية مسجلة"
     },
     {
-     "label_ar": "قائمة OSD",
-     "label_en": "OSD",
+     "label_ar": "الشاشة",
+     "label_en": "Display",
      "value": "شاشة TFT 2.8 بوصة"
     },
     {
      "label_ar": "الشبكة",
      "label_en": "Network",
-     "value": "RS232/485 — TCP/IP — USB Host"
+     "value": "TCP/IP — USB Host"
     },
     {
-     "label_ar": "الذكاء",
-     "label_en": "Analytics",
-     "value": "قارئ BioID — منع تسجيل الوجه المكرر — كشف الوجه المزيف — تشغيل تلقائي بالأشعة"
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "قارئ BioID — منع تسجيل الوجه المكرر — كشف الوجه المزيف — تشغيل تلقائي عند كشف الوجه"
+    },
+    {
+     "label_ar": "واجهة القفل",
+     "label_en": "Lock interface",
+     "value": "واجهة قفل: قفل كهربائي + حساس باب + زر خروج + إنذار — خرج Wiegand"
+    },
+    {
+     "label_ar": "البرنامج",
+     "label_en": "Software",
+     "value": "ZKTime.Net 3.0 — إدارة الحضور والتقارير"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V 3A"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "zkteco",
    "category": "access-control",
-   "model": "MB1000",
-   "name_ar": "جهاز بصمة ووجه — تحكم دخول MB1000",
-   "name_en": "MB1000 Multi-Biometric Access Control Terminal",
-   "image": "zkteco-mb1000.webp",
-   "sort": 250,
+   "model": "MB6000 ID",
+   "name_ar": "جهاز بصمة ووجه — أكسس كنترول MB6000 بقارئ ID",
+   "name_en": "MB6000 Multi-Biometric Access Control Terminal (ID)",
+   "image": "zkteco-mb6000.webp",
+   "sort": 240,
    "visible": true
   },
   {
@@ -2491,18 +3190,18 @@
      "value": "جهاز تعرف متعدد البصمات بدون تلامس — تعرف وجه بالضوء المرئي"
     },
     {
-     "label_ar": "القنوات",
-     "label_en": "Channels",
-     "value": "100 وجه (اختياري 800) — 500 بصمة (اختياري 800)"
+     "label_ar": "السعة",
+     "label_en": "Capacity",
+     "value": "100 وجه (اختياري 800) — 500 بصمة (اختياري 800) — 500 كارت (اختياري 800)"
     },
     {
-     "label_ar": "قائمة OSD",
-     "label_en": "OSD",
+     "label_ar": "الشاشة",
+     "label_en": "Display",
      "value": "شاشة TFT 2.8 بوصة"
     },
     {
-     "label_ar": "الذكاء",
-     "label_en": "Analytics",
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
      "value": "تعرف على مسافة 30-50 سم — تشغيل تلقائي عند كشف الوجه — طرق تحقق: وجه / بصمة / كارت / رقم سري"
     },
     {
@@ -2511,284 +3210,39 @@
      "value": "TCP/IP — USB Host — واي فاي (اختياري)"
     },
     {
+     "label_ar": "واجهة القفل",
+     "label_en": "Lock interface",
+     "value": "واجهة قفل: قفل كهربائي خارجي + حساس باب + زر خروج"
+    },
+    {
      "label_ar": "الواجهة",
      "label_en": "Interface",
      "value": "قارئ كارت 125 كيلوهرتز ID (EM) أو 13.56 ميجاهرتز IC (اختياري)"
+    },
+    {
+     "label_ar": "البرنامج",
+     "label_en": "Software",
+     "value": "ZKBio Access IVS — حضور وتحكم دخول"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "5V 2A"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
    "brand": "zkteco",
    "category": "access-control",
    "model": "MB20-VL ID",
-   "name_ar": "جهاز وجه وبصمة — تحكم دخول MB20-VL بقارئ ID",
+   "name_ar": "جهاز وجه وبصمة — أكسس كنترول MB20-VL بقارئ ID",
    "name_en": "MB20-VL Visible Light Face & Fingerprint Terminal (ID)",
-   "image": "",
+   "image": "zkteco-mb20-vl.webp",
    "sort": 260,
-   "visible": false
-  },
-  {
-   "quick": [
-    {
-     "ar": "بصمة",
-     "en": "Fingerprint"
-    },
-    {
-     "ar": "3,000 مستخدم",
-     "en": "3,000 users"
-    },
-    {
-     "ar": "TCP/IP",
-     "en": "TCP/IP"
-    },
-    {
-     "ar": "كارت ID",
-     "en": "ID card"
-    }
-   ],
-   "specs": [
-    {
-     "label_ar": "النوع",
-     "label_en": "Type",
-     "value": "جهاز بصمة للحضور والانصراف مع تحكم دخول بسيط"
-    },
-    {
-     "label_ar": "القنوات",
-     "label_en": "Channels",
-     "value": "3,000 بصمة — 3,000 كارت (أو 1,000 مع SSR)"
-    },
-    {
-     "label_ar": "التخزين",
-     "label_en": "Storage",
-     "value": "200,000 عملية مسجلة"
-    },
-    {
-     "label_ar": "قائمة OSD",
-     "label_en": "OSD",
-     "value": "شاشة TFT 2.8 بوصة"
-    },
-    {
-     "label_ar": "الشبكة",
-     "label_en": "Network",
-     "value": "TCP/IP — USB Host"
-    },
-    {
-     "label_ar": "الطاقة",
-     "label_en": "Power",
-     "value": "DC 5V/800mA"
-    },
-    {
-     "label_ar": "بيئة التشغيل",
-     "label_en": "Operating environment",
-     "value": "0 إلى 45 درجة مئوية"
-    },
-    {
-     "label_ar": "الأبعاد",
-     "label_en": "Dimensions",
-     "value": "183.8 × 135 × 47.76 مم"
-    }
-   ],
-   "brand": "zkteco",
-   "category": "time-attendance",
-   "model": "K20 Pro ID",
-   "name_ar": "جهاز بصمة — حضور وانصراف K20 Pro بقارئ ID",
-   "name_en": "K20 Pro Fingerprint Time Attendance Terminal (ID)",
-   "image": "",
-   "sort": 270,
-   "visible": false
-  },
-  {
-   "quick": [
-    {
-     "ar": "بصمة",
-     "en": "Fingerprint"
-    },
-    {
-     "ar": "500 مستخدم",
-     "en": "500 users"
-    },
-    {
-     "ar": "USB",
-     "en": "USB"
-    },
-    {
-     "ar": "2.8 بوصة",
-     "en": "2.8\""
-    }
-   ],
-   "specs": [
-    {
-     "label_ar": "النوع",
-     "label_en": "Type",
-     "value": "جهاز بصمة بسيط للحضور والانصراف"
-    },
-    {
-     "label_ar": "القنوات",
-     "label_en": "Channels",
-     "value": "500 مستخدم — 500 بصمة"
-    },
-    {
-     "label_ar": "التخزين",
-     "label_en": "Storage",
-     "value": "50,000 عملية مسجلة"
-    },
-    {
-     "label_ar": "قائمة OSD",
-     "label_en": "OSD",
-     "value": "شاشة TFT 2.8 بوصة"
-    },
-    {
-     "label_ar": "الشبكة",
-     "label_en": "Network",
-     "value": "USB Host / Client"
-    },
-    {
-     "label_ar": "الطاقة",
-     "label_en": "Power",
-     "value": "5V 800mA"
-    },
-    {
-     "label_ar": "الأبعاد",
-     "label_en": "Dimensions",
-     "value": "185 × 140 × 30 مم"
-    }
-   ],
-   "brand": "zkteco",
-   "category": "time-attendance",
-   "model": "LX15",
-   "name_ar": "جهاز بصمة — حضور وانصراف LX15",
-   "name_en": "LX15 Fingerprint Time Attendance Terminal",
-   "image": "",
-   "sort": 280,
-   "visible": false
-  },
-  {
-   "quick": [
-    {
-     "ar": "بصمة",
-     "en": "Fingerprint"
-    },
-    {
-     "ar": "500 مستخدم",
-     "en": "500 users"
-    },
-    {
-     "ar": "USB",
-     "en": "USB"
-    },
-    {
-     "ar": "2.8 بوصة",
-     "en": "2.8\""
-    }
-   ],
-   "specs": [
-    {
-     "label_ar": "النوع",
-     "label_en": "Type",
-     "value": "جهاز بصمة بسيط للحضور والانصراف"
-    },
-    {
-     "label_ar": "القنوات",
-     "label_en": "Channels",
-     "value": "500 مستخدم — 500 بصمة"
-    },
-    {
-     "label_ar": "التخزين",
-     "label_en": "Storage",
-     "value": "50,000 عملية مسجلة"
-    },
-    {
-     "label_ar": "قائمة OSD",
-     "label_en": "OSD",
-     "value": "شاشة TFT 2.8 بوصة"
-    },
-    {
-     "label_ar": "الشبكة",
-     "label_en": "Network",
-     "value": "USB Host / Client"
-    },
-    {
-     "label_ar": "الطاقة",
-     "label_en": "Power",
-     "value": "5V 800mA"
-    },
-    {
-     "label_ar": "الأبعاد",
-     "label_en": "Dimensions",
-     "value": "185 × 140 × 30 مم"
-    }
-   ],
-   "brand": "zkteco",
-   "category": "time-attendance",
-   "model": "LX17",
-   "name_ar": "جهاز بصمة — حضور وانصراف LX17",
-   "name_en": "LX17 Fingerprint Time Attendance Terminal",
-   "image": "",
-   "sort": 290,
-   "visible": false
-  },
-  {
-   "quick": [
-    {
-     "ar": "بصمة",
-     "en": "Fingerprint"
-    },
-    {
-     "ar": "500 مستخدم",
-     "en": "500 users"
-    },
-    {
-     "ar": "USB",
-     "en": "USB"
-    },
-    {
-     "ar": "2.8 بوصة",
-     "en": "2.8\""
-    }
-   ],
-   "specs": [
-    {
-     "label_ar": "النوع",
-     "label_en": "Type",
-     "value": "جهاز بصمة بسيط للحضور والانصراف"
-    },
-    {
-     "label_ar": "القنوات",
-     "label_en": "Channels",
-     "value": "500 مستخدم — 500 بصمة"
-    },
-    {
-     "label_ar": "التخزين",
-     "label_en": "Storage",
-     "value": "50,000 عملية مسجلة"
-    },
-    {
-     "label_ar": "قائمة OSD",
-     "label_en": "OSD",
-     "value": "شاشة TFT 2.8 بوصة"
-    },
-    {
-     "label_ar": "الشبكة",
-     "label_en": "Network",
-     "value": "USB Host / Client"
-    },
-    {
-     "label_ar": "الطاقة",
-     "label_en": "Power",
-     "value": "5V 800mA"
-    },
-    {
-     "label_ar": "الأبعاد",
-     "label_en": "Dimensions",
-     "value": "185 × 135 × 36 مم"
-    }
-   ],
-   "brand": "zkteco",
-   "category": "time-attendance",
-   "model": "LX90",
-   "name_ar": "جهاز بصمة — حضور وانصراف LX90",
-   "name_en": "LX90 Fingerprint Time Attendance Terminal",
-   "image": "",
-   "sort": 300,
-   "visible": false
+   "visible": true
   }
  ]
 }

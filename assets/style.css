@@ -205,3 +205,60 @@ footer .muted{color:#8E8B84}
 .cart-thumb{position:relative}
 .cart-thumb img{position:relative;z-index:1;max-height:100%;object-fit:contain}
 .cart-thumb .thumb-ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+
+/* ---- header search (a technician arrives holding a model code) ---- */
+.searchbox{display:flex;align-items:center;gap:0;margin-inline-start:auto;background:#fff;
+  border:1px solid var(--line-2);border-radius:999px;overflow:hidden;max-width:290px;flex:1 1 220px}
+.searchbox input{border:0;outline:0;background:transparent;padding:9px 14px;font:inherit;font-size:14px;
+  min-width:0;flex:1;color:var(--ink)}
+.searchbox input::placeholder{color:#9a958c}
+.searchbox button{border:0;background:var(--ink);color:#fff;font:inherit;font-size:13px;font-weight:600;
+  padding:9px 15px;cursor:pointer;transition:.18s}
+.searchbox button:hover{background:var(--orange)}
+@media (max-width:900px){.searchbox{display:none}}
+
+/* ---- english name, never hidden ---- */
+.model-en,.sub-en{color:var(--muted);font-size:13px;line-height:1.5;letter-spacing:.1px;margin-top:4px}
+.sub-en{font-size:15px;margin-top:2px}
+
+/* ---- trust band in the footer ---- */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.09);
+  border-radius:14px;overflow:hidden;margin:34px 0 30px}
+.trust>div{background:#161513;padding:16px 18px}
+.trust b{display:block;color:#fff;font-family:'Alexandria',sans-serif;font-size:13px;margin-bottom:4px}
+.trust span{display:block;color:#a8a49c;font-size:12.5px;line-height:1.6}
+@media (max-width:820px){.trust{grid-template-columns:1fr 1fr}}
+.trust-line{margin-top:14px;font-size:12.5px;color:var(--muted);line-height:1.7}
+.legal{opacity:.75;font-size:11.5px;display:block;margin-top:6px}
+
+/* ---- compatible recorders on a camera page ---- */
+.pairs{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper-2)}
+.pairs .wrap{padding-top:34px;padding-bottom:38px}
+.pairs h2{font-size:22px;margin-bottom:6px}
+.pair-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:16px}
+.pair{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:.18s}
+.pair:hover{border-color:var(--ink);transform:translateY(-1px)}
+.pair b{display:block;font-size:14px;letter-spacing:.3px}
+.pair span{display:block;font-size:13px;color:var(--ink-2);margin-top:2px}
+.pair em{display:block;font-style:normal;font-size:12px;color:var(--muted);margin-top:6px;line-height:1.5}
+
+/* ---- /models/ : filter + flat index ---- */
+.filterbar{display:flex;align-items:center;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.filterbar input{flex:1 1 320px;border:1px solid var(--line-2);border-radius:12px;background:#fff;
+  padding:12px 16px;font:inherit;font-size:15px;outline:0}
+.filterbar input:focus{border-color:var(--ink)}
+.allmodels{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.allmodels li a{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:12px 15px;transition:.15s}
+.allmodels li a:hover{border-color:var(--ink)}
+.allmodels b{font-size:14px;letter-spacing:.3px}
+.allmodels span{font-size:13.5px;color:var(--ink-2);flex:1 1 100%}
+.allmodels em{font-style:normal;font-size:12px;color:var(--muted);flex:1 1 100%}
+
+/* ---- supply terms ---- */
+.terms{margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 26px}
+.terms h2{font-size:20px;margin-bottom:14px}
+.terms dl{margin:0;display:grid;gap:12px}
+.terms dt{font-weight:600;font-size:14px}
+.terms dd{margin:2px 0 0;font-size:14px;color:var(--ink-2);line-height:1.7}
+.cat-card .kicker{color:var(--orange)}

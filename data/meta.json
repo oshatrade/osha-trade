@@ -1,0 +1,171 @@
+{
+ "brands": [
+  {
+   "id": "uniview",
+   "name_en": "Uniview",
+   "name_ar": "يوني فيو",
+   "tag_en": "Authorised Uniview (UNV) distributor — IP cameras, HD analog cameras, NVR and XVR recorders",
+   "tag_ar": "موزع معتمد يونيفيو (UNV) — كاميرات IP وكاميرات أنالوج HD ومسجلات NVR وXVR",
+   "desc_en": "Authorised Uniview (UNV) distributor. The full line: 5MP IP cameras, analog turret and bullet cameras with TVI/AHD/CVI/CVBS output, and NVR/XVR recorders from 4 to 32 channels.",
+   "desc_ar": "موزع معتمد يونيفيو (UNV). خط يوني فيو الكامل: كاميرات IP بدقة 5 ميجابكسل، كاميرات توريت وبوليت أنالوج بخرج TVI/AHD/CVI/CVBS، ومسجلات NVR وDVR هجينة من 4 قنوات لحد 32 قناة."
+  },
+  {
+   "id": "zkteco",
+   "name_en": "ZKTeco",
+   "name_ar": "زد كي تيكو",
+   "tag_en": "Time attendance and access control terminals",
+   "tag_ar": "أجهزة الحضور والانصراف والتحكم في الدخول",
+   "desc_en": "Fingerprint and face terminals for attendance, payroll hours and door access: USB models, TCP/IP network models, and devices with a screen and camera.",
+   "desc_ar": "أجهزة بصمة ووجه للحضور والانصراف وحساب ساعات العمل والتحكم في دخول الأبواب: موديلات USB، وموديلات شبكة TCP/IP، وأجهزة بشاشة وكاميرا."
+  },
+  {
+   "id": "tplink",
+   "name_en": "TP-Link",
+   "name_ar": "تي بي لينك",
+   "tag_en": "Routers, range extenders, switches, adapters",
+   "tag_ar": "راوترات، مقويات شبكة، سويتشات، وكروت شبكة",
+   "desc_en": "TP-Link networking: wireless and ADSL routers, range extenders, PoE and unmanaged switches, and network adapters.",
+   "desc_ar": "خط TP-Link الكامل: راوترات لاسلكية وADSL، مقويات شبكة، سويتشات PoE وعادية، وكروت ومحولات شبكة."
+  },
+  {
+   "id": "tapo",
+   "name_en": "Tapo",
+   "name_ar": "تابو",
+   "tag_en": "Wi-Fi home cameras from TP-Link's Tapo line",
+   "tag_ar": "كاميرات منزلية واي فاي من خط Tapo من TP-Link",
+   "desc_en": "Tapo Wi-Fi home cameras: plug-in and battery models with night vision, motion alerts and recording to a memory card.",
+   "desc_ar": "كاميرات Tapo المنزلية بالواي فاي: موديلات بالكهرباء وبالبطارية، رؤية ليلية، تنبيهات حركة، وتسجيل على كارت ميموري."
+  },
+  {
+   "id": "mercusys",
+   "name_en": "Mercusys",
+   "name_ar": "ميركوسيس",
+   "tag_en": "Cameras, switches, extenders and adapters",
+   "tag_ar": "كاميرات، سويتشات، مقويات، ومحولات شبكة",
+   "desc_en": "The Mercusys line: surveillance cameras, switches, range extenders and adapters, the economical side of the same group as TP-Link.",
+   "desc_ar": "خط ميركوسيس: كاميرات مراقبة، سويتشات، مقويات شبكة، ومحولات، الجانب الاقتصادي من نفس مجموعة TP-Link."
+  }
+ ],
+ "categories": [
+  {
+   "id": "ip-cameras",
+   "brand": "uniview",
+   "name_ar": "كاميرات IP",
+   "name_en": "IP Cameras",
+   "desc_ar": "كاميرات شبكة بدقة 5 ميجابكسل، PoE، تسجيل على كارت ميموري أو على الـNVR.",
+   "desc_en": "Network cameras at 5MP with PoE, recording to a memory card or to the NVR."
+  },
+  {
+   "id": "hd-cameras",
+   "brand": "uniview",
+   "name_ar": "كاميرات أنالوج HD (AHD/TVI)",
+   "name_en": "HD Analog Cameras (AHD/TVI)",
+   "desc_ar": "كاميرات توريت وبوليت بخرج BNC تدعم TVI / AHD / CVI / CVBS وتتوصل على مسجلات DVR الهجينة (XVR).",
+   "desc_en": "Turret and bullet cameras with BNC output supporting TVI / AHD / CVI / CVBS, wired to hybrid DVR (XVR) recorders."
+  },
+  {
+   "id": "nvr",
+   "brand": "uniview",
+   "name_ar": "مسجلات NVR",
+   "name_en": "NVR Recorders",
+   "desc_ar": "مسجلات شبكة لتسجيل كاميرات IP — من 4 قنوات لحد 32 قناة.",
+   "desc_en": "Network recorders for IP cameras, from 4 channels up to 32."
+  },
+  {
+   "id": "xvr",
+   "brand": "uniview",
+   "name_ar": "مسجلات DVR هجين (XVR)",
+   "name_en": "Hybrid DVR Recorders (XVR)",
+   "desc_ar": "مسجلات DVR هجينة تجمع الكاميرات الأنالوج وكاميرات IP على جهاز واحد.",
+   "desc_en": "Hybrid DVR recorders that take analog cameras and IP cameras on one box."
+  },
+  {
+   "id": "time-attendance",
+   "brand": "zkteco",
+   "name_ar": "الحضور والانصراف",
+   "name_en": "Time Attendance",
+   "desc_ar": "أجهزة بصمة لتسجيل حضور الموظفين وساعات العمل.",
+   "desc_en": "Fingerprint terminals that log staff attendance and working hours."
+  },
+  {
+   "id": "access-control",
+   "brand": "zkteco",
+   "name_ar": "أكسس كنترول (بصمة ووجه)",
+   "name_en": "Access Control (Fingerprint & Face)",
+   "desc_ar": "أجهزة أكسس كنترول لدخول الأبواب بالوجه والبصمة والكارت.",
+   "desc_en": "Access control terminals for door entry using face, fingerprint and card."
+  },
+  {
+   "id": "tapo-cameras",
+   "brand": "tapo",
+   "name_ar": "كاميرات Tapo",
+   "name_en": "Tapo Cameras",
+   "desc_ar": "كاميرات مراقبة منزلية من Tapo — Wi-Fi، رؤية ليلية، وكشف حركة.",
+   "desc_en": "Tapo home cameras with Wi-Fi, night vision and motion detection."
+  },
+  {
+   "id": "routers",
+   "brand": "tplink",
+   "name_ar": "راوترات",
+   "name_en": "Routers",
+   "desc_ar": "راوترات لاسلكية وراوترات ADSL/VDSL.",
+   "desc_en": "Wireless routers and ADSL/VDSL routers."
+  },
+  {
+   "id": "extenders",
+   "brand": "tplink",
+   "name_ar": "مقويات الشبكة",
+   "name_en": "Range Extenders",
+   "desc_ar": "مقويات Wi-Fi لتوسيع التغطية في المنزل أو المكتب.",
+   "desc_en": "Wi-Fi range extenders that widen coverage at home or in the office."
+  },
+  {
+   "id": "switches",
+   "brand": "tplink",
+   "name_ar": "سويتشات",
+   "name_en": "Switches",
+   "desc_ar": "سويتشات شبكة عادية وسويتشات PoE لتغذية الكاميرات.",
+   "desc_en": "Unmanaged switches and PoE switches that power the cameras."
+  },
+  {
+   "id": "adapters",
+   "brand": "tplink",
+   "name_ar": "كروت ومحولات شبكة",
+   "name_en": "Adapters",
+   "desc_ar": "كروت Wi-Fi USB ومحولات شبكة.",
+   "desc_en": "USB Wi-Fi adapters and network adapters."
+  },
+  {
+   "id": "m-cameras",
+   "brand": "mercusys",
+   "name_ar": "كاميرات",
+   "name_en": "Cameras",
+   "desc_ar": "كاميرات مراقبة Mercusys.",
+   "desc_en": "Mercusys surveillance cameras."
+  },
+  {
+   "id": "m-switches",
+   "brand": "mercusys",
+   "name_ar": "سويتشات",
+   "name_en": "Switches",
+   "desc_ar": "سويتشات شبكة Mercusys.",
+   "desc_en": "Mercusys network switches."
+  },
+  {
+   "id": "m-extenders",
+   "brand": "mercusys",
+   "name_ar": "مقويات",
+   "name_en": "Extenders",
+   "desc_ar": "مقويات شبكة Mercusys.",
+   "desc_en": "Mercusys range extenders."
+  },
+  {
+   "id": "m-adapters",
+   "brand": "mercusys",
+   "name_ar": "محولات",
+   "name_en": "Adapters",
+   "desc_ar": "محولات شبكة Mercusys.",
+   "desc_en": "Mercusys adapters."
+  }
+ ]
+}
