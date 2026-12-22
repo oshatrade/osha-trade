@@ -1,0 +1,254 @@
+{
+ "doc": "TAPO-C500",
+ "pdf": "https://www.tp-link.com/eg/home-networking/cloud-camera/tapo-c500/",
+ "rows": [
+  [
+   "Image Sensor",
+   "1/3''"
+  ],
+  [
+   "Lens",
+   "Focal Length: 3.89 mm Aperture: F2.0 Field of View: 85.5°(Diagonal), 73.5°(Horizontal), 41°(Vertical)"
+  ],
+  [
+   "Night Vision",
+   "850 nm IR LED up to 98 ft/30m"
+  ],
+  [
+   "Interface & Button",
+   "1× RESET Button 1× MicroSD Card Slot"
+  ],
+  [
+   "Pan/Tilt Range",
+   "Pan Mechanical Range: 340° (360° Pan Coverage) Tilt Mechanical Range: 90°(131° Tilt Coverage)"
+  ],
+  [
+   "View Range",
+   "360° horizontal and 130° vertical"
+  ],
+  [
+   "Resolution",
+   "1080p Full HD(1920 x 1080 px)"
+  ],
+  [
+   "Maximum Resolution",
+   "1920 × 1080 px"
+  ],
+  [
+   "Video & Audio: Frame Rate",
+   "15 fps"
+  ],
+  [
+   "Video & Audio: Video Compression",
+   "H.264"
+  ],
+  [
+   "Live View",
+   "Yes"
+  ],
+  [
+   "Image Enhancement",
+   "3DNR WDR"
+  ],
+  [
+   "Video & Audio: Audio Input & Output",
+   "Built-in Microphone and Speaker"
+  ],
+  [
+   "Video & Audio: Audio Communication",
+   "Two-Way Audio with Noise Cancellation"
+  ],
+  [
+   "Siren Volume",
+   "90 dB (Level measured at 4-inch/10-cm distance)"
+  ],
+  [
+   "Local Storage",
+   "MicroSD Card Slot on Camera (Up to 512 GB) General Information about using MicroSD Cards >"
+  ],
+  [
+   "Cloud Storage",
+   "Tapo Care Cloud Storage Services (Subscription required)"
+  ],
+  [
+   "Video: Frame Rate",
+   "15 fps"
+  ],
+  [
+   "Video Streaming",
+   "1080p"
+  ],
+  [
+   "Video: Video Compression",
+   "H.264"
+  ],
+  [
+   "AI Detection",
+   "Motion detection Person detection Tamper detection"
+  ],
+  [
+   "Activity Zones",
+   "Yes"
+  ],
+  [
+   "Detection And Notifications: Output Notification",
+   "System Notification System Notification with Snapshot (Tapo Care Services)"
+  ],
+  [
+   "Audio: Audio Communication",
+   "2-way audio"
+  ],
+  [
+   "Audio: Audio Input & Output",
+   "Built-in microphone and speaker"
+  ],
+  [
+   "Network Connectivity",
+   "Connect via Wi-Fi"
+  ],
+  [
+   "Wireless Connectivity",
+   "IEEE 802.11b/g/n, 2.4 GHz Wi-Fi"
+  ],
+  [
+   "Protocol",
+   "TCP/IP, ICMP, DNS, HTTPS, TCP, UDP"
+  ],
+  [
+   "Wireless Security",
+   "WPA/WPA2-PSK"
+  ],
+  [
+   "RTSP",
+   "Yes"
+  ],
+  [
+   "ONVIF",
+   "Yes"
+  ],
+  [
+   "Standards and Protocols",
+   "IEEE 802.11b/g/n, 2.4 GHz"
+  ],
+  [
+   "Network: Security",
+   "128 bit AES encryption with SSL/TLS"
+  ],
+  [
+   "Frequency",
+   "2.4 GHz"
+  ],
+  [
+   "Security: Security",
+   "On-Device Machine Learning 128-bit AES Encryption with SSL/TLS WPA/WPA2-PSK"
+  ],
+  [
+   "Power Source",
+   "12V DC Power Adapter"
+  ],
+  [
+   "Input Voltage",
+   "100-240 V, 50/60 Hz"
+  ],
+  [
+   "Output Voltage",
+   "12V, 1 A (DC Power)"
+  ],
+  [
+   "Input Trigger",
+   "Motion detection, Person detection"
+  ],
+  [
+   "Activity Notifications: Output Notification",
+   "Notification,Snapshot(Tapo care),Clips(Tapo care)."
+  ],
+  [
+   "Button",
+   "RESET button"
+  ],
+  [
+   "Indicator LED",
+   "System LED"
+  ],
+  [
+   "Adapter Input",
+   "100-240V, 50/60Hz"
+  ],
+  [
+   "Adapter Output",
+   "12.0V/1.0A"
+  ],
+  [
+   "Dimensions (W x D x H)",
+   "4.9 x 4.8 x 3.5 in. (123.8 x 123 x 90 mm)"
+  ],
+  [
+   "Smart Integration",
+   "Google Assistant, Amazon Alexa"
+  ],
+  [
+   "Weather Resistance",
+   "IP65"
+  ],
+  [
+   "System Requirements",
+   "Tapo App: iOS 9.0 or higher, Andriod 4.4 or higher"
+  ],
+  [
+   "Mounting Options",
+   "Ceiling-Mounted Wall-Mounted Pole-Mounted (Pole-Mounting loops required but not included)"
+  ],
+  [
+   "General: Operating Temperature",
+   "-30℃~60℃"
+  ],
+  [
+   "General: Storage Temperature",
+   "-40℃~60℃"
+  ],
+  [
+   "General: Operating Humidity",
+   "10%~90% RH, Non-condensing"
+  ],
+  [
+   "General: Storage Humidity",
+   "0~90% RH, Non-condensing"
+  ],
+  [
+   "Dimensions ( W x D x H )",
+   "4.9 × 4.8 × 3.5 in (123.8 × 123 × 90 mm)"
+  ],
+  [
+   "General: Package Content",
+   "Tapo C500 Camera Power Adapter Mounting Anchors Mounting Screws Bracket Screws Mounting Template Mounting Bracket Waterproof Seal Quick Start Guide"
+  ],
+  [
+   "Certifications",
+   "CE, FCC, RoHS, RCM"
+  ],
+  [
+   "Package Content: Package Content",
+   "Tapo C500 Camera DC Power Adapter Anchors and Screws Mounting Template Waterproof Seal Quick Start Guide"
+  ],
+  [
+   "Environment: Operating Temperature",
+   "-30℃~60℃(-22°F ~140 °F )"
+  ],
+  [
+   "Environment: Storage Temperature",
+   "-40℃~60℃ (-40°F~140°F)"
+  ],
+  [
+   "Environment: Operating Humidity",
+   "10%~90%RH, Non-condensing"
+  ],
+  [
+   "Environment: Storage Humidity",
+   "5%~90%RH, Non-condensing"
+  ],
+  [
+   "Certification",
+   "CE, FCC, RCM"
+  ]
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "doc": "TD-W9960",
+ "pdf": "https://www.tp-link.com/eg/home-networking/dsl-modem-router/td-w9960/",
+ "rows": [
+  [
+   "Interface",
+   "3 10/100Mbps RJ45 LAN Ports 1 10/100Mbps RJ45 LAN/WAN Port 1 RJ11 Port"
+  ],
+  [
+   "Button",
+   "WPS Button RESET Button Power ON/OFF Button"
+  ],
+  [
+   "External Power Supply",
+   "9VDC/0.6A"
+  ],
+  [
+   "IEEE Standards",
+   "IEEE 802.3, 802.3u"
+  ],
+  [
+   "VDSL2 Standards",
+   "ITU-T G.993.2 ITU-T G.993.5 (G.vector) ITU-T G.998.4 (G.INP)"
+  ],
+  [
+   "Dimensions ( W x D x H )",
+   "181.6 x 129.7 x 36.2mm"
+  ],
+  [
+   "Antenna",
+   "Omni directional, Fixed"
+  ],
+  [
+   "Antenna Gain",
+   "2 x 5dBi"
+  ],
+  [
+   "Quality of Service",
+   "WMM, Bandwidth Control (IP QoS)"
+  ],
+  [
+   "Advanced Features",
+   "Parental Controls, Network Address Translation(NAT), Port Mapping(Grouping), Static Routing, RIP v1/v2(optional), DNS Relay, DDNS, IGMP V1/V2/V3"
+  ],
+  [
+   "Security",
+   "NAT Firewall, SPI Firewall, DoS Protection, IP & MAC Binding, Service Filtering, Access Control, Parental Controls"
+  ],
+  [
+   "Operating Modes",
+   "VDSL/ADSL Modem Router, Wireless Router,"
+  ],
+  [
+   "Management Features",
+   "Web Based Configuration (HTTP), Remote management, CWMP(TR-069), Web Based Firmware Upgrade, Diagnostic Tools"
+  ],
+  [
+   "VPN Pass-Through",
+   "IPSec VPN"
+  ],
+  [
+   "Protocols",
+   "Supports IPv4 and IPv6"
+  ],
+  [
+   "ATM/PPP Protocols",
+   "PPPoE (RFC2516) PPPoA (RFC 2364) MER\\IPoE (RFC 1483 Routed) IPoA (RFC1577/2225) Bridge (RFC1483 Bridge)"
+  ],
+  [
+   "APP",
+   "Tether App"
+  ],
+  [
+   "NAT",
+   "Virtual Server, Port Triggering, DMZ, ALG, UPnP"
+  ],
+  [
+   "Wireless Standards",
+   "IEEE 802.11b, 802.11g, 802.11n"
+  ],
+  [
+   "Wireless Speed",
+   "Up to 300 Mbps"
+  ],
+  [
+   "Frequency",
+   "2.400-2.4835GHz"
+  ],
+  [
+   "Wireless Security",
+   "64/128-bit WEP, WPA/WPA2, WPA-PSK/WPA-PSK2 encryptions, Wireless MAC Filtering"
+  ],
+  [
+   "Transmission Power",
+   "<20dBm(EIRP)"
+  ],
+  [
+   "Network Services Enabled by Default",
+   "Web Server Manage and configure device through web (HTTP/HTTPS) • Port: 80/443 Protocol: TCP DHCP Server IP address assignment (DHCP) • Port: 67 Protocol: UDP DNS • Port: 53 Protocol: TCP App management Manage and configure device through app • Port: 22 Protocol: TCP • Port: 20002 Protocol: TCP CWMP CPE WAN Management Protocol • Port: 7553 Protocol: TCP"
+  ],
+  [
+   "Certification",
+   "CE"
+  ],
+  [
+   "Package Content",
+   "TD-W9960 External DSL Splitter RJ-11 DSL Cable RJ-45 Ethernet Cable Quick Installation Guide Power Adapter"
+  ],
+  [
+   "System Requirements",
+   "Microsoft Windows 98SE, NT, 2000, XP, Vista™ or Windows 7, 8, 8.1, 10, Mac OS, NetWare, UNIX or Linux Internet Explorer 11, Firefox 12.0, Chrome 20.0, Safari 4.0, or other Java-enabled browser Subscription with an internet service provider (for internet access)"
+  ],
+  [
+   "Environment",
+   "Operating Temperature: 0℃~40℃(32℉~104℉) Storage Temperature: -40℃~70℃(-40℉~158℉) Operating Humidity: 10%~90% non-condensing Storage Humidity: 5%~90% non-condensing"
+  ]
+ ]
+}

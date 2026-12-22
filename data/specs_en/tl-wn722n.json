@@ -1,0 +1,78 @@
+{
+ "doc": "TL-WN722N EU",
+ "pdf": "https://www.tp-link.com/eg/home-networking/adapter/tl-wn722n/",
+ "rows": [
+  [
+   "Interface",
+   "USB 2.0"
+  ],
+  [
+   "Button",
+   "WPS Button"
+  ],
+  [
+   "Dimensions ( W x D x H )",
+   "3.7 x 1.0 x 0.4 in. (93.5 x 26 x 11mm)"
+  ],
+  [
+   "Antenna",
+   "Detachable Omni Directional (RP-SMA)"
+  ],
+  [
+   "Antenna Gain",
+   "4dBi"
+  ],
+  [
+   "Wireless Standards",
+   "IEEE 802.11n, IEEE 802.11g, IEEE 802.11b"
+  ],
+  [
+   "Frequency",
+   "2.400-2.4835GHz"
+  ],
+  [
+   "Signal Rate",
+   "11n: Up to 150Mbps(dynamic) 11g: Up to 54Mbps(dynamic) 11b: Up to 11Mbps(dynamic)"
+  ],
+  [
+   "Reception Sensitivity",
+   "130M: -68dBm@10% PER 108M: -68dBm@10% PER 54M: -68dBm@10% PER 11M: -85dBm@8% PER 6M: -88dBm@10% PER 1M: -90dBm@8% PER"
+  ],
+  [
+   "Wireless Modes",
+   "Ad-Hoc / Infrastructure mode"
+  ],
+  [
+   "Wireless Security",
+   "Support 64/128 bit WEP, WPA-PSK/WPA2-PSK"
+  ],
+  [
+   "Modulation Technology",
+   "DBPSK, DQPSK, CCK, OFDM, 16-QAM, 64-QAM"
+  ],
+  [
+   "Advanced Features",
+   "WMM, PSP X-LINK(For Windows XP), Roaming"
+  ],
+  [
+   "Transmission Power",
+   "<20dBm"
+  ],
+  [
+   "Certification",
+   "CE, FCC, RoHS"
+  ],
+  [
+   "Package Content",
+   "Wireless Adapter One USB extension cable Resource CD Quick Installation Guide"
+  ],
+  [
+   "System Requirements",
+   "Windows XP/Vista/7/8/8.1/10(32/64bits), Mac OS X 10.8-10.12, Linux"
+  ],
+  [
+   "Environment",
+   "Operating Temperature: 0℃~40℃ (32℉~104℉) Storage Temperature: -40℃~70℃ (-40℉~158℉) Operating Humidity: 10%~90% non-condensing Storage Humidity: 5%~90% non-condensing"
+  ]
+ ]
+}

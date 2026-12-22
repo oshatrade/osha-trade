@@ -35,6 +35,10 @@
    "Up to 30m (98ft)"
   ],
   [
+   "Colour at Night",
+   "24/7 colour with warm light"
+  ],
+  [
    "LED On/Off Control",
    "Auto/Manual"
   ],
@@ -237,6 +241,14 @@
   [
    "TR-JB03-I-IN",
    "TR-JB07/WM03-G-IN(TR-WM03-D-IN)+TR-UP06-IN"
+  ],
+  [
+   "Focal Length",
+   "2.8 mm"
+  ],
+  [
+   "Aperture",
+   "F1.0"
   ]
  ]
 }
