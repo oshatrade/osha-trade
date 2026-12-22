@@ -35,19 +35,15 @@
    "360° horizontal and 130° vertical"
   ],
   [
-   "Resolution",
+   "Maximum Resolution",
    "2K 3MP (2304 × 1296 px)"
   ],
   [
-   "Maximum Resolution",
-   "2304 × 1296 px"
-  ],
-  [
-   "Video & Audio: Frame Rate",
+   "Frame Rate",
    "15 fps"
   ],
   [
-   "Video & Audio: Video Compression",
+   "Video Compression",
    "H.264"
   ],
   [
@@ -63,7 +59,7 @@
    "Built-in Microphone and Speaker"
   ],
   [
-   "Video & Audio: Audio Communication",
+   "Audio Communication",
    "Two-Way Audio with Noise Cancellation"
   ],
   [
@@ -79,16 +75,8 @@
    "Tapo Care Cloud Storage Services (Subscription required)"
   ],
   [
-   "Video: Frame Rate",
-   "15 fps"
-  ],
-  [
    "Video Streaming",
    "2K"
-  ],
-  [
-   "Video: Video Compression",
-   "H.264"
   ],
   [
    "AI Detection",
@@ -99,16 +87,8 @@
    "Yes"
   ],
   [
-   "Detection And Notifications: Output Notification",
+   "Output Notification",
    "System Notification System Notification with Snapshot (Tapo Care Services)"
-  ],
-  [
-   "Audio: Audio Communication",
-   "Two-Way Audio"
-  ],
-  [
-   "Audio Input & Output:",
-   "Built-in Microphone and Speaker"
   ],
   [
    "Network Connectivity",
@@ -135,16 +115,12 @@
    "IEEE 802.11b/g/n"
   ],
   [
-   "Network: Security",
+   "Security",
    "128 bit AES encryption with SSL/TLS"
   ],
   [
    "Frequency",
    "2.4 GHz"
-  ],
-  [
-   "Security: Security",
-   "On-Device Machine Learning 128-bit AES Encryption with SSL/TLS WPA/WPA2-PSK"
   ],
   [
    "Power Source",
@@ -163,10 +139,6 @@
    "Person Detection, Motion Detection"
   ],
   [
-   "Activity Notifications: Output Notification",
-   "Snapshot(Tapo care), Clips(Tapo care)"
-  ],
-  [
    "Button",
    "RESET Button"
   ],
@@ -183,7 +155,7 @@
    "12.0V/1.0A"
   ],
   [
-   "Product Dimensions (W x D x H)",
+   "Dimensions (W x D x H)",
    "4.9 x 4.8 x 3.5 in. (123.8 x 123 x 90 mm)"
   ],
   [
@@ -219,24 +191,12 @@
    "0~90%RH, Non-condensing"
   ],
   [
-   "Dimensions ( W x D x H )",
-   "4.9 × 4.8 × 3.5 in (123.8 × 123 × 90 mm)"
-  ],
-  [
-   "General: Package Content",
+   "Package Content",
    "Tapo C510W Camera Power Adapter Mounting Anchors Mounting Screws Bracket Screws Mounting Template Mounting Bracket Waterproof Seal Quick Start Guide"
   ],
   [
-   "Certifications",
-   "CE, FCC, RoHS, RCM"
-  ],
-  [
    "Certification",
-   "CE, FCC, RCM"
-  ],
-  [
-   "Others: Package Content",
-   "Tapo C510W Camera Power Adapter (3.0m) Mounting Anchors Mounting Screws Bracket Screws Mounting Template Waterproof Seal Mounting Bracket Quick Start Guide"
+   "CE, FCC, RoHS, RCM"
   ]
  ]
 }

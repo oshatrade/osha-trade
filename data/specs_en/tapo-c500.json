@@ -27,19 +27,15 @@
    "360° horizontal and 130° vertical"
   ],
   [
-   "Resolution",
+   "Maximum Resolution",
    "1080p Full HD(1920 x 1080 px)"
   ],
   [
-   "Maximum Resolution",
-   "1920 × 1080 px"
-  ],
-  [
-   "Video & Audio: Frame Rate",
+   "Frame Rate",
    "15 fps"
   ],
   [
-   "Video & Audio: Video Compression",
+   "Video Compression",
    "H.264"
   ],
   [
@@ -51,11 +47,11 @@
    "3DNR WDR"
   ],
   [
-   "Video & Audio: Audio Input & Output",
+   "Audio Input & Output",
    "Built-in Microphone and Speaker"
   ],
   [
-   "Video & Audio: Audio Communication",
+   "Audio Communication",
    "Two-Way Audio with Noise Cancellation"
   ],
   [
@@ -71,16 +67,8 @@
    "Tapo Care Cloud Storage Services (Subscription required)"
   ],
   [
-   "Video: Frame Rate",
-   "15 fps"
-  ],
-  [
    "Video Streaming",
    "1080p"
-  ],
-  [
-   "Video: Video Compression",
-   "H.264"
   ],
   [
    "AI Detection",
@@ -91,16 +79,8 @@
    "Yes"
   ],
   [
-   "Detection And Notifications: Output Notification",
+   "Output Notification",
    "System Notification System Notification with Snapshot (Tapo Care Services)"
-  ],
-  [
-   "Audio: Audio Communication",
-   "2-way audio"
-  ],
-  [
-   "Audio: Audio Input & Output",
-   "Built-in microphone and speaker"
   ],
   [
    "Network Connectivity",
@@ -131,16 +111,12 @@
    "IEEE 802.11b/g/n, 2.4 GHz"
   ],
   [
-   "Network: Security",
+   "Security",
    "128 bit AES encryption with SSL/TLS"
   ],
   [
    "Frequency",
    "2.4 GHz"
-  ],
-  [
-   "Security: Security",
-   "On-Device Machine Learning 128-bit AES Encryption with SSL/TLS WPA/WPA2-PSK"
   ],
   [
    "Power Source",
@@ -157,10 +133,6 @@
   [
    "Input Trigger",
    "Motion detection, Person detection"
-  ],
-  [
-   "Activity Notifications: Output Notification",
-   "Notification,Snapshot(Tapo care),Clips(Tapo care)."
   ],
   [
    "Button",
@@ -199,56 +171,28 @@
    "Ceiling-Mounted Wall-Mounted Pole-Mounted (Pole-Mounting loops required but not included)"
   ],
   [
-   "General: Operating Temperature",
+   "Operating Temperature",
    "-30℃~60℃"
   ],
   [
-   "General: Storage Temperature",
+   "Storage Temperature",
    "-40℃~60℃"
   ],
   [
-   "General: Operating Humidity",
+   "Operating Humidity",
    "10%~90% RH, Non-condensing"
   ],
   [
-   "General: Storage Humidity",
+   "Storage Humidity",
    "0~90% RH, Non-condensing"
   ],
   [
-   "Dimensions ( W x D x H )",
-   "4.9 × 4.8 × 3.5 in (123.8 × 123 × 90 mm)"
-  ],
-  [
-   "General: Package Content",
+   "Package Content",
    "Tapo C500 Camera Power Adapter Mounting Anchors Mounting Screws Bracket Screws Mounting Template Mounting Bracket Waterproof Seal Quick Start Guide"
   ],
   [
-   "Certifications",
-   "CE, FCC, RoHS, RCM"
-  ],
-  [
-   "Package Content: Package Content",
-   "Tapo C500 Camera DC Power Adapter Anchors and Screws Mounting Template Waterproof Seal Quick Start Guide"
-  ],
-  [
-   "Environment: Operating Temperature",
-   "-30℃~60℃(-22°F ~140 °F )"
-  ],
-  [
-   "Environment: Storage Temperature",
-   "-40℃~60℃ (-40°F~140°F)"
-  ],
-  [
-   "Environment: Operating Humidity",
-   "10%~90%RH, Non-condensing"
-  ],
-  [
-   "Environment: Storage Humidity",
-   "5%~90%RH, Non-condensing"
-  ],
-  [
    "Certification",
-   "CE, FCC, RCM"
+   "CE, FCC, RoHS, RCM"
   ]
  ]
 }

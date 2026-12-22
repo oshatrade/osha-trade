@@ -3,7 +3,7 @@
  "pdf": "https://www.tp-link.com/eg/home-networking/range-extender/tl-wa855re/",
  "rows": [
   [
-   "Wireless: Working Modes",
+   "Working Modes",
    "Range Extender/Access Point"
   ],
   [
@@ -45,10 +45,6 @@
   [
    "Signal Rate",
    "11n: Up to 300Mbps (dynamic) 11g: Up to 54Mbps (dynamic) 11b: Up to 11Mbps (dynamic)"
-  ],
-  [
-   "Wireless Features: Working Modes",
-   "Range Extender/Access Point"
   ],
   [
    "Reception Sensitivity",

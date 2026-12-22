@@ -91,16 +91,8 @@
    "FCC"
   ],
   [
-   "Audio Output",
-   "Network Interface"
-  ],
-  [
    "Video Input",
    "RS485"
-  ],
-  [
-   "Audio Input",
-   "USB2.0"
   ]
  ]
 }
