@@ -141,36 +141,36 @@
    "desc_en": "USB Wi-Fi adapters and network adapters."
   },
   {
-   "id": "m-cameras",
+   "id": "cameras",
    "brand": "mercusys",
    "name_ar": "كاميرات",
    "name_en": "Cameras",
-   "desc_ar": "كاميرات مراقبة Mercusys.",
-   "desc_en": "Mercusys surveillance cameras."
+   "desc_ar": "كاميرات مراقبة واي فاي داخلية وخارجية من ميركوسيس.",
+   "desc_en": "Mercusys indoor and outdoor Wi-Fi surveillance cameras."
   },
   {
-   "id": "m-switches",
+   "id": "routers",
+   "brand": "mercusys",
+   "name_ar": "راوترات",
+   "name_en": "Routers",
+   "desc_ar": "راوترات واي فاي مزدوجة النطاق من ميركوسيس.",
+   "desc_en": "Mercusys dual-band Wi-Fi routers."
+  },
+  {
+   "id": "switches",
    "brand": "mercusys",
    "name_ar": "سويتشات",
    "name_en": "Switches",
-   "desc_ar": "سويتشات شبكة Mercusys.",
-   "desc_en": "Mercusys network switches."
+   "desc_ar": "سويتشات شبكة وسويتشات PoE من ميركوسيس.",
+   "desc_en": "Mercusys network and PoE switches."
   },
   {
-   "id": "m-extenders",
-   "brand": "mercusys",
-   "name_ar": "مقويات",
-   "name_en": "Extenders",
-   "desc_ar": "مقويات شبكة Mercusys.",
-   "desc_en": "Mercusys range extenders."
-  },
-  {
-   "id": "m-adapters",
+   "id": "adapters",
    "brand": "mercusys",
    "name_ar": "محولات",
    "name_en": "Adapters",
-   "desc_ar": "محولات شبكة Mercusys.",
-   "desc_en": "Mercusys adapters."
+   "desc_ar": "كروت واي فاي USB ومحولات شبكة من ميركوسيس.",
+   "desc_en": "Mercusys USB Wi-Fi adapters."
   }
  ],
  "models": [
@@ -4640,6 +4640,996 @@
    "image": "ac10.webp",
    "sort": 700,
    "name_en_extra": "",
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "2 ميجا",
+     "en": "2MP"
+    },
+    {
+     "ar": "متحركة 360°",
+     "en": "Pan/Tilt"
+    },
+    {
+     "ar": "IR 12 م",
+     "en": "IR 12m"
+    },
+    {
+     "ar": "صوت ثنائي",
+     "en": "2-way audio"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا واي فاي داخلية متحركة (Pan/Tilt)"
+    },
+    {
+     "label_ar": "أقصى دقة",
+     "label_en": "Max resolution",
+     "value": "1920 × 1080 بكسل (2 ميجا)"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3.2 بوصة CMOS تقدمي"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4 مم — فتحة F2.0 — زاوية 80° قطرية / 71° أفقية / 39° رأسية"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "دوران أفقي 340° (تغطية 360°) ورأسي 70° (تغطية 110°)"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء 850 نانومتر حتى 12 متر (40 قدم)"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "H.264 — 15/20/25/30 إطار/ث (15 افتراضيًا) — تكبير رقمي 9x"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون وسماعة مدمجة — صوت ثنائي الاتجاه — صفارة 88 dB"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "منفذ كارت microSD حتى 512 جيجا — تخزين سحابي اختياري باشتراك"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "واي فاي 2.4 جيجاهرتز (802.11b/g/n) — RTSP و ONVIF مدعوم"
+    },
+    {
+     "label_ar": "الذكاء",
+     "label_en": "Analytics",
+     "value": "كشف حركة وإنسان وبكاء طفل — مناطق نشاط — تكامل Google Assistant وAlexa وSmartThings"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول 9V DC / 0.6A — دخل 100-240V"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "78.4 × 78.4 × 105.6 مم"
+    },
+    {
+     "label_ar": "التثبيت",
+     "label_en": "Mount",
+     "value": "قاعدة للتثبيت على سطح مستوٍ أو السقف"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "0 إلى 40 °مئوية — رطوبة 10% إلى 90% غير متكثفة"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "images": [
+    "mc200.webp",
+    "mc200-2.webp",
+    "mc200-3.webp",
+    "mc200-4.webp"
+   ],
+   "brand": "mercusys",
+   "category": "cameras",
+   "model": "MC200",
+   "name_ar": "كاميرا ميركوسيس واي فاي داخلية متحركة 2 ميجا — MC200",
+   "name_en": "MC200 Pan/Tilt Home Security Wi-Fi Camera",
+   "image": "mc200.webp",
+   "sort": 700,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "3 ميجا",
+     "en": "3MP"
+    },
+    {
+     "ar": "متحركة 360°",
+     "en": "Pan/Tilt"
+    },
+    {
+     "ar": "IR 12 م",
+     "en": "IR 12m"
+    },
+    {
+     "ar": "صوت ثنائي",
+     "en": "2-way audio"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا واي فاي داخلية متحركة (Pan/Tilt)"
+    },
+    {
+     "label_ar": "أقصى دقة",
+     "label_en": "Max resolution",
+     "value": "2304 × 1296 بكسل (3 ميجا)"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3 بوصة CMOS تقدمي"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4 مم — فتحة F2.0 — زاوية 86° قطرية / 73° أفقية / 40° رأسية"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "دوران أفقي 340° (تغطية 360°) ورأسي 70° (تغطية 110°)"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء 850 نانومتر حتى 12 متر (40 قدم)"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "H.264 — 15/20/25/30 إطار/ث (15 افتراضيًا) — تكبير رقمي 10.8x"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون وسماعة مدمجة — صوت ثنائي الاتجاه — صفارة 88 dB"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "منفذ كارت microSD حتى 512 جيجا — تخزين سحابي اختياري باشتراك"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "واي فاي 2.4 جيجاهرتز (802.11b/g/n) — RTSP و ONVIF مدعوم"
+    },
+    {
+     "label_ar": "الذكاء",
+     "label_en": "Analytics",
+     "value": "كشف حركة وإنسان وبكاء طفل — مناطق نشاط — تكامل Google Assistant وAlexa"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول 9V DC / 0.6A — دخل 100-240V"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "78.4 × 78.4 × 105.6 مم"
+    },
+    {
+     "label_ar": "التثبيت",
+     "label_en": "Mount",
+     "value": "قاعدة للتثبيت على سطح مستوٍ أو السقف"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "0 إلى 40 °مئوية — رطوبة 10% إلى 90% غير متكثفة"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "images": [
+    "mc210.webp",
+    "mc210-2.webp",
+    "mc210-3.webp",
+    "mc210-4.webp"
+   ],
+   "brand": "mercusys",
+   "category": "cameras",
+   "model": "MC210",
+   "name_ar": "كاميرا ميركوسيس واي فاي داخلية متحركة 3 ميجا — MC210",
+   "name_en": "MC210 Pan/Tilt Home Security Wi-Fi Camera",
+   "image": "mc210.webp",
+   "sort": 710,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "2 ميجا",
+     "en": "2MP"
+    },
+    {
+     "ar": "خارجية IP65",
+     "en": "Outdoor IP65"
+    },
+    {
+     "ar": "رؤية ليلية ملوّنة",
+     "en": "Color night vision"
+    },
+    {
+     "ar": "متحركة 360°",
+     "en": "Pan/Tilt"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا واي فاي خارجية متحركة (Pan/Tilt)"
+    },
+    {
+     "label_ar": "أقصى دقة",
+     "label_en": "Max resolution",
+     "value": "1920 × 1080 بكسل (2 ميجا)"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3.2 بوصة CMOS تقدمي"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4 مم — فتحة F2.0 — زاوية 87° قطرية / 74° أفقية / 40° رأسية"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "دوران أفقي 340° (تغطية 360°) ورأسي 90° (تغطية 130°)"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء 850 نانومتر حتى 30 متر — رؤية ليلية ملوّنة"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "H.264 — 15/20/25/30 إطار/ث — تكبير رقمي 9x — 3DNR و WDR"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون وسماعة مدمجة — صوت ثنائي الاتجاه مع إلغاء ضوضاء — صفارة 88 dB"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "كارت microSD حتى 512 جيجا — تخزين سحابي اختياري باشتراك"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "واي فاي 2.4 جيجاهرتز (802.11b/g/n) — RTSP و ONVIF مدعوم"
+    },
+    {
+     "label_ar": "الذكاء",
+     "label_en": "Analytics",
+     "value": "كشف حركة وإنسان — مناطق نشاط — تكامل Google Assistant وAlexa"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP65 — تتحمل المطر والغبار"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول 9V DC / 0.85A — دخل 100-240V"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "141.5 × 93 × 122 مم"
+    },
+    {
+     "label_ar": "التثبيت",
+     "label_en": "Mount",
+     "value": "تثبيت على السقف أو الحائط أو عمود"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-20 إلى 50 °مئوية — رطوبة 10% إلى 90% غير متكثفة"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "images": [
+    "mc500.webp",
+    "mc500-2.webp",
+    "mc500-3.webp",
+    "mc500-4.webp"
+   ],
+   "brand": "mercusys",
+   "category": "cameras",
+   "model": "MC500",
+   "name_ar": "كاميرا ميركوسيس واي فاي خارجية متحركة 2 ميجا IP65 — MC500",
+   "name_en": "MC500 Outdoor Pan/Tilt Security Wi-Fi Camera",
+   "image": "mc500.webp",
+   "sort": 720,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "3 ميجا",
+     "en": "3MP"
+    },
+    {
+     "ar": "خارجية IP65",
+     "en": "Outdoor IP65"
+    },
+    {
+     "ar": "رؤية ليلية ملوّنة",
+     "en": "Color night vision"
+    },
+    {
+     "ar": "متحركة 360°",
+     "en": "Pan/Tilt"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا واي فاي خارجية متحركة (Pan/Tilt)"
+    },
+    {
+     "label_ar": "أقصى دقة",
+     "label_en": "Max resolution",
+     "value": "2304 × 1296 بكسل (3 ميجا)"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3 بوصة CMOS تقدمي"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4 مم — فتحة F2.0 — زاوية 87° قطرية / 74° أفقية / 40° رأسية"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "دوران أفقي 340° (تغطية 360°) ورأسي 90° (تغطية 130°)"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء 850 نانومتر حتى 30 متر — رؤية ليلية ملوّنة"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "H.264 — 15/20/25/30 إطار/ث — تكبير رقمي 10.8x — 3DNR و WDR"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون وسماعة مدمجة — صوت ثنائي الاتجاه مع إلغاء ضوضاء — صفارة 88 dB"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "كارت microSD حتى 512 جيجا — تخزين سحابي اختياري باشتراك"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "واي فاي 2.4 جيجاهرتز (802.11b/g/n) — RTSP و ONVIF مدعوم"
+    },
+    {
+     "label_ar": "الذكاء",
+     "label_en": "Analytics",
+     "value": "كشف حركة وإنسان — مناطق نشاط — تكامل Google Assistant وAlexa"
+    },
+    {
+     "label_ar": "الحماية",
+     "label_en": "Protection",
+     "value": "IP65 — تتحمل المطر والغبار"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول 9V DC / 0.85A — دخل 100-240V"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "141.5 × 93 × 122 مم"
+    },
+    {
+     "label_ar": "التثبيت",
+     "label_en": "Mount",
+     "value": "تثبيت على السقف أو الحائط أو عمود"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-20 إلى 50 °مئوية — رطوبة 10% إلى 90% غير متكثفة"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "images": [
+    "mc510.webp",
+    "mc510-2.webp",
+    "mc510-3.webp",
+    "mc510-4.webp"
+   ],
+   "brand": "mercusys",
+   "category": "cameras",
+   "model": "MC510",
+   "name_ar": "كاميرا ميركوسيس واي فاي خارجية متحركة 3 ميجا IP65 — MC510",
+   "name_en": "MC510 Outdoor Pan/Tilt Security Wi-Fi Camera",
+   "image": "mc510.webp",
+   "sort": 730,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "10 منافذ",
+     "en": "10 ports"
+    },
+    {
+     "ar": "8 منافذ PoE+",
+     "en": "8 PoE+"
+    },
+    {
+     "ar": "ميزانية 65 وات",
+     "en": "65W budget"
+    },
+    {
+     "ar": "10/100 ميجا",
+     "en": "10/100Mbps"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "سويتش مكتبي غير مُدار (Plug and Play)"
+    },
+    {
+     "label_ar": "المنافذ",
+     "label_en": "Ports",
+     "value": "10 منافذ 10/100 ميجا — تعرّف تلقائي Auto-MDI/MDIX"
+    },
+    {
+     "label_ar": "PoE",
+     "label_en": "PoE",
+     "value": "8 منافذ PoE+ (Ports 1-8) — متوافق 802.3af/at — ميزانية طاقة 65 وات"
+    },
+    {
+     "label_ar": "معدل البيانات",
+     "label_en": "Bandwidth",
+     "value": "10/100 ميجا نصف مزدوج — 20/200 ميجا كامل مزدوج"
+    },
+    {
+     "label_ar": "السعة",
+     "label_en": "Capacity",
+     "value": "جدول عناوين MAC بحجم 2K — Jumbo Frame 2 KB"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول خارجي 53.5V / 1.31A — استهلاك 2.96 وات بدون أجهزة و77.52 وات بأحمال 65 وات"
+    },
+    {
+     "label_ar": "التثبيت",
+     "label_en": "Mount",
+     "value": "مكتبي أو تثبيت على الحائط"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "171 × 98 × 27 مم"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "0 إلى 40 °مئوية — تخزين -40 إلى 70 °مئوية — رطوبة 10% إلى 90%"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "images": [
+    "ms110p.webp",
+    "ms110p-2.webp",
+    "ms110p-3.webp",
+    "ms110p-4.webp"
+   ],
+   "brand": "mercusys",
+   "category": "switches",
+   "model": "MS110P",
+   "name_ar": "سويتش ميركوسيس 10 منافذ 10/100 مع 8 منافذ PoE+ — MS110P",
+   "name_en": "MS110P 10-Port 10/100Mbps Desktop Switch with 8-Port PoE+",
+   "image": "ms110p.webp",
+   "sort": 740,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "6 منافذ",
+     "en": "6 ports"
+    },
+    {
+     "ar": "4 منافذ PoE+",
+     "en": "4 PoE+"
+    },
+    {
+     "ar": "ميزانية 40 وات",
+     "en": "40W budget"
+    },
+    {
+     "ar": "10/100 ميجا",
+     "en": "10/100Mbps"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "سويتش مكتبي غير مُدار (Plug and Play)"
+    },
+    {
+     "label_ar": "المنافذ",
+     "label_en": "Ports",
+     "value": "6 منافذ 10/100 ميجا — تعرّف تلقائي Auto-MDI/MDIX"
+    },
+    {
+     "label_ar": "PoE",
+     "label_en": "PoE",
+     "value": "4 منافذ PoE+ (Ports 1-4) — متوافق 802.3af/at — ميزانية طاقة 40 وات"
+    },
+    {
+     "label_ar": "معدل البيانات",
+     "label_en": "Bandwidth",
+     "value": "10/100 ميجا نصف مزدوج — 20/200 ميجا كامل مزدوج"
+    },
+    {
+     "label_ar": "السعة",
+     "label_en": "Capacity",
+     "value": "جدول عناوين MAC بحجم 2K — Jumbo Frame 2 KB"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول خارجي 53.5V / 0.81A — استهلاك 1.87 وات بدون أجهزة و44.8 وات بأحمال 40 وات"
+    },
+    {
+     "label_ar": "التثبيت",
+     "label_en": "Mount",
+     "value": "مكتبي أو تثبيت على الحائط"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "99.8 × 98 × 25 مم"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "0 إلى 40 °مئوية — تخزين -40 إلى 70 °مئوية — رطوبة 10% إلى 90%"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "images": [
+    "ms106lp.webp",
+    "ms106lp-2.webp",
+    "ms106lp-3.webp",
+    "ms106lp-4.webp"
+   ],
+   "brand": "mercusys",
+   "category": "switches",
+   "model": "MS106LP",
+   "name_ar": "سويتش ميركوسيس 6 منافذ 10/100 مع 4 منافذ PoE+ — MS106LP",
+   "name_en": "MS106LP 6-Port 10/100Mbps Desktop Switch with 4-Port PoE+",
+   "image": "ms106lp.webp",
+   "sort": 750,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "5 منافذ",
+     "en": "5 ports"
+    },
+    {
+     "ar": "جيجابت",
+     "en": "Gigabit"
+    },
+    {
+     "ar": "Plug and Play",
+     "en": "Plug and Play"
+    },
+    {
+     "ar": "Jumbo 9KB",
+     "en": "9KB jumbo"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "سويتش مكتبي غير مُدار (Plug and Play)"
+    },
+    {
+     "label_ar": "المنافذ",
+     "label_en": "Ports",
+     "value": "5 منافذ 10/100/1000 ميجا — تعرّف تلقائي Auto-MDI/MDIX"
+    },
+    {
+     "label_ar": "معدل البيانات",
+     "label_en": "Bandwidth",
+     "value": "10/100/1000 ميجا نصف مزدوج — 20/200/2000 ميجا كامل مزدوج"
+    },
+    {
+     "label_ar": "السعة",
+     "label_en": "Capacity",
+     "value": "ذاكرة مؤقتة 512 كيلوبت — Jumbo Frame 9 KB — توصيل Store and Forward"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول خارجي 5V / 0.6A"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "105 × 70 × 24.9 مم"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "0 إلى 40 °مئوية — تخزين -40 إلى 70 °مئوية — رطوبة 10% إلى 90%"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "images": [
+    "ms105g.webp",
+    "ms105g-2.webp",
+    "ms105g-3.webp",
+    "ms105g-4.webp"
+   ],
+   "brand": "mercusys",
+   "category": "switches",
+   "model": "MS105G",
+   "name_ar": "سويتش ميركوسيس 5 منافذ جيجابت — MS105G",
+   "name_en": "MS105G 5-Port 10/100/1,000 Mbps Desktop Switch",
+   "image": "ms105g.webp",
+   "sort": 760,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "5 منافذ جيجابت",
+     "en": "5 Gigabit"
+    },
+    {
+     "ar": "4 منافذ PoE+",
+     "en": "4 PoE+"
+    },
+    {
+     "ar": "ميزانية 65 وات",
+     "en": "65W budget"
+    },
+    {
+     "ar": "وضع Extend",
+     "en": "Extend mode"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "سويتش مكتبي غير مُدار (Plug and Play)"
+    },
+    {
+     "label_ar": "المنافذ",
+     "label_en": "Ports",
+     "value": "5 منافذ 10/100/1000 ميجا — تعرّف تلقائي Auto-MDI/MDIX"
+    },
+    {
+     "label_ar": "PoE",
+     "label_en": "PoE",
+     "value": "4 منافذ PoE+ (Ports 1-4) — متوافق 802.3af/at — ميزانية طاقة 65 وات"
+    },
+    {
+     "label_ar": "معدل البيانات",
+     "label_en": "Bandwidth",
+     "value": "10/100/1000 ميجا نصف مزدوج — 20/200/2000 ميجا كامل مزدوج"
+    },
+    {
+     "label_ar": "السعة",
+     "label_en": "Capacity",
+     "value": "جدول عناوين MAC بحجم 8K — Jumbo Frame 9 KB — توصيل Store and Forward"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "802.3x Flow Control — IGMP Snooping V1/V2/V3 — وضع العزل Isolation — وضع Extend"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول خارجي 53.5V / 1.31A — استهلاك 2.9 وات بدون أجهزة و75.52 وات بأحمال 65 وات"
+    },
+    {
+     "label_ar": "التثبيت",
+     "label_en": "Mount",
+     "value": "مكتبي أو تثبيت على الحائط"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "99.8 × 98 × 25 مم"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-10 إلى 40 °مئوية — تخزين -40 إلى 70 °مئوية — رطوبة 10% إلى 90%"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "images": [
+    "ms105gp.webp",
+    "ms105gp-2.webp",
+    "ms105gp-3.webp",
+    "ms105gp-4.webp"
+   ],
+   "brand": "mercusys",
+   "category": "switches",
+   "model": "MS105GP",
+   "name_ar": "سويتش ميركوسيس 5 منافذ جيجابت مع 4 منافذ PoE+ — MS105GP",
+   "name_en": "MS105GP 5-Port Gigabit Desktop Switch with 4-Port PoE+",
+   "image": "ms105gp.webp",
+   "sort": 770,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "8 منافذ جيجابت",
+     "en": "8 Gigabit"
+    },
+    {
+     "ar": "7 منافذ PoE+",
+     "en": "7 PoE+"
+    },
+    {
+     "ar": "ميزانية 65 وات",
+     "en": "65W budget"
+    },
+    {
+     "ar": "16 جيجابت",
+     "en": "16Gbps"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "سويتش مكتبي غير مُدار (Plug and Play)"
+    },
+    {
+     "label_ar": "المنافذ",
+     "label_en": "Ports",
+     "value": "8 منافذ 10/100/1000 ميجا — تعرّف تلقائي Auto-MDI/MDIX"
+    },
+    {
+     "label_ar": "PoE",
+     "label_en": "PoE",
+     "value": "7 منافذ PoE+ (Ports 1-7) — متوافق 802.3af/at — ميزانية طاقة 65 وات"
+    },
+    {
+     "label_ar": "معدل البيانات",
+     "label_en": "Bandwidth",
+     "value": "سعة تبديل 16 جيجابت — 10/100/1000 ميجا نصف مزدوج و20/200/2000 كامل مزدوج"
+    },
+    {
+     "label_ar": "السعة",
+     "label_en": "Capacity",
+     "value": "جدول عناوين MAC بحجم 4K — Jumbo Frame 9 KB"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول خارجي 53.5V / 1.31A — استهلاك 5.07 وات بدون أجهزة و77.33 وات بأحمال 65 وات"
+    },
+    {
+     "label_ar": "التثبيت",
+     "label_en": "Mount",
+     "value": "مكتبي أو تثبيت على الحائط"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "171 × 98 × 27 مم"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-10 إلى 40 °مئوية — تخزين -40 إلى 70 °مئوية — رطوبة 10% إلى 90%"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "images": [
+    "ms108gp.webp",
+    "ms108gp-2.webp",
+    "ms108gp-3.webp",
+    "ms108gp-4.webp"
+   ],
+   "brand": "mercusys",
+   "category": "switches",
+   "model": "MS108GP",
+   "name_ar": "سويتش ميركوسيس 8 منافذ جيجابت مع 7 منافذ PoE+ — MS108GP",
+   "name_en": "MS108GP 8-Port Gigabit Desktop Switch with 7-Port PoE+",
+   "image": "ms108gp.webp",
+   "sort": 780,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "USB 2.0",
+     "en": "USB 2.0"
+    },
+    {
+     "ar": "150 ميجا",
+     "en": "150Mbps"
+    },
+    {
+     "ar": "نانو",
+     "en": "Nano"
+    },
+    {
+     "ar": "هوائي داخلي",
+     "en": "Internal antenna"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كارت واي فاي USB صغير (Nano)"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "IEEE 802.11n / 802.11g / 802.11b — نطاق 2.400 إلى 2.4835 جيجاهرتز"
+    },
+    {
+     "label_ar": "سرعات الواي فاي",
+     "label_en": "WiFi speeds",
+     "value": "حتى 150 ميجا (11n) — 54 ميجا (11g) — 11 ميجا (11b)"
+    },
+    {
+     "label_ar": "USB",
+     "label_en": "USB",
+     "value": "USB 2.0"
+    },
+    {
+     "label_ar": "الهوائيات",
+     "label_en": "Antennas",
+     "value": "هوائي داخلي"
+    },
+    {
+     "label_ar": "تشفير الشبكة",
+     "label_en": "Wireless security",
+     "value": "WEP — WPA/WPA2 — WPA-PSK/WPA2-PSK"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "قدرة إرسال أقل من 20 dBm"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "18.9 × 14.8 × 6.85 مم"
+    },
+    {
+     "label_ar": "البرنامج",
+     "label_en": "Software",
+     "value": "يعمل على Windows 11/10/8.1/8/7/XP (32/64 بت)"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "0 إلى 40 °مئوية — تخزين -40 إلى 70 °مئوية"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "images": [
+    "mw150us.webp",
+    "mw150us-2.webp",
+    "mw150us-3.webp",
+    "mw150us-4.webp"
+   ],
+   "brand": "mercusys",
+   "category": "adapters",
+   "model": "MW150US",
+   "name_ar": "كارت واي فاي ميركوسيس USB نانو 150 ميجا — MW150US",
+   "name_en": "MW150US N150 Wireless Nano USB Adapter",
+   "image": "mw150us.webp",
+   "sort": 790,
    "visible": true
   }
  ]

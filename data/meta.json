@@ -141,36 +141,36 @@
    "desc_en": "USB Wi-Fi adapters and network adapters."
   },
   {
-   "id": "m-cameras",
+   "id": "cameras",
    "brand": "mercusys",
    "name_ar": "كاميرات",
    "name_en": "Cameras",
-   "desc_ar": "كاميرات مراقبة Mercusys.",
-   "desc_en": "Mercusys surveillance cameras."
+   "desc_ar": "كاميرات مراقبة واي فاي داخلية وخارجية من ميركوسيس.",
+   "desc_en": "Mercusys indoor and outdoor Wi-Fi surveillance cameras."
   },
   {
-   "id": "m-switches",
+   "id": "routers",
+   "brand": "mercusys",
+   "name_ar": "راوترات",
+   "name_en": "Routers",
+   "desc_ar": "راوترات واي فاي مزدوجة النطاق من ميركوسيس.",
+   "desc_en": "Mercusys dual-band Wi-Fi routers."
+  },
+  {
+   "id": "switches",
    "brand": "mercusys",
    "name_ar": "سويتشات",
    "name_en": "Switches",
-   "desc_ar": "سويتشات شبكة Mercusys.",
-   "desc_en": "Mercusys network switches."
+   "desc_ar": "سويتشات شبكة وسويتشات PoE من ميركوسيس.",
+   "desc_en": "Mercusys network and PoE switches."
   },
   {
-   "id": "m-extenders",
-   "brand": "mercusys",
-   "name_ar": "مقويات",
-   "name_en": "Extenders",
-   "desc_ar": "مقويات شبكة Mercusys.",
-   "desc_en": "Mercusys range extenders."
-  },
-  {
-   "id": "m-adapters",
+   "id": "adapters",
    "brand": "mercusys",
    "name_ar": "محولات",
    "name_en": "Adapters",
-   "desc_ar": "محولات شبكة Mercusys.",
-   "desc_en": "Mercusys adapters."
+   "desc_ar": "كروت واي فاي USB ومحولات شبكة من ميركوسيس.",
+   "desc_en": "Mercusys USB Wi-Fi adapters."
   }
  ]
 }
