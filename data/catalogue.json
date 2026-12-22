@@ -278,8 +278,7 @@
     }
    ],
    "images": [
-    "ipc2315le.webp",
-    "ipc2315le-2.webp"
+    "ipc2315le.webp"
    ],
    "brand": "uniview",
    "category": "ip-cameras",
@@ -501,8 +500,7 @@
     }
    ],
    "images": [
-    "ipc2125lb-af40k-dl.webp",
-    "ipc2125lb-af40k-dl-2.webp"
+    "ipc2125lb-af40k-dl.webp"
    ],
    "brand": "uniview",
    "category": "ip-cameras",
@@ -1539,7 +1537,9 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "nvr304.webp"
+   ],
    "brand": "uniview",
    "category": "nvr",
    "model": "NVR304-32B-IQ",
@@ -1848,7 +1848,9 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "xvr301-04f.webp"
+   ],
    "brand": "uniview",
    "category": "xvr",
    "model": "XVR301-04F",
@@ -1929,7 +1931,9 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "xvr301-08f.webp"
+   ],
    "brand": "uniview",
    "category": "xvr",
    "model": "XVR301-08F",
@@ -2010,7 +2014,9 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "xvr301-16g3.webp"
+   ],
    "brand": "uniview",
    "category": "xvr",
    "model": "XVR301-16G3",
@@ -2235,7 +2241,9 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "ipc2122lb-af40-dl-eco.webp"
+   ],
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC2122LB-AF40-DL-ECO",
@@ -2462,8 +2470,7 @@
    ],
    "images": [
     "ipc3625le-adf28k-wp.webp",
-    "ipc3625le-adf28k-wp-2.webp",
-    "ipc3625le-adf28k-wp-3.webp"
+    "ipc3625le-adf28k-wp-2.webp"
    ],
    "brand": "uniview",
    "category": "ip-cameras",
@@ -3432,7 +3439,9 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "tapo-c210.webp"
+   ],
    "brand": "tplink",
    "category": "tapo-cameras",
    "model": "Tapo C210",
@@ -3538,7 +3547,9 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "tapo-c211.webp"
+   ],
    "brand": "tplink",
    "category": "tapo-cameras",
    "model": "Tapo C211",
@@ -3644,7 +3655,11 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "tapo-c216.webp",
+    "tapo-c216-2.webp",
+    "tapo-c216-3.webp"
+   ],
    "brand": "tplink",
    "category": "tapo-cameras",
    "model": "Tapo C216",
@@ -3740,7 +3755,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "tapo-c310.webp",
+    "tapo-c310-2.webp"
+   ],
    "brand": "tplink",
    "category": "tapo-cameras",
    "model": "Tapo C310",
@@ -3836,7 +3854,9 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "tapo-c320ws.webp"
+   ],
    "brand": "tplink",
    "category": "tapo-cameras",
    "model": "Tapo C320WS",
@@ -3947,7 +3967,11 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "tapo-c500.webp",
+    "tapo-c500-2.webp",
+    "tapo-c500-3.webp"
+   ],
    "brand": "tplink",
    "category": "tapo-cameras",
    "model": "Tapo C500",
@@ -4053,7 +4077,11 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "tapo-c510w.webp",
+    "tapo-c510w-2.webp",
+    "tapo-c510w-3.webp"
+   ],
    "brand": "tplink",
    "category": "tapo-cameras",
    "model": "Tapo C510W",
@@ -4159,7 +4187,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "tapo-c520ws.webp",
+    "tapo-c520ws-2.webp"
+   ],
    "brand": "tplink",
    "category": "tapo-cameras",
    "model": "Tapo C520WS",
@@ -4240,7 +4271,9 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "tplink-td-w9960.webp"
+   ],
    "brand": "tplink",
    "category": "routers",
    "model": "TD-W9960",
@@ -4331,7 +4364,9 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "tplink-tl-wa850re.webp"
+   ],
    "brand": "tplink",
    "category": "extenders",
    "model": "TL-WA850RE",
@@ -4422,7 +4457,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "tplink-tl-wa855re.webp",
+    "tplink-tl-wa855re-2.webp"
+   ],
    "brand": "tplink",
    "category": "extenders",
    "model": "TL-WA855RE",
@@ -4508,7 +4546,9 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "tplink-tl-wn722n.webp"
+   ],
    "brand": "tplink",
    "category": "adapters",
    "model": "TL-WN722N",
@@ -4589,7 +4629,9 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "tplink-tl-wn725n.webp"
+   ],
    "brand": "tplink",
    "category": "adapters",
    "model": "TL-WN725N",
