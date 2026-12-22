@@ -257,6 +257,24 @@ function mediaBlock(m, cls) {
   return `<div class="${cls}"><div class="media-ph">${CAM_SVG}<span>صورة قريبًا</span></div></div>`;
 }
 
+function catImage(brandId, catId, all) {
+  const hit = all.find((m) => m.brand === brandId && m.cat === catId && imgOk(m.image));
+  return hit ? hit.image : '';
+}
+
+function catCard(b, c, count, all) {
+  const img = catImage(b, c, all);
+  const dim = img ? webpSize(imgPath(img)) : null;
+  return `<a class="card cat-card" href="/b/${b}/${c}/">
+  <div class="cat-img">${img
+    ? `<img src="/assets/img/${esc(img)}" alt="${esc((CATS[b + '|' + c] || [c, ''])[0])}" loading="lazy" decoding="async"${dim ? ` width="${dim[0]}" height="${dim[1]}"` : ''}>`
+    : `<span class="row-ph">${CAM_SVG}</span>`}</div>
+  <div class="cat-body"><div class="kicker">${esc(BRANDS[b] ? BRANDS[b].en : b)}</div>
+  <h3>${esc((CATS[b + '|' + c] || [c, ''])[0])}</h3>
+  <div class="count">${count} موديل</div></div>
+</a>`;
+}
+
 const modelUrl = (m) => `/b/${m.brand}/${m.cat}/${slug(m.model)}/`;
 
 function addData(m) {
@@ -396,9 +414,7 @@ function build(rows) {
   const catBlocks = brandsWithModels.flatMap((b) => {
     const cats = [...new Set(byBrand[b].map((m) => m.cat))];
     return cats.map((c) => ({ b, c, n: byBrand[b].filter((m) => m.cat === c).length }));
-  }).map(({ b, c, n: cn }) => `<a class="card cat-card" href="/b/${b}/${c}/">
-  <div class="kicker">${esc(BRANDS[b].en)}</div><h3>${esc(catName(b, c))}</h3>
-  <div class="count">${cn} موديل</div></a>`).join('');
+  }).map(({ b, c, n: cn }) => catCard(b, c, cn, rows)).join('');
 
   write('index.html', layout(T('توريد كاميرات مراقبة وأنظمة أمنية بالجملة — القاهرة'),
     'أوشا تريد: توريد كاميرات مراقبة وأنظمة أمنية بالجملة — كتالوج براندات وفئات وموديلات بمواصفات من كتالوج المُصنّع، والطلب بعرض سعر على واتساب.', `
@@ -485,9 +501,7 @@ function build(rows) {
     ms.forEach((m) => { (cats[m.cat] = cats[m.cat] || []).push(m); });
     const catKeys = Object.keys(cats);
 
-    const catCards = catKeys.map((c) => `<a class="card" href="/b/${b}/${c}/">
-  <div class="kicker">${cats[c].length} موديل</div><h3>${esc(catName(b, c))}</h3>
-  <p class="small muted">${esc((CATS[b + '|' + c] || ['', ''])[1])}</p></a>`).join('');
+    const catCards = catKeys.map((c) => catCard(b, c, cats[c].length, ms)).join('');
 
     const altLine = meta.alt && meta.alt.length > 1
       ? `<p class="muted small">يُكتب أيضًا: ${meta.alt.join(' — ')}</p>` : '';
@@ -592,6 +606,7 @@ function build(rows) {
       <a class="btn btn-ghost btn-block" href="https://wa.me/${PHONE_INTL}?text=${waMsg}" target="_blank" rel="noopener">اسأل عن السعر على واتساب</a>
     </div>
     <div class="trust-line">${esc(TRUST.warranty)} · ${esc(TRUST.wholesale)}</div>
+    <div class="quick-specs">${m.specs.slice(0, 4).map(([la, le, v]) => `<div class="quick-spec"><span>${esc(la)}</span><b>${esc(v)}</b></div>`).join('')}</div>
   </div>
 </div>
 <div style="height:36px"></div></div>
