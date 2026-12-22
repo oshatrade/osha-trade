@@ -917,7 +917,7 @@ function buildEn(rows, brandsWithModels) {
     </span>
   </div>
   <div class="head-in">
-    <a class="brandmark" href="/en/"><img class="logo-invert" src="/assets/img/logo-en.svg" alt="Osha Trade" width="132" height="34"></a>
+    <a class="brandmark" href="/en/"><img src="/assets/img/logo-en-white.svg" alt="Osha Trade" width="132" height="34"></a>
     <nav class="nav">
       <a href="/en/">Home</a>
       <a href="/brands/">Brands</a>
@@ -980,7 +980,7 @@ ${heroBanner('en')}
   </div>
   <div class="foot-grid">
     <div>
-      <img class="foot-logo logo-invert" src="/assets/img/logo-en.svg" alt="Osha Trade" width="150" height="38">
+      <img class="foot-logo" src="/assets/img/logo-en-white.svg" alt="Osha Trade" width="150" height="38">
       <p class="small muted">CCTV and security systems supply — wholesale for dealers, distributors and contractors.</p>
     </div>
     <div>
