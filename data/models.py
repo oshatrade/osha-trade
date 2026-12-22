@@ -601,7 +601,7 @@ M(brand="zkteco", category="access-control", model="MB2000",
 
 M(brand="zkteco", category="access-control", model="MB5000",
   name_ar="جهاز بصمة ووجه — أكسس كنترول MB5000", name_en="MB5000 Multi-Biometric Access Control Terminal",
-  image="zkteco-mb5000.webp", images=["zkteco-mb5000.webp", "zkteco-mb5000-2.webp"], sort=230,
+  image="zkteco-mb5000.webp", images=["zkteco-mb5000.webp"], sort=230,
   quick=[("وجه + بصمة", "Face + fingerprint"), ("1,500 وجه", "1,500 faces"), ("2,000 بصمة", "2,000 prints"), ("واي فاي اختياري", "Wi-Fi optional")],
   specs=[("type", "جهاز بصمة ووجه للتحكم في الدخول والحضور"),
          ("cap", "1,500 وجه — 2,000 بصمة — 2,000 كارت (ID أو Mifare)"),
