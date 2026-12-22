@@ -56,7 +56,7 @@ CATS = [
     dict(id="access-control", brand="zkteco", name_ar="أكسس كنترول (بصمة ووجه)", name_en="Access Control (Fingerprint & Face)",
          desc_ar="أجهزة أكسس كنترول لدخول الأبواب بالوجه والبصمة والكارت.",
          desc_en="Access control terminals for door entry using face, fingerprint and card."),
-    dict(id="tapo-cameras", brand="tapo", name_ar="كاميرات Tapo", name_en="Tapo Cameras",
+    dict(id="tapo-cameras", brand="tplink", name_ar="كاميرات Tapo", name_en="Tapo Cameras",
          desc_ar="كاميرات مراقبة منزلية من Tapo — Wi-Fi، رؤية ليلية، وكشف حركة.",
          desc_en="Tapo home cameras with Wi-Fi, night vision and motion detection."),
     dict(id="routers", brand="tplink", name_ar="راوترات", name_en="Routers",
