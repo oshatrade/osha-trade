@@ -365,3 +365,9 @@ footer .muted{color:#8E8B84}
 .detail{padding:28px 0 12px;gap:32px}
 .detail-media{aspect-ratio:16/11;padding:26px}
 @media (min-width:1000px){.detail{grid-template-columns:1.1fr .9fr}}
+
+/* a category well must never read as empty, even before its image lands */
+.cat-img{position:relative;background:#fff}
+.cat-img::before{content:"";position:absolute;inset:14px;border-radius:10px;
+  background:radial-gradient(circle at 50% 45%,#F6F4EE,#EDE9DF 80%)}
+.cat-img img{position:relative;z-index:1}

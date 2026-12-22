@@ -74,7 +74,7 @@ try {
   const meta = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'meta.json'), 'utf8'));
   (meta.brands || []).forEach((b) => {
     if (!BRANDS[b.id]) BRANDS[b.id] = {};
-    Object.assign(BRANDS[b.id], { en: b.name_en, ar: b.name_ar, tag: b.tag_ar, desc: b.desc_ar });
+    Object.assign(BRANDS[b.id], { en: b.name_en, ar: b.name_ar, tag: b.tag_ar, desc: b.desc_ar, h1: b.h1_ar });
   });
   (meta.categories || []).forEach((c) => { CATS[c.brand + '|' + c.id] = [c.name_ar, c.desc_ar]; });
 } catch (e) { /* fall back to the inline copy above */ }
@@ -267,7 +267,7 @@ function catCard(b, c, count, all) {
   const dim = img ? webpSize(imgPath(img)) : null;
   return `<a class="card cat-card" href="/b/${b}/${c}/">
   <div class="cat-img">${img
-    ? `<img src="/assets/img/${esc(img)}" alt="${esc((CATS[b + '|' + c] || [c, ''])[0])}" loading="lazy" decoding="async"${dim ? ` width="${dim[0]}" height="${dim[1]}"` : ''}>`
+    ? `<img src="/assets/img/${esc(img)}" alt="${esc((CATS[b + '|' + c] || [c, ''])[0])}" loading="eager" fetchpriority="high" decoding="sync"${dim ? ` width="${dim[0]}" height="${dim[1]}"` : ''}>`
     : `<span class="row-ph">${CAM_SVG}</span>`}</div>
   <div class="cat-body"><div class="kicker">${esc(BRANDS[b] ? BRANDS[b].en : b)}</div>
   <h3>${esc((CATS[b + '|' + c] || [c, ''])[0])}</h3>
@@ -511,7 +511,7 @@ function build(rows) {
       crumbs([['الرئيسية', '/'], ['البراندات', '/brands/'], [meta.ar, null]]) + `
 <div class="wrap listing-head">
   <div class="eyebrow">${esc(meta.en)} — ${esc(meta.tag)}</div>
-  <h1>${esc(meta.ar)} — ${CORE}</h1>
+  <h1>${esc(meta.ar)} — ${esc(meta.h1 || CORE)}</h1>
   <div class="listing-meta"><b>${ms.length}</b> موديل · <b>${catKeys.length}</b> فئة · مواصفات من كتالوج المُصنّع</div>
   <p class="listing-intro">${esc(meta.desc)}</p>${altLine}
 </div>
