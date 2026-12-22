@@ -727,3 +727,16 @@ footer .muted{color:#8E8B84}
 /* --- footer: already ink, just tighten the rhythm --- */
 footer{padding:var(--s8) 0 var(--s6)}
 .foot-grid h4{letter-spacing:.06em;text-transform:none}
+
+/* stage 1 fix: the header shell is the dark band, not a light card */
+.site-head{background:var(--ink)}
+.head-shell{background:transparent;border:0;box-shadow:none;backdrop-filter:none;border-radius:0}
+.head-top{border-bottom:1px solid rgba(244,242,236,.1)}
+.site-head .nav a,.site-head .cart-link,.site-head .brandmark{color:var(--paper)}
+.site-head .cart-link{background:rgba(244,242,236,.06);border-color:rgba(244,242,236,.18)}
+/* hero product sits on a deliberate paper stage, not a raw white box */
+.hero-art img{background:var(--paper);border-radius:var(--r-lg);padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+@media (max-width:900px){
+  .site-head{background:var(--ink);padding:0}
+  .head-shell{background:transparent;border:0;border-radius:0}
+}
