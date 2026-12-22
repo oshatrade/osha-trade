@@ -4234,8 +4234,8 @@
      "en": "300Mbps"
     },
     {
-     "ar": "4 منافذ LAN",
-     "en": "4 LAN ports"
+     "ar": "4 منافذ إيثرنت",
+     "en": "4 Ethernet ports"
     },
     {
      "ar": "واي فاي N",
@@ -4276,7 +4276,7 @@
     {
      "label_ar": "بيئة التشغيل",
      "label_en": "Operating environment",
-     "value": "شبكة 2.4 جيجاهرتز — IEEE 802.11b/g/n"
+     "value": "شبكة 2.4 جيجاهرتز — IEEE 802.11b/g/n — سرعة لاسلكية حتى 300 ميجابت/ث"
     },
     {
      "label_ar": "الأبعاد",
@@ -4878,10 +4878,7 @@
     }
    ],
    "images": [
-    "mc200.webp",
-    "mc200-2.webp",
-    "mc200-3.webp",
-    "mc200-4.webp"
+    "mc200.webp"
    ],
    "brand": "mercusys",
    "category": "cameras",
@@ -4994,10 +4991,7 @@
     }
    ],
    "images": [
-    "mc210.webp",
-    "mc210-2.webp",
-    "mc210-3.webp",
-    "mc210-4.webp"
+    "mc210.webp"
    ],
    "brand": "mercusys",
    "category": "cameras",
@@ -5115,10 +5109,7 @@
     }
    ],
    "images": [
-    "mc500.webp",
-    "mc500-2.webp",
-    "mc500-3.webp",
-    "mc500-4.webp"
+    "mc500.webp"
    ],
    "brand": "mercusys",
    "category": "cameras",
@@ -5236,9 +5227,7 @@
     }
    ],
    "images": [
-    "mc510.webp",
-    "mc510-2.webp",
-    "mc510-4.webp"
+    "mc510.webp"
    ],
    "brand": "mercusys",
    "category": "cameras",

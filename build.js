@@ -317,7 +317,9 @@ const FOOT = (brandsWithModels) => `</main>
 
 const CAM_SVG = '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="14" width="40" height="24" rx="4"/><path d="M16 14l3-4h10l3 4"/><circle cx="24" cy="26" r="7"/><circle cx="24" cy="26" r="2.5"/></svg>';
 
+let ALT_EN = false;
 function mediaBlock(m, cls) {
+  const altName = ALT_EN && m.name_en ? m.name_en : m.name_ar;
   cls = cls || 'model-media';
   /* model page: manufacturer gallery, primary render plus the maker's own extra shots */
   if (cls === 'detail-media' && imgOk(m.image)) {
@@ -330,12 +332,12 @@ function mediaBlock(m, cls) {
       const w2 = d2 ? ` width="${d2[0]}" height="${d2[1]}"` : '';
       return `<button type="button" class="gal-thumb${i === 0 ? ' on' : ''}" data-full="/assets/img/${esc(f)}" data-blend="${blendCls(f).trim()}" aria-label="${esc(m.model)} — صورة ${i + 1}" aria-pressed="${i === 0 ? 'true' : 'false'}"><img class="${blendCls(f).trim()}" src="/assets/img/${esc(f)}" alt="" loading="lazy" decoding="async"${w2}></button>`;
     }).join('')}</div>` : '';
-    return `<div class="${cls}" data-gallery><img class="gal-main ${blendCls(main).trim()}" src="/assets/img/${esc(main)}" alt="${esc(m.model)} — ${esc(m.name_ar)}" decoding="async"${wh}></div>${thumbs}`;
+    return `<div class="${cls}" data-gallery><img class="gal-main ${blendCls(main).trim()}" src="/assets/img/${esc(main)}" alt="${esc(m.model)} — ${esc(altName)}" decoding="async"${wh}></div>${thumbs}`;
   }
   if (imgOk(m.image)) {
     const dim = webpSize(imgPath(m.image));
     const wh = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
-    return `<div class="${cls}"><img class="${blendCls(m.image).trim()}" src="/assets/img/${esc(m.image)}" alt="${esc(m.model)} — ${esc(m.name_ar)}" loading="lazy" decoding="async"${wh}></div>`;
+    return `<div class="${cls}"><img class="${blendCls(m.image).trim()}" src="/assets/img/${esc(m.image)}" alt="${esc(m.model)} — ${esc(altName)}" loading="lazy" decoding="async"${wh}></div>`;
   }
   return `<div class="${cls}"><div class="media-ph">${CAM_SVG}<span>صورة قريبًا</span></div></div>`;
 }
@@ -1230,7 +1232,7 @@ function buildEnPages(rows) {
       `<section class="block" style="border-bottom:0"><div class="wrap">
   <nav class="crumbs"><a href="/en/">Home</a><span>/</span><a href="/en/brands/">Brands</a><span>/</span><a href="/en/b/${m.brand}/">${esc(bmeta.name_en)}</a><span>/</span><a href="/en/b/${m.brand}/${m.cat}/">${esc(cn)}</a><span>/</span><span>${esc(m.model)}</span></nav>
   <div class="detail">
-    <div>${mediaBlock(m, 'detail-media')}</div>
+    <div>${(() => { ALT_EN = true; const h = mediaBlock(m, 'detail-media'); ALT_EN = false; return h; })()}</div>
     <div>
       <div class="kicker" style="color:var(--orange);font-size:13px;font-weight:600;margin-bottom:8px">${esc(bmeta.name_en)} — ${esc(cn)}</div>
       <h1 dir="ltr">${esc(m.model)}</h1>
