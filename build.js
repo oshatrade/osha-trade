@@ -415,17 +415,24 @@ function build(rows) {
   const waAsk = `https://wa.me/${PHONE_INTL}`;
   const catName = (b, c) => (CATS[b + '|' + c] || [c, ''])[0];
 
-  /* ---------------- home ---------------- */
-  const brandCards = brandsWithModels.map((b) => {
+  /* official brand logos, taken from each manufacturer's own site */
+  const BRAND_LOGO = { uniview: 'logo-uniview.webp', zkteco: 'logo-zkteco.webp', tplink: 'logo-tplink.webp' };
+  const brandHeroBlock = (b, compact) => {
     const ms = byBrand[b]; const meta = BRANDS[b];
-    const cats = new Set(ms.map((m) => m.cat));
-    return `<a class="card" href="/b/${b}/">
-  <div class="kicker">${esc(meta.en)}</div>
-  <h3>${esc(meta.ar)}</h3>
-  <p class="small muted">${esc(meta.tag)}</p>
-  <div class="count">${ms.length} موديل — ${cats.size} فئة</div>
+    const cats = [...new Set(ms.map((m) => m.cat))];
+    const catLine = cats.slice(0, 4).map((c) => catName(b, c)).join(' · ');
+    const logo = BRAND_LOGO[b];
+    return `<a class="brand-hero${compact ? ' compact' : ''}" href="/b/${b}/">
+  <div class="bh-logo">${imgOk(logo) ? `<img src="/assets/img/${esc(logo)}" alt="${esc(meta.en)} logo" loading="lazy" decoding="async">` : `<span>${esc(meta.en)}</span>`}</div>
+  <h2>${esc(meta.ar)}</h2>
+  <div class="bh-meta"><b>${ms.length}</b> موديل · ${cats.length} فئة</div>
+  <div class="bh-cats">${esc(catLine)}</div>
+  <span class="bh-go">تصفح منتجات ${esc(meta.ar)} ←</span>
 </a>`;
-  }).join('');
+  };
+
+  /* ---------------- home ---------------- */
+  const brandCards = brandsWithModels.map((b) => brandHeroBlock(b, true)).join('');
 
   const featured = rows.filter((m) => imgOk(m.image)).slice(0, 8);
   const catBlocks = brandsWithModels.flatMap((b) => {
@@ -461,7 +468,7 @@ function build(rows) {
     <div><h2>البراندات</h2><p>كل براند مقسّم لفئات، وكل فئة فيها الموديلات المتاحة.</p></div>
     <a class="btn btn-ghost btn-sm" href="/brands/">كل البراندات</a>
   </div>
-  <div class="grid grid-brands">${brandCards}</div>
+  <div class="brand-list">${brandCards}</div>
 </div></section>
 
 <section class="block"><div class="wrap">
@@ -495,18 +502,12 @@ function build(rows) {
 `, { jsonld: [ORG_LD, crumbLD([['الرئيسية', '/']])] }));
 
   /* ---------------- /brands/ ---------------- */
-  const allBrandCards = brandsWithModels.map((b) => {
-    const ms = byBrand[b]; const meta = BRANDS[b];
-    return `<a class="card" href="/b/${b}/">
-  <div class="kicker">${esc(meta.en)}</div><h3>${esc(meta.ar)}</h3>
-  <p class="small muted">${esc(meta.desc)}</p>
-  <div class="count">${ms.length} موديل</div></a>`;
-  }).join('');
+  const allBrandCards = brandsWithModels.map((b) => brandHeroBlock(b, false)).join('');
   write('brands/index.html', layout(T('البراندات'),
     'براندات أوشا تريد في كاميرات المراقبة وأنظمة الأمن: ' + brandsWithModels.map((b) => BRANDS[b].en).join(' و ') + '.', crumbs([['الرئيسية', '/'], ['البراندات', null]]) + `
 <div class="wrap page-head"><h1>البراندات</h1>
 <p>اختار البراند، وبعدين الفئة، وبعدين الموديل.</p></div>
-<section class="block" style="border-bottom:0"><div class="wrap"><div class="grid grid-brands">${allBrandCards}</div></div></section>`,
+<section class="block" style="border-bottom:0"><div class="wrap"><div class="brand-list">${allBrandCards}</div></div></section>`,
   { jsonld: [crumbLD([['الرئيسية', '/'], ['البراندات', '/brands/']]),
     itemListLD(brandsWithModels.map((b) => ({ name: BRANDS[b].ar, url: `/b/${b}/` })), 'البراندات')] }));
 
