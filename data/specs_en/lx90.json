@@ -21,6 +21,14 @@
   [
    "Dimension(W*H*T)",
    "185*135*36mm"
+  ],
+  [
+   "Transaction Capacity",
+   "50,000"
+  ],
+  [
+   "Display",
+   "2.8-inch TFT"
   ]
  ]
 }

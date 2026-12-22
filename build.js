@@ -8,6 +8,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = __dirname;
+const JUNK = [];
 const OUT = path.join(ROOT, 'dist');
 const DATA = process.argv[2] || path.join(ROOT, 'data', 'catalogue.csv');
 const BASE = (process.env.SITE_URL || 'https://oshatrade.github.io').replace(/\/$/, '');
@@ -1134,6 +1135,13 @@ function buildEnPages(rows) {
     });
   } catch (e) { /* no English specs yet */ }
   const specKey = (m) => (m.image || '').replace(/\.webp$/, '');
+  /* datasheet footer text is not a spec: drop URL/domain labels and legal boilerplate by pattern */
+  const BOILER = /trademarks? of their respective owners|subject to change without notice|all rights reserved|specifications are subject to|without prior notice|are subject to change/i;
+  const junkRow = ([k, v]) => {
+    const lab = String(k || '').trim(), val = String(v || '').trim();
+    return /^(www\.|https?:\/\/)/i.test(lab) || /\.[a-z]{2,4}$/i.test(lab) || BOILER.test(val) || BOILER.test(lab);
+  };
+
   const enSpecFor = {};
   Object.keys(EN_SPECS).forEach((base) => {
     const clean = base.replace(/-(id|wifi)$/, '');
@@ -1208,8 +1216,10 @@ function buildEnPages(rows) {
     const cn = cat ? cat.name_en : m.cat;
     const chips = (m.quick_en.length ? m.quick_en : m.quick_ar).slice(0, 4)
       .map((c) => `<span class="chip">${esc(c)}</span>`).join('');
-    const tiles = spec.rows.map(([k, v]) => `<div class="spec-tile"><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('');
-    const quick = spec.rows.slice(0, 4).map(([k, v]) => `<div class="quick-spec"><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('');
+    const srows = spec.rows.filter((r) => !junkRow(r));
+    if (srows.length !== spec.rows.length) JUNK.push(`${m.model}: ${spec.rows.length - srows.length}`);
+    const tiles = srows.map(([k, v]) => `<div class="spec-tile"><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('');
+    const quick = srows.slice(0, 4).map(([k, v]) => `<div class="quick-spec"><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('');
     const rel = rows.filter((x) => x.brand === m.brand && x.cat === m.cat && x.model !== m.model).slice(0, 3);
     const relInner = rel.length
       ? `<div class="grid grid-models">${rel.map(enCard).join('')}</div>`
@@ -1256,6 +1266,7 @@ function buildEnPages(rows) {
       { jsonld: [crumbLD([['Home', '/en/'], ['Brands', '/en/brands/'], [bmeta.name_en, `/en/b/${m.brand}/`], [cn, `/en/b/${m.brand}/${m.cat}/`], [m.model, null]])] }));
   });
 
+  if (JUNK.length) console.log('junk rows dropped -> ' + JUNK.join(' | '));
   write('en/contact/', enShell('Contact — Osha Trade',
     'Phone, WhatsApp and address for Osha Trade, wholesale supplier of CCTV and security systems in Bab El Louk, Downtown Cairo.',
     `<section class="block" style="border-bottom:0"><div class="wrap">

@@ -2509,7 +2509,7 @@
     {
      "label_ar": "السعة",
      "label_en": "Capacity",
-     "value": "3,000 بصمة — 3,000 كارت"
+     "value": "3,000 بصمة — 3,000 كارت (أو 1,000 مع SSR)"
     },
     {
      "label_ar": "المعاملات المسجلة",
@@ -2540,6 +2540,11 @@
      "label_ar": "الطاقة",
      "label_en": "Power",
      "value": "DC 5V/0.8A"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "0 إلى 45 درجة مئوية"
     },
     {
      "label_ar": "الضمان",
@@ -2616,6 +2621,11 @@
      "label_ar": "الطاقة",
      "label_en": "Power",
      "value": "DC 12V/1.5A"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "0 إلى 45 درجة مئوية"
     },
     {
      "label_ar": "الضمان",
@@ -2988,7 +2998,7 @@
     {
      "label_ar": "الشبكة",
      "label_en": "Network",
-     "value": "TCP/IP — USB"
+     "value": "TCP/IP — USB — واي فاي (اختياري)"
     },
     {
      "label_ar": "الوظائف",
@@ -3009,6 +3019,11 @@
      "label_ar": "الطاقة",
      "label_en": "Power",
      "value": "DC 12V 1.5A"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "180 × 154 × 34.2 مم"
     },
     {
      "label_ar": "الضمان",
@@ -3166,6 +3181,16 @@
      "value": "DC 12V 3A"
     },
     {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "173 × 159 × 36.1 مم"
+    },
+    {
+     "label_ar": "الوزن",
+     "label_en": "Weight",
+     "value": "490 جرام"
+    },
+    {
      "label_ar": "الضمان",
      "label_en": "Warranty",
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
@@ -3224,7 +3249,7 @@
     {
      "label_ar": "الشبكة",
      "label_en": "Network",
-     "value": "TCP/IP — USB Host"
+     "value": "RS232/485 — TCP/IP — USB Host"
     },
     {
      "label_ar": "الوظائف",
@@ -3290,7 +3315,12 @@
     {
      "label_ar": "السعة",
      "label_en": "Capacity",
-     "value": "100 وجه (اختياري 800) — 500 بصمة (اختياري 800) — 500 كارت (اختياري 800)"
+     "value": "800 وجه — 800 بصمة — 800 كارت"
+    },
+    {
+     "label_ar": "المعاملات المسجلة",
+     "label_en": "Logged transactions",
+     "value": "150,000 عملية مسجلة"
     },
     {
      "label_ar": "الشاشة",
@@ -3325,7 +3355,7 @@
     {
      "label_ar": "الطاقة",
      "label_en": "Power",
-     "value": "5V 2A"
+     "value": "12V 1.5A"
     },
     {
      "label_ar": "الضمان",

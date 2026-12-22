@@ -508,13 +508,14 @@ M(brand="zkteco", category="time-attendance", model="K50 PRO",
   image="zkteco-k50-pro.webp", sort=200,
   quick=[("بصمة", "Fingerprint"), ("3,000 مستخدم", "3,000 users"), ("TCP/IP", "TCP/IP"), ("بطارية داخلية", "Battery")],
   specs=[("type", "جهاز بصمة للحضور والانصراف مع أكسس كنترول بسيط"),
-         ("cap", "3,000 بصمة — 3,000 كارت"),
+         ("cap", "3,000 بصمة — 3,000 كارت (أو 1,000 مع SSR)"),
          ("tx", "100,000 عملية مسجلة"),
          ("screen", "شاشة TFT 2.8 بوصة"),
          ("net", "TCP/IP — USB Host"),
          ("funcs", "جرس خارجي — إدخال T9 — كود مستخدم 9 أرقام — ADMS — تقرير SSR Excel مدمج (اختياري) — بطارية داخلية"),
          ("lock", "مخرج قفل كهربائي + زر خروج"),
-         ("power", "DC 5V/0.8A")])
+         ("power", "DC 5V/0.8A"),
+         ("env", "0 إلى 45 درجة مئوية")])
 
 M(brand="zkteco", category="time-attendance", model="K60 Pro (WIFI)",
   name_ar="جهاز بصمة — حضور وانصراف K60 Pro واي فاي", name_en="K60 Pro Fingerprint Time Attendance Terminal (Wi-Fi)",
@@ -527,7 +528,8 @@ M(brand="zkteco", category="time-attendance", model="K60 Pro (WIFI)",
          ("net", "TCP/IP — USB Host — واي فاي"),
          ("funcs", "جرس خارجي — إدخال T9 — كود مستخدم 9 أرقام — ADMS — تقرير SSR Excel مدمج — بطارية داخلية"),
          ("lock", "مخرج قفل كهربائي + زر خروج"),
-         ("power", "DC 12V/1.5A")])
+         ("power", "DC 12V/1.5A"),
+         ("env", "0 إلى 45 درجة مئوية")])
 
 M(brand="zkteco", category="time-attendance", model="K20 Pro ID",
   name_ar="جهاز بصمة — حضور وانصراف K20 Pro بقارئ ID", name_en="K20 Pro Fingerprint Time Attendance Terminal (ID)",
@@ -590,11 +592,12 @@ M(brand="zkteco", category="access-control", model="MB2000",
          ("cap", "2,000 وجه — 3,000 بصمة — 3,000 كارت ID"),
          ("tx", "100,000 عملية مسجلة"),
          ("screen", "شاشة TFT 2.8 بوصة"),
-         ("net", "TCP/IP — USB"),
+         ("net", "TCP/IP — USB — واي فاي (اختياري)"),
          ("funcs", "خوارزمية ZKFinger 10.0 / ZKFace 7.0 — قارئ BioID — منع تسجيل الوجه المكرر — كشف الوجه المزيف — تشغيل تلقائي عند كشف الوجه"),
          ("lock", "واجهة قفل: قفل كهربائي + حساس باب + زر خروج + إنذار"),
          ("sw", "ZKTime.web — إدارة الحضور والتقارير"),
-         ("power", "DC 12V 1.5A")])
+         ("power", "DC 12V 1.5A"),
+         ("dim", "180 × 154 × 34.2 مم")])
 
 M(brand="zkteco", category="access-control", model="MB5000",
   name_ar="جهاز بصمة ووجه — أكسس كنترول MB5000", name_en="MB5000 Multi-Biometric Access Control Terminal",
@@ -620,7 +623,9 @@ M(brand="zkteco", category="access-control", model="MB1000",
          ("funcs", "قارئ BioID — منع تسجيل الوجه المكرر — كشف الوجه المزيف — تشغيل تلقائي عند كشف الوجه"),
          ("lock", "واجهة قفل: قفل كهربائي + حساس باب + زر خروج + إنذار — خرج Wiegand"),
          ("sw", "ZKTime.Net 3.0 — إدارة الحضور والتقارير"),
-         ("power", "DC 12V 3A")])
+         ("power", "DC 12V 3A"),
+         ("dim", "173 × 159 × 36.1 مم"),
+         ("weight", "490 جرام")])
 
 M(brand="zkteco", category="access-control", model="MB6000 ID",
   name_ar="جهاز بصمة ووجه — أكسس كنترول MB6000 بقارئ ID", name_en="MB6000 Multi-Biometric Access Control Terminal (ID)",
@@ -630,7 +635,7 @@ M(brand="zkteco", category="access-control", model="MB6000 ID",
          ("cap", "2,000 وجه — 3,000 بصمة — 3,000 كارت ID (قارئ 125 كيلوهرتز مدمج)"),
          ("tx", "100,000 عملية مسجلة"),
          ("screen", "شاشة TFT 2.8 بوصة"),
-         ("net", "TCP/IP — USB Host"),
+         ("net", "RS232/485 — TCP/IP — USB Host"),
          ("funcs", "قارئ BioID — منع تسجيل الوجه المكرر — كشف الوجه المزيف — تشغيل تلقائي عند كشف الوجه"),
          ("lock", "واجهة قفل: قفل كهربائي + حساس باب + زر خروج + إنذار — خرج Wiegand"),
          ("sw", "ZKTime.Net 3.0 — إدارة الحضور والتقارير"),
@@ -641,14 +646,15 @@ M(brand="zkteco", category="access-control", model="MB20-VL ID",
   image="zkteco-mb20-vl.webp", sort=260,
   quick=[("وجه + بصمة", "Face + fingerprint"), ("تعرف 30-50 سم", "30-50cm"), ("TCP/IP", "TCP/IP"), ("واي فاي اختياري", "Wi-Fi optional")],
   specs=[("type", "جهاز تعرف متعدد البصمات بدون تلامس — تعرف وجه بالضوء المرئي"),
-         ("cap", "100 وجه (اختياري 800) — 500 بصمة (اختياري 800) — 500 كارت (اختياري 800)"),
+         ("cap", "800 وجه — 800 بصمة — 800 كارت"),
+         ("tx", "150,000 عملية مسجلة"),
          ("screen", "شاشة TFT 2.8 بوصة"),
          ("funcs", "تعرف على مسافة 30-50 سم — تشغيل تلقائي عند كشف الوجه — طرق تحقق: وجه / بصمة / كارت / رقم سري"),
          ("net", "TCP/IP — USB Host — واي فاي (اختياري)"),
          ("lock", "واجهة قفل: قفل كهربائي خارجي + حساس باب + زر خروج"),
          ("iface", "قارئ كارت 125 كيلوهرتز ID (EM) أو 13.56 ميجاهرتز IC (اختياري)"),
          ("sw", "ZKBio Access IVS — حضور وتحكم دخول"),
-         ("power", "5V 2A")])
+         ("power", "12V 1.5A")])
 
 # ============================ TP-Link — Tapo cameras =====================
 # Numbers and images from each model's own page on tp-link.com/eg.

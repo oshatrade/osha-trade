@@ -29,6 +29,22 @@
   [
    "Dimensions (mm)",
    "183.8*135*48.6 (L*W*T)"
+  ],
+  [
+   "Card Capacity",
+   "3,000 (optional SSR:1,000)"
+  ],
+  [
+   "Communication",
+   "TCP/IP, USB-host"
+  ],
+  [
+   "Power Supply",
+   "DC 12V/1.5A"
+  ],
+  [
+   "Operating Temperature",
+   "0°C to 45°C"
   ]
  ]
 }
