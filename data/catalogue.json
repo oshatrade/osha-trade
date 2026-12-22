@@ -3243,6 +3243,1241 @@
    "image": "zkteco-mb20-vl.webp",
    "sort": 260,
    "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "3 ميجا 2K",
+     "en": "3MP 2K"
+    },
+    {
+     "ar": "متحركة 360°",
+     "en": "Pan/Tilt"
+    },
+    {
+     "ar": "IR 12 م",
+     "en": "IR 12m"
+    },
+    {
+     "ar": "صوت ثنائي",
+     "en": "2-way audio"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا Wi-Fi داخلية متحركة (Pan/Tilt)"
+    },
+    {
+     "label_ar": "أقصى دقة",
+     "label_en": "Max resolution",
+     "value": "3 ميجابكسل — 2304×1296 (2K)"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/2.8 بوصة CMOS تقدمي"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4 مم — فتحة F2.0"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "83° أفقي / 45° رأسي / 98° قطري"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء 850 نانومتر حتى 12 متر (40 قدم)"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "H.264"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون وسماعة مدمجة — صوت ثنائي الاتجاه — صفارة 88 dB"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "كارت microSD حتى 512 جيجا"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "كشف حركة وإنسان وبكاء طفل — دوران أفقي 340° ورأسي 70° — تكبير رقمي 10.8x"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "Wi-Fi 2.4 جيجاهرتز (802.11b/g/n)"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "RTSP و ONVIF مدعوم"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول 9V DC"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "0 إلى 40 °مئوية — للاستخدام الداخلي"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "tplink",
+   "category": "tapo-cameras",
+   "model": "Tapo C210",
+   "name_ar": "كاميرا واي فاي داخلية متحركة 3 ميجا — Tapo C210",
+   "name_en": "Tapo C210 Pan/Tilt Home Security Wi-Fi Camera",
+   "image": "tapo-c210.webp",
+   "sort": 400,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "3 ميجا 2K",
+     "en": "3MP 2K"
+    },
+    {
+     "ar": "متحركة 360°",
+     "en": "Pan/Tilt"
+    },
+    {
+     "ar": "IR 9 م",
+     "en": "IR 9m"
+    },
+    {
+     "ar": "صوت ثنائي",
+     "en": "2-way audio"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا Wi-Fi داخلية متحركة (Pan/Tilt)"
+    },
+    {
+     "label_ar": "أقصى دقة",
+     "label_en": "Max resolution",
+     "value": "3 ميجابكسل — 2304×1296 (2K)"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/2.8 بوصة CMOS تقدمي"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4 مم — فتحة F2.0"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "83° أفقي / 45° رأسي / 98° قطري"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء 850 نانومتر حتى 9 متر (30 قدم)"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "H.264 — 15 إطار/ث"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون وسماعة مدمجة — صوت ثنائي الاتجاه — صفارة 88 dB"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "كارت microSD حتى 512 جيجا"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "كشف حركة وإنسان وبكاء طفل — دوران أفقي 340° ورأسي 70°"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "Wi-Fi 2.4 جيجاهرتز (802.11b/g/n)"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "RTSP و ONVIF مدعوم"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول 9V DC"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "0 إلى 40 °مئوية — للاستخدام الداخلي"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "tplink",
+   "category": "tapo-cameras",
+   "model": "Tapo C211",
+   "name_ar": "كاميرا واي فاي داخلية متحركة 3 ميجا — Tapo C211",
+   "name_en": "Tapo C211 Pan/Tilt Home Security Wi-Fi Camera",
+   "image": "tapo-c211.webp",
+   "sort": 410,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "3 ميجا",
+     "en": "3MP"
+    },
+    {
+     "ar": "Starlight",
+     "en": "Starlight"
+    },
+    {
+     "ar": "ألوان ليلاً",
+     "en": "Color night"
+    },
+    {
+     "ar": "صوت ثنائي",
+     "en": "2-way audio"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا Wi-Fi للاستخدام الداخلي أو الخارجي"
+    },
+    {
+     "label_ar": "أقصى دقة",
+     "label_en": "Max resolution",
+     "value": "3 ميجابكسل — 2304×1296"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3 بوصة CMOS تقدمي — Starlight"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "4 مم ±5% — فتحة F2.0 ±5%"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "83° أفقي / 47° رأسي / 98° قطري"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء 850 نانومتر حتى 12 متر + رؤية ليلية ملونة"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "H.264 — حتى 30 إطار/ث"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون وسماعة مدمجة — صوت ثنائي الاتجاه"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "كارت microSD حتى 512 جيجا"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "كشف حركة وإنسان وبكاء طفل — كشف العبث بالكاميرا"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "Wi-Fi 2.4 جيجاهرتز (802.11b/g/n)"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "RTSP و ONVIF مدعوم"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول 5V DC"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-20 إلى 50 °مئوية"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "tplink",
+   "category": "tapo-cameras",
+   "model": "Tapo C216",
+   "name_ar": "كاميرا واي فاي داخلية/خارجية 3 ميجا — Tapo C216",
+   "name_en": "Tapo C216 Indoor/Outdoor Home Security Wi-Fi Camera",
+   "image": "tapo-c216.webp",
+   "sort": 420,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "3 ميجا",
+     "en": "3MP"
+    },
+    {
+     "ar": "خارجية",
+     "en": "Outdoor"
+    },
+    {
+     "ar": "IR 30 م",
+     "en": "IR 30m"
+    },
+    {
+     "ar": "صوت ثنائي",
+     "en": "2-way audio"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا Wi-Fi خارجية ثابتة"
+    },
+    {
+     "label_ar": "أقصى دقة",
+     "label_en": "Max resolution",
+     "value": "3 ميجابكسل — 2304×1296"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/2.7 بوصة"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "3.89 مم — فتحة F2.2"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء 850 نانومتر حتى 30 متر (98 قدم)"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "H.264 — 15 إطار/ث"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون وسماعة مدمجة — صوت ثنائي الاتجاه"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "كشف حركة وإنسان وعبور خط ودخول منطقة وعبث"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "Wi-Fi 2.4 جيجاهرتز — WPA/WPA2-PSK — تشفير 128-bit AES مع SSL/TLS"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول 9V/0.6A DC"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "142.3 × 103.4 × 64.3 مم"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-20 إلى 45 °مئوية — رطوبة 10% إلى 90%"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "tplink",
+   "category": "tapo-cameras",
+   "model": "Tapo C310",
+   "name_ar": "كاميرا واي فاي خارجية 3 ميجا — Tapo C310",
+   "name_en": "Tapo C310 Outdoor Security Wi-Fi Camera",
+   "image": "tapo-c310.webp",
+   "sort": 430,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "4 ميجا",
+     "en": "4MP"
+    },
+    {
+     "ar": "إضاءة بيضاء",
+     "en": "White light"
+    },
+    {
+     "ar": "IR 30 م",
+     "en": "IR 30m"
+    },
+    {
+     "ar": "صوت ثنائي",
+     "en": "2-way audio"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا Wi-Fi خارجية ثابتة بإضاءة بيضاء مزدوجة"
+    },
+    {
+     "label_ar": "أقصى دقة",
+     "label_en": "Max resolution",
+     "value": "4 ميجابكسل — 2560×1440"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3 بوصة"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "3.18 مم — فتحة F1.61"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء 850 نانومتر حتى 30 متر + إضاءة بيضاء (2 لمبة LED)"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "H.264 — 15 إطار/ث"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون وسماعة مدمجة — صوت ثنائي الاتجاه"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "كشف حركة"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "Wi-Fi 2.4 جيجاهرتز — WPA/WPA2-PSK — تشفير 128-bit AES مع SSL/TLS"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول 9V/0.6A DC"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "142.3 × 103.4 × 64.3 مم"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-20 إلى 45 °مئوية — رطوبة 10% إلى 90%"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "tplink",
+   "category": "tapo-cameras",
+   "model": "Tapo C320WS",
+   "name_ar": "كاميرا واي فاي خارجية 4 ميجا — Tapo C320WS",
+   "name_en": "Tapo C320WS Outdoor Security Wi-Fi Camera",
+   "image": "tapo-c320ws.webp",
+   "sort": 440,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "2 ميجا 1080P",
+     "en": "2MP 1080P"
+    },
+    {
+     "ar": "متحركة 360°",
+     "en": "Pan/Tilt"
+    },
+    {
+     "ar": "IR 30 م",
+     "en": "IR 30m"
+    },
+    {
+     "ar": "صفارة 90dB",
+     "en": "90dB siren"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا Wi-Fi خارجية متحركة (Pan/Tilt)"
+    },
+    {
+     "label_ar": "أقصى دقة",
+     "label_en": "Max resolution",
+     "value": "2 ميجابكسل — 1920×1080"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3 بوصة"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "3.89 مم — فتحة F2.0"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "73.5° أفقي / 41° رأسي / 85.5° قطري"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء 850 نانومتر حتى 30 متر (98 قدم)"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "H.264 — 15 إطار/ث"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون وسماعة مدمجة — صوت ثنائي الاتجاه — صفارة 90 dB"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "كارت microSD حتى 512 جيجا"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "كشف حركة وإنسان وعبث — دوران أفقي 340° ورأسي 90°"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "Wi-Fi 2.4 جيجاهرتز (802.11b/g/n)"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "RTSP و ONVIF مدعوم"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول 12V DC"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-30 إلى 60 °مئوية"
+    },
+    {
+     "label_ar": "الاعتمادات",
+     "label_en": "Certifications",
+     "value": "CE / FCC / RCM"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "tplink",
+   "category": "tapo-cameras",
+   "model": "Tapo C500",
+   "name_ar": "كاميرا واي فاي خارجية متحركة 2 ميجا — Tapo C500",
+   "name_en": "Tapo C500 Outdoor Pan/Tilt Security Wi-Fi Camera",
+   "image": "tapo-c500.webp",
+   "sort": 450,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "3 ميجا",
+     "en": "3MP"
+    },
+    {
+     "ar": "متحركة 360°",
+     "en": "Pan/Tilt"
+    },
+    {
+     "ar": "ألوان ليلاً",
+     "en": "Full-color night"
+    },
+    {
+     "ar": "صفارة 90dB",
+     "en": "90dB siren"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا Wi-Fi خارجية متحركة (Pan/Tilt)"
+    },
+    {
+     "label_ar": "أقصى دقة",
+     "label_en": "Max resolution",
+     "value": "3 ميجابكسل — 2304×1296"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/2.8 بوصة CMOS"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "3.9 مم ±5% — فتحة F2.0 ±5%"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء حتى 30 متر (98 قدم) + رؤية ليلية ملونة"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "H.264 — 15 إطار/ث"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون وسماعة مدمجة — صوت ثنائي الاتجاه — صفارة 90 dB"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "كارت microSD حتى 512 جيجا"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "كشف حركة وإنسان وعبث — دوران أفقي 340° ورأسي 60°"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "Wi-Fi 2.4 جيجاهرتز (802.11b/g/n)"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "RTSP و ONVIF مدعوم"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول 12V DC"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-30 إلى 60 °مئوية"
+    },
+    {
+     "label_ar": "الاعتمادات",
+     "label_en": "Certifications",
+     "value": "CE / FCC / RCM"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "tplink",
+   "category": "tapo-cameras",
+   "model": "Tapo C510W",
+   "name_ar": "كاميرا واي فاي خارجية متحركة 3 ميجا — Tapo C510W",
+   "name_en": "Tapo C510W Outdoor Pan/Tilt Security Wi-Fi Camera",
+   "image": "tapo-c510w.webp",
+   "sort": 460,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "4 ميجا 2K",
+     "en": "4MP 2K QHD"
+    },
+    {
+     "ar": "متحركة 360°",
+     "en": "Pan/Tilt"
+    },
+    {
+     "ar": "ألوان ليلاً",
+     "en": "Full-color night"
+    },
+    {
+     "ar": "Ethernet",
+     "en": "Ethernet"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كاميرا Wi-Fi خارجية متحركة (Pan/Tilt) بمنفذ Ethernet"
+    },
+    {
+     "label_ar": "أقصى دقة",
+     "label_en": "Max resolution",
+     "value": "4 ميجابكسل — 2560×1440 (2K QHD)"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "1/3 بوصة CMOS تقدمي — Starlight"
+    },
+    {
+     "label_ar": "العدسة",
+     "label_en": "Lens",
+     "value": "3.2 مم — فتحة F1.6"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "95° أفقي / 53° رأسي / 112° قطري"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "أشعة تحت حمراء 850 نانومتر حتى 29.9 متر + رؤية ليلية ملونة"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "H.264 — 15/20/25/30 إطار/ث (الافتراضي 15)"
+    },
+    {
+     "label_ar": "الصوت",
+     "label_en": "Audio",
+     "value": "ميكروفون وسماعة مدمجة — صوت ثنائي الاتجاه — صفارة 93 dB"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "كارت microSD حتى 512 جيجا"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "كشف إنسان وحيوان ومركبة وعبور خط وعبث — تكبير رقمي 12x"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "Wi-Fi 2.4 جيجاهرتز أو Ethernet"
+    },
+    {
+     "label_ar": "التوافق مع الأنظمة",
+     "label_en": "ONVIF / RTSP",
+     "value": "RTSP و ONVIF مدعوم"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول 9V DC"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "-30 إلى 60 °مئوية"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "tplink",
+   "category": "tapo-cameras",
+   "model": "Tapo C520WS",
+   "name_ar": "كاميرا واي فاي خارجية متحركة 4 ميجا 2K — Tapo C520WS",
+   "name_en": "Tapo C520WS Outdoor Pan/Tilt Security Wi-Fi Camera",
+   "image": "tapo-c520ws.webp",
+   "sort": 470,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "VDSL/ADSL",
+     "en": "VDSL/ADSL"
+    },
+    {
+     "ar": "300 ميجا",
+     "en": "300Mbps"
+    },
+    {
+     "ar": "4 منافذ LAN",
+     "en": "4 LAN ports"
+    },
+    {
+     "ar": "واي فاي N",
+     "en": "Wi-Fi N"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "راوتر مودم ADSL/VDSL لاسلكي"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "3 منافذ LAN 10/100 + منفذ LAN/WAN 10/100 + منفذ RJ11"
+    },
+    {
+     "label_ar": "الواجهة",
+     "label_en": "Interface",
+     "value": "منفذ RJ11 للخط الأرضي — منافذ RJ45 للشبكة"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "دعم VDSL2 (G.993.2 / G.vector / G.INP) — WPS — زر تشغيل/إطفاء"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول خارجي 9V DC / 0.6A"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "هوائيان ثابتان 5dBi"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "شبكة 2.4 جيجاهرتز — IEEE 802.11b/g/n"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "181.6 × 129.7 × 36.2 مم"
+    },
+    {
+     "label_ar": "الاعتمادات",
+     "label_en": "Certifications",
+     "value": "CE"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "tplink",
+   "category": "routers",
+   "model": "TD-W9960",
+   "name_ar": "راوتر ADSL/VDSL واي فاي N 300 ميجا — TD-W9960",
+   "name_en": "TD-W9960 300Mbps Wireless N VDSL/ADSL Modem Router",
+   "image": "tplink-td-w9960.webp",
+   "sort": 520,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "300 ميجا",
+     "en": "300Mbps"
+    },
+    {
+     "ar": "2.4 جيجا",
+     "en": "2.4GHz"
+    },
+    {
+     "ar": "منفذ Ethernet",
+     "en": "Ethernet port"
+    },
+    {
+     "ar": "حائط",
+     "en": "Wall mount"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "مقوي شبكة لاسلكية بتركيب حائط"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "منفذ Ethernet واحد 10/100 (RJ45)"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "زر RE للتوسيع وزر إعادة ضبط"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "2.4 إلى 2.4835 جيجاهرتز — IEEE 802.11n/g/b"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "هوائيان داخليان"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "معدل الإرسال: حتى 300 ميجابت (11n) / 54 (11g) / 11 (11b)"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "تشفير WEP 64/128/152 و WPA-PSK / WPA2-PSK"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "دخل 100-240V — أقصى استهلاك حوالي 3 وات"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "110.0 × 65.8 × 75.2 مم"
+    },
+    {
+     "label_ar": "الاعتمادات",
+     "label_en": "Certifications",
+     "value": "CE"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "tplink",
+   "category": "extenders",
+   "model": "TL-WA850RE",
+   "name_ar": "مقوي واي فاي 300 ميجا — TL-WA850RE",
+   "name_en": "TL-WA850RE 300Mbps Wi-Fi Range Extender",
+   "image": "tplink-tl-wa850re.webp",
+   "sort": 530,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "300 ميجا",
+     "en": "300Mbps"
+    },
+    {
+     "ar": "2.4 جيجا",
+     "en": "2.4GHz"
+    },
+    {
+     "ar": "WPS",
+     "en": "WPS"
+    },
+    {
+     "ar": "هوائيان خارجيان",
+     "en": "2 external antennas"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "مقوي شبكة لاسلكية بهوائيين خارجيين"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "منفذ Ethernet واحد 10/100 (RJ45)"
+    },
+    {
+     "label_ar": "الوظائف",
+     "label_en": "Functions",
+     "value": "زر WPS وزر إعادة ضبط"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "2.4 إلى 2.4835 جيجاهرتز — IEEE 802.11n/g/b"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "هوائيان خارجيان"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "معدل الإرسال: حتى 300 ميجابت (11n) / 54 (11g) / 11 (11b)"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "تشفير WEP 64/128/152 و WPA-PSK / WPA2-PSK"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "دخل 100-240V — أقصى استهلاك 3.6 وات"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "80 × 77.8 × 77.3 مم"
+    },
+    {
+     "label_ar": "الاعتمادات",
+     "label_en": "Certifications",
+     "value": "CE"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "tplink",
+   "category": "extenders",
+   "model": "TL-WA855RE",
+   "name_ar": "مقوي واي فاي 300 ميجا — TL-WA855RE",
+   "name_en": "TL-WA855RE 300Mbps Wi-Fi Range Extender",
+   "image": "tplink-tl-wa855re.webp",
+   "sort": 540,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "USB 2.0",
+     "en": "USB 2.0"
+    },
+    {
+     "ar": "150 ميجا",
+     "en": "150Mbps"
+    },
+    {
+     "ar": "هوائي 4dBi",
+     "en": "4dBi antenna"
+    },
+    {
+     "ar": "قابل للفك",
+     "en": "Detachable"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كارت واي فاي USB بهوائي قابل للفك"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "USB 2.0"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "هوائي خارجي متعدد الاتجاهات 4dBi (RP-SMA) — قابل للفك"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "2.400 إلى 2.4835 جيجاهرتز — IEEE 802.11n/g/b"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "معدل الإرسال: حتى 150 ميجابت (11n) / 54 (11g) / 11 (11b)"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "تشفير WEP 64/128 و WPA-PSK / WPA2-PSK — زر WPS"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "قدرة إرسال أقل من 20dBm"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "93.5 × 26 × 11 مم"
+    },
+    {
+     "label_ar": "الاعتمادات",
+     "label_en": "Certifications",
+     "value": "CE / FCC / RoHS"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "tplink",
+   "category": "adapters",
+   "model": "TL-WN722N",
+   "name_ar": "كارت واي فاي USB بهوائي خارجي 150 ميجا — TL-WN722N",
+   "name_en": "TL-WN722N 150Mbps High Gain Wireless USB Adapter",
+   "image": "tplink-tl-wn722n.webp",
+   "sort": 550,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "USB 2.0",
+     "en": "USB 2.0"
+    },
+    {
+     "ar": "150 ميجا",
+     "en": "150Mbps"
+    },
+    {
+     "ar": "نانو",
+     "en": "Nano"
+    },
+    {
+     "ar": "2.1 جرام",
+     "en": "2.1 g"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "كارت واي فاي USB صغير (Nano)"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "USB 2.0"
+    },
+    {
+     "label_ar": "زاوية الرؤية",
+     "label_en": "Angle of view",
+     "value": "هوائي داخلي"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "2.400 إلى 2.4835 جيجاهرتز — IEEE 802.11b/g/n"
+    },
+    {
+     "label_ar": "الرؤية الليلية",
+     "label_en": "Night vision",
+     "value": "معدل الإرسال: حتى 150 ميجابت (11n) / 54 (11g) / 11 (11b)"
+    },
+    {
+     "label_ar": "الضغط",
+     "label_en": "Compression",
+     "value": "تشفير WEP 64/128 و WPA/WPA2 — دعم IEEE 802.1X"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "قدرة إرسال أقل من 20dBm"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "18.6 × 15 × 7.1 مم — الوزن 2.1 جرام"
+    },
+    {
+     "label_ar": "الاعتمادات",
+     "label_en": "Certifications",
+     "value": "CE / FCC / IC / RoHS"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "brand": "tplink",
+   "category": "adapters",
+   "model": "TL-WN725N",
+   "name_ar": "كارت واي فاي USB نانو 150 ميجا — TL-WN725N",
+   "name_en": "TL-WN725N 150Mbps Wireless N Nano USB Adapter",
+   "image": "tplink-tl-wn725n.webp",
+   "sort": 560,
+   "visible": true
   }
  ]
 }
