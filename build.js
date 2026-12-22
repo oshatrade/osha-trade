@@ -834,6 +834,7 @@ ${index.map((it) => `    <li data-s="${esc((it.c + ' ' + it.n + ' ' + it.e + ' '
   ].join('\n'), 'utf8');
 
   buildEn(rows, brandsWithModels);
+  buildEnPages(rows);
   const urls = ['/', '/en/', '/brands/', '/models/', '/contact/'];
   brandsWithModels.forEach((b) => {
     urls.push(`/b/${b}/`);
@@ -844,6 +845,19 @@ ${index.map((it) => `    <li data-s="${esc((it.c + ' ' + it.n + ' ' + it.e + ' '
       urls.push(modelUrl(m));
     });
   });
+  fs.readdirSync(path.join(OUT, 'en'), { withFileTypes: true }).forEach(() => {});
+  const enUrls = [];
+  (function walk(dir) {
+    fs.readdirSync(dir, { withFileTypes: true }).forEach((d) => {
+      const full = path.join(dir, d.name);
+      if (d.isDirectory()) walk(full);
+      else if (d.name === 'index.html') {
+        const rel = '/' + path.relative(OUT, dir).split(path.sep).join('/');
+        enUrls.push(rel === '/' ? '/' : rel + '/');
+      }
+    });
+  })(path.join(OUT, 'en'));
+  urls.push(...enUrls);
   const uniq = [...new Set(urls)];
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'),
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
@@ -875,14 +889,14 @@ function buildEn(rows, brandsWithModels) {
     const b = brandOf[id] || { name_en: id };
     const list = rows.filter((m) => m.brand === id);
     const img = firstImg(list);
-    return card(`/b/${id}/`, 'Brand', b.name_en, `${list.length} models`, img);
+    return card(`/en/b/${id}/`, 'Brand', b.name_en, `${list.length} models`, img);
   }).join('');
 
   const catBand = cats.filter((c) => rows.some((m) => m.brand === c.brand && m.cat === c.id)).map((c) => {
     const list = rows.filter((m) => m.brand === c.brand && m.cat === c.id);
     const img = firstImg(list);
     const b = brandOf[c.brand] || { name_en: c.brand };
-    return card(`/b/${c.brand}/${c.id}/`, b.name_en, c.name_en, `${list.length} models`, img);
+    return card(`/en/b/${c.brand}/${c.id}/`, b.name_en, c.name_en, `${list.length} models`, img);
   }).join('');
 
   const html = `<!doctype html>
@@ -1002,4 +1016,226 @@ ${heroBanner('en')}
 </body>
 </html>`;
   write('en/', html);
+
+  // Arabic home declares the same alternates so the two language versions point at each other
+  const arHome = path.join(OUT, 'index.html');
+  if (fs.existsSync(arHome)) {
+    let h = fs.readFileSync(arHome, 'utf8');
+    if (!h.includes('hreflang="x-default"')) {
+      h = h.replace('</head>', `<link rel="alternate" hreflang="ar" href="${BASE}/">\n<link rel="alternate" hreflang="en" href="${BASE}/en/">\n<link rel="alternate" hreflang="x-default" href="${BASE}/">\n</head>`);
+      fs.writeFileSync(arHome, h, 'utf8');
+    }
+  }
+}
+
+/* ---------------- English brand + category pages (/en/b/...) ----------------
+   Model names and chips exist in English; spec sheets do not yet, so the cards
+   say so plainly instead of handing an English visitor Arabic specs unannounced. */
+function enShell(title, desc, body, opts) {
+  opts = opts || {};
+  return `<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="en" href="${BASE}/en/">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/style.css?v=${CSSV}">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8SKZP9GCFP"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8SKZP9GCFP');</script>
+${(opts.jsonld || []).map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join('\n')}
+</head>
+<body>
+<header class="site-head"><div class="wrap head-shell">
+  <div class="head-top">
+    <span class="ht-l">Wholesale supply for dealers, distributors and contractors — Bab El Louk, Downtown Cairo</span>
+    <span class="ht-r">
+      <a href="tel:${PHONE_LOCAL}" dir="ltr">${PHONE_LOCAL}</a>
+      <a class="ht-wa" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="ht-lang" href="/" hreflang="ar" lang="ar">العربية</a>
+    </span>
+  </div>
+  <div class="head-in">
+    <a class="brandmark" href="/en/"><img src="/assets/img/logo-en-white.svg" alt="Osha Trade" width="132" height="34"></a>
+    <nav class="nav">
+      <a href="/en/">Home</a>
+      <a href="/en/brands/">Brands</a>
+      <a href="/models/">All models</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <form class="searchbox" action="/models/" method="get" role="search">
+      <input type="search" name="q" placeholder="Model code — e.g. IPC2315" aria-label="Search by model code">
+      <button type="submit" aria-label="Search">Search</button>
+    </form>
+    <a class="cart-link" href="/en/cart/">Quote list <span class="cart-count" data-n="0">0</span></a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" data-burger>
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-menu" data-menu>
+    <a href="/en/">Home</a>
+    <a href="/en/brands/">Brands</a>
+    <a href="/models/">All models</a>
+    <a href="/en/cart/">Quote list</a>
+    <a href="/contact/">Contact</a>
+    <form class="mm-search" action="/models/" method="get" role="search">
+      <input type="search" name="q" placeholder="Model code" aria-label="Search by model code">
+      <button type="submit">Search</button>
+    </form>
+    <a class="mm-wa" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">Chat on WhatsApp</a>
+  </nav>
+</div></header>
+<main>
+${body}
+</main>
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <img class="foot-logo" src="/assets/img/logo-en-white.svg" alt="Osha Trade" width="150" height="38">
+      <p class="small muted">CCTV and security systems supply — wholesale for dealers, distributors and contractors.</p>
+    </div>
+    <div>
+      <h4>Catalogue</h4>
+      <a href="/en/brands/">All brands</a>
+      <a href="/models/">All models</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a href="tel:${PHONE_LOCAL}" dir="ltr">${PHONE_LOCAL}</a>
+      <a href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">WhatsApp</a>
+      <span class="small muted">Bab El Louk, Downtown Cairo, Egypt</span>
+    </div>
+  </div>
+  <div class="foot-bot"><span>© ${new Date().getFullYear()} Osha Trade</span><span>Prices on request — we reply with a written quotation.</span></div>
+</div></footer>
+<script src="/assets/app.js?v=${CSSV}"></script>
+</body>
+</html>`;
+}
+
+function buildEnPages(rows) {
+  const META = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'meta.json'), 'utf8'));
+  const brandOf = {};
+  META.brands.forEach((b) => { brandOf[b.id] = b; });
+
+  const enCard = (m) => {
+    const chips = (m.quick_en.length ? m.quick_en : m.quick_ar).slice(0, 4)
+      .map((c) => `<span class="chip">${esc(c)}</span>`).join('');
+    const img = m.image && imgOk(m.image)
+      ? `<img class="${blendCls(m.image).trim()}" src="/assets/img/${esc(m.image)}" alt="${esc(m.name_en || m.model)}" loading="lazy" decoding="async">`
+      : `<span class="row-ph">${CAM_SVG}</span>`;
+    return `<article class="card model-card">
+  <div class="model-media">${img}</div>
+  <div class="model-body">
+    <div class="model-code">${esc(m.model)}</div>
+    <h3 class="model-name"><a href="${modelUrl(m)}">${esc(m.name_en || m.model)}</a></h3>
+    <div class="model-specs">${chips}</div>
+    <div class="price price-ask">Price on request</div>
+    <div class="model-actions"><a class="btn btn-ghost btn-sm" href="${modelUrl(m)}">Full specifications</a></div>
+  </div>
+</article>`;
+  };
+
+  const note = '<p class="small muted" style="margin:0 0 18px">Model pages carry the manufacturer spec sheet in Arabic for now; the English spec pages are being prepared. Prices are quoted on WhatsApp.</p>';
+
+  const brands = META.brands.filter((b) => rows.some((m) => m.brand === b.id));
+  const brandCards = brands.map((b) => {
+    const list = rows.filter((m) => m.brand === b.id);
+    const img = list.find((m) => imgOk(m.image));
+    return `<a class="card cat-card" href="/en/b/${b.id}/">
+  <div class="cat-img">${img ? `<img class="${blendCls(img.image).trim()}" src="/assets/img/${esc(img.image)}" alt="${esc(b.name_en)}" loading="lazy" decoding="async">` : `<span class="row-ph">${CAM_SVG}</span>`}</div>
+  <div class="cat-body"><div class="kicker">Brand</div><h3>${esc(b.name_en)}</h3><p class="small muted">${esc(b.tag_en || '')}</p></div>
+</a>`;
+  }).join('');
+
+  write('en/cart/', enShell('Quote list — Osha Trade',
+    'Build a quote list of Osha Trade models and send it on WhatsApp. No online payment; we reply with price and availability.', `
+<section class="block" style="border-bottom:0"><div class="wrap">
+  <nav class="crumbs"><a href="/en/">Home</a><span>/</span><span>Quote list</span></nav>
+  <div class="page-head"><h1>Quote list</h1>
+  <p>Add the models and quantities, then send the list on WhatsApp — no online payment, we reply with price and availability.</p></div>
+  <div class="cart-wrap" id="cart-body">
+    <div>
+      <div class="cart-list" id="cart-list"></div>
+      <p class="small muted" style="margin-top:14px">The list is saved on your device — close the page and come back and the models are still here.</p>
+    </div>
+    <aside class="summary">
+      <h2>Request a quotation</h2>
+      <div class="line"><span>Models</span><b id="sum-models">0</b></div>
+      <div class="line"><span>Total pieces</span><b id="sum-qty">0</b></div>
+      <div class="line" id="sum-total-line"><span>Total</span><b id="sum-total">On request</b></div>
+      <div class="field" style="margin-top:14px"><label for="cust-name">Name</label><input id="cust-name" type="text" placeholder="Your name or shop name" autocomplete="name"></div>
+      <div class="field"><label for="cust-phone">Mobile number</label><input id="cust-phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="tel"><span class="field-err" id="err-phone"></span></div>
+      <div class="field"><label for="cust-addr">Address</label><textarea id="cust-addr" rows="2" placeholder="Governorate — city — street" autocomplete="street-address"></textarea><span class="field-err" id="err-addr"></span></div>
+      <div class="field"><label>Payment method</label>
+        <div class="pay-opts">
+          <label class="pay-opt"><input type="radio" name="pay" value="Cash on delivery"><span>Cash on delivery</span></label>
+          <label class="pay-opt"><input type="radio" name="pay" value="Vodafone Cash"><span>Vodafone Cash</span></label>
+          <label class="pay-opt"><input type="radio" name="pay" value="InstaPay"><span>InstaPay</span></label>
+        </div><span class="field-err" id="err-pay"></span></div>
+      <div class="field"><label for="cust-note">Notes (optional)</label><textarea id="cust-note" rows="2" placeholder="For example: 8 cameras and an 8-channel recorder"></textarea></div>
+      <div class="quote-preview"><div class="qp-head">Message to be sent</div><pre id="quote-text"></pre></div>
+      <button class="btn btn-primary btn-block" id="send-wa" type="button">Send the quote request on WhatsApp</button>
+      <button class="btn btn-ghost btn-block" id="copy-quote" type="button">Copy the message</button>
+      <p class="small muted" style="margin-top:12px">No online payment — we reply with price and availability on the same number.</p>
+    </aside>
+  </div>
+  <div id="cart-empty" style="display:none;padding-bottom:70px">
+    <div class="empty"><h2>Your list is empty</h2><p>Pick a model from the catalogue and press “Add to list”.</p>
+    <p style="margin-top:16px"><a class="btn btn-primary" href="/en/brands/">Browse the catalogue</a></p></div>
+  </div>
+</div></section>`, { jsonld: [] }));
+
+  write('en/brands/', enShell('Brands — Osha Trade',
+    'CCTV cameras, recorders, access control and networking brands supplied wholesale by Osha Trade, Cairo.',
+    `<section class="block"><div class="wrap">
+  <nav class="crumbs"><a href="/en/">Home</a><span>/</span><span>Brands</span></nav>
+  <div class="sec-head"><div><h2>Brands</h2><p>Each brand is split into categories, and every category lists the models we stock.</p></div></div>
+  <div class="grid grid-cats">${brandCards}</div>
+</div></section>`));
+
+  brands.forEach((b) => {
+    const list = rows.filter((m) => m.brand === b.id);
+    const cats = META.categories.filter((c) => c.brand === b.id && list.some((m) => m.cat === c.id));
+    const catCards = cats.map((c) => {
+      const cl = list.filter((m) => m.cat === c.id);
+      const img = cl.find((m) => imgOk(m.image));
+      return `<a class="card cat-card" href="/en/b/${b.id}/${c.id}/">
+  <div class="cat-img">${img ? `<img class="${blendCls(img.image).trim()}" src="/assets/img/${esc(img.image)}" alt="${esc(c.name_en)}" loading="lazy" decoding="async">` : `<span class="row-ph">${CAM_SVG}</span>`}</div>
+  <div class="cat-body"><div class="kicker">${esc(b.name_en)}</div><h3>${esc(c.name_en)}</h3><p class="small muted">${cl.length} models</p></div>
+</a>`;
+    }).join('');
+    write(`en/b/${b.id}/`, enShell(`${b.name_en} — ${b.h1_ar ? b.name_en : b.name_en} | Osha Trade`,
+      b.tag_en || `${b.name_en} supplied wholesale by Osha Trade, Cairo.`,
+      `<section class="block"><div class="wrap">
+  <nav class="crumbs"><a href="/en/">Home</a><span>/</span><a href="/en/brands/">Brands</a><span>/</span><span>${esc(b.name_en)}</span></nav>
+  <div class="sec-head"><div><h2>${esc(b.name_en)}</h2><p>${esc(b.desc_en || b.tag_en || '')}</p></div></div>
+  <div class="grid grid-cats">${catCards}</div>
+</div></section>`, {
+        jsonld: [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE}/en/` },
+          { '@type': 'ListItem', position: 2, name: 'Brands', item: `${BASE}/en/brands/` },
+          { '@type': 'ListItem', position: 3, name: b.name_en, item: `${BASE}/en/b/${b.id}/` }] }],
+      }));
+
+    cats.forEach((c) => {
+      const cl = list.filter((m) => m.cat === c.id);
+      write(`en/b/${b.id}/${c.id}/`, enShell(`${c.name_en} — ${b.name_en} | Osha Trade`,
+        c.desc_en || `${c.name_en} from ${b.name_en}, supplied wholesale by Osha Trade in Cairo.`,
+        `<section class="block"><div class="wrap">
+  <nav class="crumbs"><a href="/en/">Home</a><span>/</span><a href="/en/brands/">Brands</a><span>/</span><a href="/en/b/${b.id}/">${esc(b.name_en)}</a><span>/</span><span>${esc(c.name_en)}</span></nav>
+  <div class="sec-head"><div><h2>${esc(c.name_en)}</h2><p>${esc(c.desc_en || '')}</p></div><span class="pill">${cl.length} models</span></div>
+  ${note}
+  <div class="grid grid-models">${cl.map(enCard).join('')}</div>
+</div></section>`, {
+          jsonld: [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE}/en/` },
+            { '@type': 'ListItem', position: 2, name: b.name_en, item: `${BASE}/en/b/${b.id}/` },
+            { '@type': 'ListItem', position: 3, name: c.name_en, item: `${BASE}/en/b/${b.id}/${c.id}/` }] }],
+        }));
+    });
+  });
 }

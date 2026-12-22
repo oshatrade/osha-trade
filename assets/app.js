@@ -1,5 +1,8 @@
 (function(){
   var KEY = 'osha-cart-v1';
+  /* one cart, two languages: the page's lang decides every word app.js writes */
+  var EN = (document.documentElement.getAttribute('lang') || 'ar').indexOf('en') === 0;
+  function S(ar, en){ return EN ? en : ar; }
   var WA  = '201015777945';
 
   function read(){
@@ -90,17 +93,17 @@
     list.innerHTML = items.map(function(i){
       var glyph = '<span class="thumb-ph"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="14" width="40" height="24" rx="4"/><path d="M16 14l3-4h10l3 4"/><circle cx="24" cy="26" r="7"/></svg></span>';
       var thumb = glyph + (i.img ? '<img class="' + (i.blend ? 'blend' : '') + '" src="' + i.img + '" alt="" onerror="this.remove()">' : '');
-      var unit = priceOf(i), line = unit ? fmt(unit * (parseInt(i.qty,10)||1)) : 'عند الطلب';
+      var unit = priceOf(i), line = unit ? fmt(unit * (parseInt(i.qty,10)||1)) : S('عند الطلب','On request');
       return '<div class="cart-row">' +
         '<div class="cart-thumb">' + thumb + '</div>' +
         '<div><div class="cart-title">' + i.model + '</div>' +
           '<div class="cart-sub">' + (i.name || '') + (i.brand ? ' — ' + i.brand : '') + '</div>' +
-          '<div class="cart-price">' + (unit ? fmt(unit) + ' ج.م للقطعة' : 'السعر عند الطلب') + ' · الإجمالي: ' + line + '</div></div>' +
+          '<div class="cart-price">' + (unit ? fmt(unit) + S(' ج.م للقطعة',' EGP each') : S('السعر عند الطلب','Price on request')) + S(' · الإجمالي: ',' · Total: ') + line + '</div></div>' +
         '<div class="cart-controls">' +
           '<div class="qty"><button type="button" data-dec="' + i.model + '">−</button>' +
           '<input type="text" inputmode="numeric" value="' + i.qty + '" data-qty="' + i.model + '">' +
           '<button type="button" data-inc="' + i.model + '">+</button></div>' +
-          '<button type="button" class="rm" data-rm="' + i.model + '" title="احذف">✕</button>' +
+          '<button type="button" class="rm" data-rm="' + i.model + '" title="' + S('احذف','Remove') + '">✕</button>' +
         '</div></div>';
     }).join('');
 
@@ -110,7 +113,7 @@
     set('sum-qty', totalQty);
     var total = items.reduce(function(a, i){ return a + (priceOf(i) ? priceOf(i) * (parseInt(i.qty,10)||1) : 0); }, 0);
     var anyPrice = items.some(function(i){ return priceOf(i) > 0; });
-    set('sum-total', anyPrice && total ? fmt(total) + ' ج.م' : 'عند الطلب');
+    set('sum-total', anyPrice && total ? fmt(total) + S(' ج.م',' EGP') : S('عند الطلب','On request'));
     updatePreview();
   }
 
@@ -131,26 +134,26 @@
     var total = items.reduce(function(a, i){ return a + (priceOf(i) ? priceOf(i) * (parseInt(i.qty,10)||1) : 0); }, 0);
     var anyPrice = items.some(function(i){ return priceOf(i) > 0; });
     var L = [];
-    L.push('طلب عرض سعر — أوشا تريد');
-    L.push('التاريخ: ' + stamp);
+    L.push(S('طلب عرض سعر — أوشا تريد','Quotation request — Osha Trade'));
+    L.push(S('التاريخ: ','Date: ') + stamp);
     L.push('');
-    L.push('الاسم: ' + (f.name || '—'));
-    L.push('الموبايل: ' + (f.phone || '—'));
-    L.push('العنوان: ' + (f.addr || '—'));
-    L.push('طريقة الدفع: ' + (f.pay || '—'));
+    L.push(S('الاسم: ','Name: ') + (f.name || '—'));
+    L.push(S('الموبايل: ','Mobile: ') + (f.phone || '—'));
+    L.push(S('العنوان: ','Address: ') + (f.addr || '—'));
+    L.push(S('طريقة الدفع: ','Payment method: ') + (f.pay || '—'));
     L.push('');
-    L.push('الأصناف المطلوبة:');
+    L.push(S('الأصناف المطلوبة:','Items requested:'));
     items.forEach(function(i, n){
       var u = priceOf(i), q = parseInt(i.qty,10) || 1;
       L.push((n+1) + ') ' + i.model + ' — ' + (i.name || ''));
-      L.push('   الكمية: ' + q + ' — ' + (u ? fmt(u) + ' ج.م للقطعة (الإجمالي ' + fmt(u*q) + ' ج.م)' : 'السعر عند الطلب'));
+      L.push(S('   الكمية: ','   Qty: ') + q + ' — ' + (u ? fmt(u) + S(' ج.م للقطعة (الإجمالي ',' EGP each (line total ') + fmt(u*q) + S(' ج.م)',' EGP)') : S('السعر عند الطلب','Price on request')));
     });
     L.push('');
-    L.push('عدد الأصناف: ' + items.length + ' — إجمالي القطع: ' + count(items));
-    L.push('الإجمالي: ' + (anyPrice && total ? fmt(total) + ' ج.م' : 'عند الطلب'));
-    if(f.note){ L.push(''); L.push('ملاحظات: ' + f.note); }
+    L.push(S('عدد الأصناف: ','Models: ') + items.length + S(' — إجمالي القطع: ',' — total pieces: ') + count(items));
+    L.push(S('الإجمالي: ','Total: ') + (anyPrice && total ? fmt(total) + S(' ج.م',' EGP') : S('عند الطلب','On request')));
+    if(f.note){ L.push(''); L.push(S('ملاحظات: ','Notes: ') + f.note); }
     L.push('');
-    L.push('محتاج عرض سعر وتوافر — شكرًا.');
+    L.push(S('محتاج عرض سعر وتوافر — شكرًا.','Please send price and availability — thank you.'));
     return L.join('\n');
   }
 
@@ -164,13 +167,13 @@
     var digits = f.phone.replace(/[^0-9]/g, '');
     var pErr = document.getElementById('err-phone'), aErr = document.getElementById('err-addr');
     var phoneOk = /^(20)?01[0-9]{9}$/.test(digits) || /^01[0-9]{9}$/.test(digits);
-    if(pErr){ pErr.textContent = phoneOk ? '' : 'اكتب رقم موبايل مصري صحيح — 11 رقم يبدأ بـ 01'; }
+    if(pErr){ pErr.textContent = phoneOk ? '' : S('اكتب رقم موبايل مصري صحيح — 11 رقم يبدأ بـ 01','Enter a valid Egyptian mobile number — 11 digits starting 01'); }
     if(!phoneOk) ok = false;
     var addrOk = f.addr.length >= 10;
-    if(aErr){ aErr.textContent = addrOk ? '' : 'اكتب العنوان بالتفصيل — المحافظة والشارع على الأقل'; }
+    if(aErr){ aErr.textContent = addrOk ? '' : S('اكتب العنوان بالتفصيل — المحافظة والشارع على الأقل','Enter the full address — governorate and street at least'); }
     if(!addrOk) ok = false;
     var payErr = document.getElementById('err-pay');
-    if(!f.pay){ if(payErr) payErr.textContent = 'اختار طريقة الدفع'; ok = false; }
+    if(!f.pay){ if(payErr) payErr.textContent = S('اختار طريقة الدفع','Choose a payment method'); ok = false; }
     else if(payErr){ payErr.textContent = ''; }
     return ok;
   }
@@ -204,8 +207,8 @@
     var b = ev.target.closest('#send-wa');
     if(!b) return;
     ev.preventDefault();
-    if(!read().length){ toast('السلة فاضية — ضيف موديل الأول'); return; }
-    if(!validate()){ toast('راجع رقم الموبايل والعنوان'); return; }
+    if(!read().length){ toast(S('السلة فاضية — ضيف موديل الأول','Your list is empty — add a model first')); return; }
+    if(!validate()){ toast(S('راجع رقم الموبايل والعنوان','Check the mobile number and the address')); return; }
     var url = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(buildMessage());
     window.open(url, '_blank');
     track('quote_request', { payment_method: payKey() });
@@ -216,7 +219,7 @@
     if(!c) return;
     ev.preventDefault();
     var text = buildMessage();
-    var done = function(){ toast('تم نسخ الرسالة'); track('quote_request', { payment_method: payKey() }); };
+    var done = function(){ toast(S('تم نسخ الرسالة','Message copied')); track('quote_request', { payment_method: payKey() }); };
     if(navigator.clipboard && navigator.clipboard.writeText){
       navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text); done(); });
     } else { fallbackCopy(text); done(); }
