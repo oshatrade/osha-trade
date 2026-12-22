@@ -805,3 +805,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .why{padding:18px 18px 20px}
 .why h3{font-size:15px;margin:0 0 6px}
 .why p{margin:0;font-size:13px;color:var(--muted);line-height:1.75}
+
+/* mobile: board 1 in the hero, board 2 follows under it; the wide board is hidden */
+.hero-board-m2{display:none}
+@media (max-width:700px){
+  .hero-board-m2{display:block;width:100%;height:auto;max-width:var(--max);margin:10px auto 0;border-radius:var(--r-sm);background:#fff}
+}

@@ -322,9 +322,7 @@ function heroBoard(all) {
   const wide = 'hero-board-ar.webp';
   const wide2 = 'hero-board-ar-2x.webp';
   const tall = 'hero-board-ar-m.webp';
-  const lines = (all || []).filter((m) => m.brand === 'uniview');
-  const cats = [...new Set(lines.map((m) => m.cat))].map((c) => (CATS['uniview|' + c] || [c, ''])[0]);
-  const alt = cats.length ? `لوحة خطوط يونيفيو: ${cats.join('، ')}` : 'خطوط يونيفيو المتاحة للتوريد';
+  const alt = 'لوحة خطوط يونيفيو: كاميرات IP، كاميرات أنالوج، كاميرات PTZ، كاميرات حرارية، مسجلات NVR، مسجلات XVR، أكسس كنترول، إنتركم، سويتشات، Edge، كاميرات مقاومة للانفجار';
   if (imgOk(wide)) {
     const d1 = webpSize(imgPath(wide));
     const d2 = imgOk(wide2) ? webpSize(imgPath(wide2)) : null;
@@ -334,8 +332,9 @@ function heroBoard(all) {
     <div class="wrap">
       <picture>
         ${imgOk(tall) ? `<source media="(max-width:700px)" srcset="/assets/img/${tall}">` : ''}
-        <img src="/assets/img/${wide}" srcset="${srcset}" sizes="(max-width:1240px) 100vw, 1180px" alt="${esc(alt)}" width="${d1 ? d1[0] : 2400}" height="${d1 ? d1[1] : 1350}" decoding="async" fetchpriority="high">
+        <img class="hero-board-wide" src="/assets/img/${wide}" srcset="${srcset}" sizes="(max-width:1240px) 100vw, 1180px" alt="${esc(alt)}" width="${d1 ? d1[0] : 2400}" height="${d1 ? d1[1] : 1350}" decoding="async" fetchpriority="high">
       </picture>
+      ${imgOk('hero-board-ar-m2.webp') ? `<img class="hero-board-m2" src="/assets/img/hero-board-ar-m2.webp" alt="تكملة لوحة الخطوط: أكسس كنترول، إنتركم، سويتشات، Edge، كاميرات مقاومة للانفجار" width="1080" height="1620" loading="lazy" decoding="async">` : ''}
       <div class="hero-board-foot">
         <span class="hero-board-cap">${esc(alt)}</span>
         <a class="btn btn-ghost btn-sm" href="/b/uniview/">كل موديلات يونيفيو</a>
