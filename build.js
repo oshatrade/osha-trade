@@ -889,14 +889,14 @@ function buildEn(rows, brandsWithModels) {
     const b = brandOf[id] || { name_en: id };
     const list = rows.filter((m) => m.brand === id);
     const img = firstImg(list);
-    return card(`/en/b/${id}/`, 'Brand', b.name_en, `${list.length} models`, img);
+    return card(`/en/b/${id}/`, 'Brand', b.name_en, `${plural(list.length, 'model', 'models')}`, img);
   }).join('');
 
   const catBand = cats.filter((c) => rows.some((m) => m.brand === c.brand && m.cat === c.id)).map((c) => {
     const list = rows.filter((m) => m.brand === c.brand && m.cat === c.id);
     const img = firstImg(list);
     const b = brandOf[c.brand] || { name_en: c.brand };
-    return card(`/en/b/${c.brand}/${c.id}/`, b.name_en, c.name_en, `${list.length} models`, img);
+    return card(`/en/b/${c.brand}/${c.id}/`, b.name_en, c.name_en, `${plural(list.length, 'model', 'models')}`, img);
   }).join('');
 
   const html = `<!doctype html>
@@ -1031,6 +1031,8 @@ ${heroBanner('en')}
 /* ---------------- English brand + category pages (/en/b/...) ----------------
    Model names and chips exist in English; spec sheets do not yet, so the cards
    say so plainly instead of handing an English visitor Arabic specs unannounced. */
+function plural(n, one, many) { return `${n} ${n === 1 ? one : many}`; }
+
 function enShell(title, desc, body, opts) {
   opts = opts || {};
   return `<!doctype html>
@@ -1156,7 +1158,7 @@ function buildEnPages(rows) {
     'Every model Osha Trade stocks: Uniview, ZKTeco, TP-Link, Tapo and Mercusys, with the model code and key figures.',
     `<section class="block" style="border-bottom:0"><div class="wrap">
   <nav class="crumbs"><a href="/en/">Home</a><span>/</span><span>All models</span></nav>
-  <div class="page-head"><h1>All models</h1><p>${rows.length} models across ${brands.length} brands. Prices are quoted on WhatsApp.</p></div>
+  <div class="page-head"><h1>All models</h1><p>${plural(rows.length, 'model', 'models')} across ${brands.length} brands. Prices are quoted on WhatsApp.</p></div>
   <div class="filterbar"><input id="model-filter" type="search" placeholder="Model code, name or brand…" aria-label="Filter models"></div>
   ${note}
   <div class="grid grid-models" id="en-models">${rows.map(enCard).join('')}</div>
@@ -1268,7 +1270,7 @@ function buildEnPages(rows) {
       const img = cl.find((m) => imgOk(m.image));
       return `<a class="card cat-card" href="/en/b/${b.id}/${c.id}/">
   <div class="cat-img">${img ? `<img class="${blendCls(img.image).trim()}" src="/assets/img/${esc(img.image)}" alt="${esc(c.name_en)}" loading="lazy" decoding="async">` : `<span class="row-ph">${CAM_SVG}</span>`}</div>
-  <div class="cat-body"><div class="kicker">${esc(b.name_en)}</div><h3>${esc(c.name_en)}</h3><p class="small muted">${cl.length} models</p></div>
+  <div class="cat-body"><div class="kicker">${esc(b.name_en)}</div><h3>${esc(c.name_en)}</h3><p class="small muted">${plural(cl.length, 'model', 'models')}</p></div>
 </a>`;
     }).join('');
     write(`en/b/${b.id}/`, enShell(`${b.name_en} — ${b.h1_ar ? b.name_en : b.name_en} | Osha Trade`,
@@ -1290,7 +1292,7 @@ function buildEnPages(rows) {
         c.desc_en || `${c.name_en} from ${b.name_en}, supplied wholesale by Osha Trade in Cairo.`,
         `<section class="block"><div class="wrap">
   <nav class="crumbs"><a href="/en/">Home</a><span>/</span><a href="/en/brands/">Brands</a><span>/</span><a href="/en/b/${b.id}/">${esc(b.name_en)}</a><span>/</span><span>${esc(c.name_en)}</span></nav>
-  <div class="sec-head"><div><h2>${esc(c.name_en)}</h2><p>${esc(c.desc_en || '')}</p></div><span class="pill">${cl.length} models</span></div>
+  <div class="sec-head"><div><h2>${esc(c.name_en)}</h2><p>${esc(c.desc_en || '')}</p></div><span class="pill">${plural(cl.length, 'model', 'models')}</span></div>
   ${note}
   <div class="grid grid-models">${cl.map(enCard).join('')}</div>
 </div></section>`, {

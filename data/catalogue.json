@@ -8,7 +8,7 @@
    "tag_en": "Authorised Uniview (UNV) distributor — IP cameras, HD analog cameras, NVR and XVR recorders",
    "tag_ar": "موزع معتمد يونيفيو (UNV) — كاميرات IP وكاميرات أنالوج HD وأجهزة تسجيل NVR وXVR",
    "desc_en": "Authorised Uniview (UNV) distributor. The full line: 5MP IP cameras, analog turret and bullet cameras with TVI/AHD/CVI/CVBS output, and NVR/XVR recorders from 4 to 32 channels.",
-   "desc_ar": "موزع معتمد يونيفيو (UNV). خط يوني فيو الكامل: كاميرات IP بدقة 5 ميجابكسل، كاميرات توريت وبوليت أنالوج بخرج TVI/AHD/CVI/CVBS، وأجهزة تسجيل NVR وDVR هجينة من 4 قنوات لحد 32 قناة."
+   "desc_ar": "موزع معتمد يونيفيو (UNV). خط يوني فيو الكامل: كاميرات IP بدقة 5 ميجابكسل، كاميرات توريت وبوليت أنالوج بخرج TVI/AHD/CVI/CVBS، وأجهزة تسجيل NVR وDVR هجينة من 8 قنوات لحد 32 قناة."
   },
   {
    "id": "zkteco",
@@ -57,8 +57,8 @@
    "brand": "uniview",
    "name_ar": "كاميرات IP",
    "name_en": "IP Cameras",
-   "desc_ar": "كاميرات شبكة بدقة 5 ميجابكسل، PoE، تسجيل على كارت ميموري أو على الـNVR.",
-   "desc_en": "Network cameras at 5MP with PoE, recording to a memory card or to the NVR."
+   "desc_ar": "كاميرات شبكة بدقة 2 و5 ميجابكسل، PoE، تسجيل على كارت ميموري أو على الـNVR.",
+   "desc_en": "Network cameras at 2MP and 5MP with PoE, recording to a memory card or to the NVR."
   },
   {
    "id": "hd-cameras",
@@ -72,17 +72,17 @@
    "id": "nvr",
    "brand": "uniview",
    "name_ar": "أجهزة تسجيل NVR",
-   "name_en": "NVR Recorders",
-   "desc_ar": "أجهزة التسجيل شبكة لتسجيل كاميرات IP — من 4 قنوات لحد 32 قناة.",
-   "desc_en": "Network recorders for IP cameras, from 4 channels up to 32."
+   "name_en": "Network Video Recorders (NVR)",
+   "desc_ar": "أجهزة التسجيل شبكة لتسجيل كاميرات IP — من 8 قنوات لحد 32 قناة.",
+   "desc_en": "Network recorders for IP cameras, from 8 to 32 channels."
   },
   {
    "id": "xvr",
    "brand": "uniview",
    "name_ar": "أجهزة تسجيل هجينة (XVR)",
-   "name_en": "Hybrid DVR Recorders (XVR)",
+   "name_en": "Hybrid DVRs (XVR)",
    "desc_ar": "أجهزة تسجيل هجينة تجمع الكاميرات الأنالوج وكاميرات IP على جهاز واحد.",
-   "desc_en": "Hybrid DVR recorders that take analog cameras and IP cameras on one box."
+   "desc_en": "Hybrid DVR recorders that take analog cameras and IP cameras in one unit."
   },
   {
    "id": "time-attendance",
@@ -113,8 +113,8 @@
    "brand": "tplink",
    "name_ar": "راوترات",
    "name_en": "Routers",
-   "desc_ar": "راوترات لاسلكية وراوترات ADSL/VDSL.",
-   "desc_en": "Wireless routers and ADSL/VDSL routers."
+   "desc_ar": "راوتر ADSL/VDSL واي فاي.",
+   "desc_en": "A VDSL/ADSL modem router with Wi-Fi."
   },
   {
    "id": "extenders",
@@ -138,7 +138,7 @@
    "name_ar": "كروت واي فاي USB",
    "name_en": "USB Wi-Fi Adapters",
    "desc_ar": "كروت واي فاي USB لتوصيل الكمبيوتر بشبكة لاسلكية.",
-   "desc_en": "USB Wi-Fi adapters and network adapters."
+   "desc_en": "USB Wi-Fi adapters for laptops and desktops."
   },
   {
    "id": "cameras",
@@ -153,8 +153,8 @@
    "brand": "mercusys",
    "name_ar": "راوترات",
    "name_en": "Routers",
-   "desc_ar": "راوترات واي فاي مزدوجة النطاق من ميركوسيس.",
-   "desc_en": "Mercusys dual-band Wi-Fi routers."
+   "desc_ar": "راوتر واي فاي مزدوج النطاق من ميركوسيس.",
+   "desc_en": "Mercusys dual-band Wi-Fi router."
   },
   {
    "id": "switches",
@@ -169,8 +169,8 @@
    "brand": "mercusys",
    "name_ar": "كروت واي فاي USB",
    "name_en": "USB Wi-Fi Adapters",
-   "desc_ar": "كروت واي فاي USB نانو من ميركوسيس.",
-   "desc_en": "Mercusys USB Wi-Fi adapters."
+   "desc_ar": "كارت واي فاي USB نانو من ميركوسيس.",
+   "desc_en": "Mercusys USB Wi-Fi adapter."
   }
  ],
  "models": [
@@ -5172,9 +5172,14 @@
      "value": "10/100 ميجا نصف مزدوج — 20/200 ميجا كامل مزدوج"
     },
     {
-     "label_ar": "السعة",
-     "label_en": "Capacity",
-     "value": "جدول عناوين MAC بحجم 2K — Jumbo Frame 2 KB"
+     "label_ar": "جدول العناوين",
+     "label_en": "MAC address table",
+     "value": "جدول عناوين MAC بحجم 2K"
+    },
+    {
+     "label_ar": "حجم الإطار",
+     "label_en": "Jumbo frame",
+     "value": "حجم الإطار 2 KB"
     },
     {
      "label_ar": "الطاقة",
@@ -5258,9 +5263,14 @@
      "value": "10/100 ميجا نصف مزدوج — 20/200 ميجا كامل مزدوج"
     },
     {
-     "label_ar": "السعة",
-     "label_en": "Capacity",
-     "value": "جدول عناوين MAC بحجم 2K — Jumbo Frame 2 KB"
+     "label_ar": "جدول العناوين",
+     "label_en": "MAC address table",
+     "value": "جدول عناوين MAC بحجم 2K"
+    },
+    {
+     "label_ar": "حجم الإطار",
+     "label_en": "Jumbo frame",
+     "value": "حجم الإطار 2 KB"
     },
     {
      "label_ar": "الطاقة",
@@ -5430,9 +5440,14 @@
      "value": "10/100/1000 ميجا نصف مزدوج — 20/200/2000 ميجا كامل مزدوج"
     },
     {
-     "label_ar": "السعة",
-     "label_en": "Capacity",
-     "value": "جدول عناوين MAC بحجم 8K — Jumbo Frame 9 KB — توصيل Store and Forward"
+     "label_ar": "جدول العناوين",
+     "label_en": "MAC address table",
+     "value": "جدول عناوين MAC بحجم 8K"
+    },
+    {
+     "label_ar": "حجم الإطار",
+     "label_en": "Jumbo frame",
+     "value": "حجم الإطار 9 KB — توصيل Store and Forward"
     },
     {
      "label_ar": "الوظائف",
@@ -5526,9 +5541,14 @@
      "value": "10/100/1000 ميجا نصف مزدوج و20/200/2000 كامل مزدوج"
     },
     {
-     "label_ar": "السعة",
-     "label_en": "Capacity",
-     "value": "جدول عناوين MAC بحجم 4K — Jumbo Frame 9 KB"
+     "label_ar": "جدول العناوين",
+     "label_en": "MAC address table",
+     "value": "جدول عناوين MAC بحجم 4K"
+    },
+    {
+     "label_ar": "حجم الإطار",
+     "label_en": "Jumbo frame",
+     "value": "حجم الإطار 9 KB"
     },
     {
      "label_ar": "الطاقة",

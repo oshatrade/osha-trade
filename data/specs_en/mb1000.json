@@ -1,0 +1,102 @@
+{
+ "doc": "MB1000",
+ "pdf": "ds/zk/mb1000.pdf",
+ "rows": [
+  [
+   "Face Capacity",
+   "2,000"
+  ],
+  [
+   "Fingerprint Capacity",
+   "3,000"
+  ],
+  [
+   "ID Card Capacity",
+   "3,000"
+  ],
+  [
+   "Record Capacity",
+   "100,000"
+  ],
+  [
+   "Display",
+   "2.8-inch TFT Screen"
+  ],
+  [
+   "Communication",
+   "RS232/485, TCP/IP, USB -Host"
+  ],
+  [
+   "Access Control Interface for",
+   "Lock, Door Sensor, Exit Button, Alarm"
+  ],
+  [
+   "Wiegand Signal",
+   "Output"
+  ],
+  [
+   "Optional Functions",
+   "ID/MF, WDMS"
+  ],
+  [
+   "Power Supply",
+   "DC 12V 3A"
+  ],
+  [
+   "Operating Temp.",
+   "0 °C- 45 °C"
+  ],
+  [
+   "Operating Humidity",
+   "20%-80%"
+  ],
+  [
+   "Dimension",
+   "173.0×159.0×36.1mm (Length×Width×Thickness)"
+  ],
+  [
+   "Net Weight",
+   "490 g"
+  ],
+  [
+   "Configuration",
+   "Dimensions"
+  ],
+  [
+   "ZKTime.Net 3.0",
+   "ZKTime.Net 3.0"
+  ],
+  [
+   "PC",
+   "PC"
+  ],
+  [
+   "OFF",
+   "485A"
+  ],
+  [
+   "Lock",
+   "Exit Button"
+  ],
+  [
+   "NC1",
+   "NC2"
+  ],
+  [
+   "COM1",
+   "COM2"
+  ],
+  [
+   "NO1",
+   "NO2"
+  ],
+  [
+   "Silkbio-100TC",
+   "USB Key"
+  ],
+  [
+   "www.zkteco.com",
+   "only and may be the trademarks of their respective owners. All specifications are subject to"
+  ]
+ ]
+}

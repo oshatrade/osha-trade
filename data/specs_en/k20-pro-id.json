@@ -1,0 +1,50 @@
+{
+ "doc": "K20 Pro",
+ "pdf": "ds/zk/k20pro-eg.pdf",
+ "rows": [
+  [
+   "Display",
+   "2.8-inch TFT Screen"
+  ],
+  [
+   "Fingerprint Capacity",
+   "3,000"
+  ],
+  [
+   "Card Capacity",
+   "3,000 (optional SSR:1,000)"
+  ],
+  [
+   "Transaction Capacity",
+   "200,000"
+  ],
+  [
+   "Communication",
+   "TCP/IP, USB-host"
+  ],
+  [
+   "Optional Functions",
+   "ID/IC Card, SSR, external bell"
+  ],
+  [
+   "Power Supply",
+   "DC 12V/1.5A"
+  ],
+  [
+   "Operating Temperature",
+   "0°C to 45°C"
+  ],
+  [
+   "Operating Humidity",
+   "20% to 80%"
+  ],
+  [
+   "Dimensions (mm)",
+   "183.8*135*47.76 (L*W*T)"
+  ],
+  [
+   "www.zkteco-wa.com",
+   "Email: enquiry@zkteco-wa.com"
+  ]
+ ]
+}

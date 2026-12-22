@@ -1,0 +1,26 @@
+{
+ "doc": "LX17",
+ "pdf": "ds/zk/lx17.pdf",
+ "rows": [
+  [
+   "User Capacity",
+   "500"
+  ],
+  [
+   "Fingerprint Capacity",
+   "500"
+  ],
+  [
+   "Power Supply",
+   "5V 800mA"
+  ],
+  [
+   "Communication",
+   "USB Host/Client"
+  ],
+  [
+   "Dimension(W*H*T)",
+   "185*140*30mm"
+  ]
+ ]
+}

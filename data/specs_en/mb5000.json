@@ -1,0 +1,58 @@
+{
+ "doc": "MB5000",
+ "pdf": "ds/zk/mb5000.pdf",
+ "rows": [
+  [
+   "Face Capacity",
+   "1,500"
+  ],
+  [
+   "Fingerprint Capacity",
+   "2,000"
+  ],
+  [
+   "Card Capacity",
+   "2,000"
+  ],
+  [
+   "Record Capacity",
+   "100,000"
+  ],
+  [
+   "Display",
+   "2.8-inch TFT Screen"
+  ],
+  [
+   "Communication",
+   "TCP/IP, USB-Host, Wi-Fi (Optional)"
+  ],
+  [
+   "Interface for Access Control",
+   "3rd Party Electric Lock, Exit Button, Alarm"
+  ],
+  [
+   "Power Supply",
+   "DC 12V 1.5A"
+  ],
+  [
+   "Verification Speed",
+   "≤ 1Sec."
+  ],
+  [
+   "Operating Temp",
+   "0°c - 45°c"
+  ],
+  [
+   "Operating Humidity",
+   "20% - 80%"
+  ],
+  [
+   "Dimension",
+   "167.5 x 148.8 x 32.2 mm (Length*Width*Thickness)"
+  ],
+  [
+   "Dimensions",
+   "Configuration"
+  ]
+ ]
+}

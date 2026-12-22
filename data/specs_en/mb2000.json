@@ -1,0 +1,74 @@
+{
+ "doc": "MB2000",
+ "pdf": "ds/zk/mb2000.pdf",
+ "rows": [
+  [
+   "Face Capacity",
+   "2,000"
+  ],
+  [
+   "Fingerprint Capacity",
+   "3,000"
+  ],
+  [
+   "ID Card Capacity",
+   "3,000"
+  ],
+  [
+   "Algorithm",
+   "ZKFinger 10.0 / ZKFace 7.0"
+  ],
+  [
+   "Record Capacity",
+   "100,000"
+  ],
+  [
+   "Display",
+   "2.8-inch TFT Screen"
+  ],
+  [
+   "Communication",
+   "TCP/IP, USB-Host, Wi-Fi(Optional)"
+  ],
+  [
+   "Access Control Interface for",
+   "Lock, Door Sensor, Exit Button, Alarm"
+  ],
+  [
+   "Optional Functions",
+   "ID/MF, WDMS"
+  ],
+  [
+   "Power Supply",
+   "DC 12V 1.5A"
+  ],
+  [
+   "Operating Temp.",
+   "0 °C- 45 °C"
+  ],
+  [
+   "Operating Humidity",
+   "20%-80%"
+  ],
+  [
+   "Dimension",
+   "180 x 154 x 34.2 mm"
+  ],
+  [
+   "Configuration",
+   "Dimensions"
+  ],
+  [
+   "Lock",
+   "Exit Button"
+  ],
+  [
+   "MB2000",
+   "USB Key"
+  ],
+  [
+   "www.zkteco.com",
+   "only and may be the trademarks of their respective owners. All specifications are subject to"
+  ]
+ ]
+}

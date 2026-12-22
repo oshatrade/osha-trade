@@ -1,0 +1,34 @@
+{
+ "doc": "K60 Pro",
+ "pdf": "ds/zk/k60pro.pdf",
+ "rows": [
+  [
+   "Display",
+   "2.8-inch TFT Screen"
+  ],
+  [
+   "Fingerprint Capacity",
+   "3,000"
+  ],
+  [
+   "Transaction Capacity",
+   "200,000"
+  ],
+  [
+   "Standard Functions",
+   "bell, DNS , T9 input, 9-digit User ID,"
+  ],
+  [
+   "Optional Functions",
+   "External bell"
+  ],
+  [
+   "Operating Humidity",
+   "20% to 80%"
+  ],
+  [
+   "Dimensions (mm)",
+   "183.8*135*48.6 (L*W*T)"
+  ]
+ ]
+}

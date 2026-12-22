@@ -1,0 +1,78 @@
+{
+ "doc": "MB20-VL",
+ "pdf": "ds/zk/mb20vl.pdf",
+ "rows": [
+  [
+   "Display",
+   "2.8-inch TFT Screen"
+  ],
+  [
+   "Face Capacity",
+   "100 (Optional:800)"
+  ],
+  [
+   "Fingerprint Capacity",
+   "500 (Optional:800)"
+  ],
+  [
+   "Card Capacity",
+   "500 (Optional),Max.800"
+  ],
+  [
+   "Transactions",
+   "50,000 (Optional:150,000)"
+  ],
+  [
+   "Communication",
+   "TCP/IP, USB Host, WiFi (Optional)"
+  ],
+  [
+   "Hardware",
+   "1GHz Dual-Core CPU, 256MB RAM/256MB Flash, 1MP Binocular Camera"
+  ],
+  [
+   "Operation System",
+   "Linux"
+  ],
+  [
+   "Access Control Interface",
+   "3rd Party Electric Lock, Door Sensor, Exit Button"
+  ],
+  [
+   "Optional Functions",
+   "125kHz ID Card (EM) / 13.56MHz IC Card, WiFi"
+  ],
+  [
+   "Biometrics Algorithm",
+   "ZKLiveFace V3.5 / ZKFinger V10.0"
+  ],
+  [
+   "Facial Recognition Speed",
+   "≤1s"
+  ],
+  [
+   "Power Supply",
+   "5V 2A"
+  ],
+  [
+   "Working Humidity",
+   "20% to 80%"
+  ],
+  [
+   "Working Temperature",
+   "0°C to 45°C"
+  ],
+  [
+   "Dimensions (W*H*D)",
+   "161.93*152.93*31.50 (mm)"
+  ],
+  [
+   "Supported Software",
+   "ZKBio Access IVS (T&A)"
+  ],
+  [
+   "USB Host",
+   "Exit Button"
+  ]
+ ]
+}

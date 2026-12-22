@@ -1,0 +1,38 @@
+{
+ "doc": "K50 Pro",
+ "pdf": "ds/zk/k50pro.pdf",
+ "rows": [
+  [
+   "Display",
+   "2.8-inch TFT Screen"
+  ],
+  [
+   "Fingerprint Capacity",
+   "3,000"
+  ],
+  [
+   "Transaction Capacity",
+   "100,000"
+  ],
+  [
+   "Standard Functions",
+   "bell, T9 input, 9-digit User ID, Simple"
+  ],
+  [
+   "Optional Functions",
+   "External bell"
+  ],
+  [
+   "Power Supply",
+   "DC 5V/0.8A"
+  ],
+  [
+   "Operating Humidity",
+   "20% to 80%"
+  ],
+  [
+   "Dimensions (mm)",
+   "138*183*45.5 (L*W*T)"
+  ]
+ ]
+}
