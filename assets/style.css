@@ -849,3 +849,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 /* footer lockup fits the column at every width (the English SVG is 2400x226) */
 .foot-logo{max-width:180px;height:auto}
 @media (max-width:700px){ .foot-logo{max-width:150px} }
+
+/* two equal product columns on phones: minmax(0,1fr) so a wide chip row cannot stretch a column */
+.grid-models>*{min-width:0}
+@media (max-width:700px){ .grid-models{grid-template-columns:repeat(2,minmax(0,1fr))} }
