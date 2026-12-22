@@ -841,3 +841,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 /* English footer bottom line: two spans, kept apart */
 .foot-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px;margin-top:22px;padding-top:16px;
   border-top:1px solid rgba(244,242,236,.14);font-size:12.5px;color:rgba(244,242,236,.62)}
+
+/* no card may cut a chip or a spec mid-word: let the row wrap instead of ellipsing */
+.model-specs{white-space:normal;overflow:visible;text-overflow:clip}
+.model-card .chips{display:flex;flex-wrap:wrap;gap:5px}
+.model-card .chips .chip{white-space:nowrap}
+/* footer lockup fits the column at every width (the English SVG is 2400x226) */
+.foot-logo{max-width:180px;height:auto}
+@media (max-width:700px){ .foot-logo{max-width:150px} }

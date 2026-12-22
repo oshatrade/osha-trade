@@ -934,11 +934,11 @@ function buildEn(rows, brandsWithModels) {
     <a class="brandmark" href="/en/"><img src="/assets/img/logo-en-white.svg" alt="Osha Trade" width="132" height="34"></a>
     <nav class="nav">
       <a href="/en/">Home</a>
-      <a href="/brands/">Brands</a>
-      <a href="/models/">All models</a>
-      <a href="/contact/">Contact</a>
+      <a href="/en/brands/">Brands</a>
+      <a href="/en/models/">All models</a>
+      <a href="/en/contact/">Contact</a>
     </nav>
-    <form class="searchbox" action="/models/" method="get" role="search">
+    <form class="searchbox" action="/en/models/" method="get" role="search">
       <input type="search" name="q" placeholder="Model code — e.g. IPC2315" aria-label="Search by model code">
       <button type="submit" aria-label="Search">Search</button>
     </form>
@@ -949,11 +949,11 @@ function buildEn(rows, brandsWithModels) {
   </div>
   <nav class="mobile-menu" data-menu>
     <a href="/en/">Home</a>
-    <a href="/brands/">Brands</a>
-    <a href="/models/">All models</a>
-    <a href="/cart/">Quote list</a>
-    <a href="/contact/">Contact</a>
-    <form class="mm-search" action="/models/" method="get" role="search">
+    <a href="/en/brands/">Brands</a>
+    <a href="/en/models/">All models</a>
+    <a href="/en/cart/">Quote list</a>
+    <a href="/en/contact/">Contact</a>
+    <form class="mm-search" action="/en/models/" method="get" role="search">
       <input type="search" name="q" placeholder="Model code" aria-label="Search by model code">
       <button type="submit">Search</button>
     </form>
@@ -1132,7 +1132,7 @@ function buildEnPages(rows) {
   <div class="model-body">
     <div class="model-code">${esc(m.model)}</div>
     <h3 class="model-name"><a href="${modelUrl(m)}">${esc(m.name_en || m.model)}</a></h3>
-    <div class="model-specs">${chips}</div>
+    <div class="chips">${chips}</div>
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="${modelUrl(m)}">Full specifications</a></div>
   </div>
@@ -1150,6 +1150,29 @@ function buildEnPages(rows) {
   <div class="cat-body"><div class="kicker">Brand</div><h3>${esc(b.name_en)}</h3><p class="small muted">${esc(b.tag_en || '')}</p></div>
 </a>`;
   }).join('');
+
+  write('en/models/', enShell('All models — Osha Trade',
+    'Every model Osha Trade stocks: Uniview, ZKTeco, TP-Link, Tapo and Mercusys, with the model code and key figures.',
+    `<section class="block" style="border-bottom:0"><div class="wrap">
+  <nav class="crumbs"><a href="/en/">Home</a><span>/</span><span>All models</span></nav>
+  <div class="page-head"><h1>All models</h1><p>${rows.length} models across ${brands.length} brands. Prices are quoted on WhatsApp.</p></div>
+  ${note}
+  <div class="grid grid-models">${rows.map(enCard).join('')}</div>
+</div></section>`));
+
+  write('en/contact/', enShell('Contact — Osha Trade',
+    'Phone, WhatsApp and address for Osha Trade, wholesale supplier of CCTV and security systems in Bab El Louk, Downtown Cairo.',
+    `<section class="block" style="border-bottom:0"><div class="wrap">
+  <nav class="crumbs"><a href="/en/">Home</a><span>/</span><span>Contact</span></nav>
+  <div class="page-head"><h1>Contact</h1><p>For orders, prices and availability.</p></div>
+  <div class="info-grid">
+    <div class="info"><span>Phone</span><b dir="ltr"><a href="tel:${PHONE_LOCAL}">${PHONE_LOCAL}</a></b></div>
+    <div class="info"><span>WhatsApp</span><b><a href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">Send a message</a></b></div>
+    <div class="info"><span>Address</span><b>Bab El Louk, Downtown Cairo, Egypt</b></div>
+  </div>
+  <p class="muted" style="margin-top:26px;max-width:70ch">Osha Trade is an authorised Uniview (UNV) distributor and supplies CCTV cameras and security systems to dealers, distributors and contractors. Prices are sent as a written quotation on WhatsApp, based on the models and quantities you ask for.</p>
+  <p style="margin-top:22px"><a class="btn btn-primary" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">Ask for a price on WhatsApp</a></p>
+</div></section>`));
 
   write('en/cart/', enShell('Quote list — Osha Trade',
     'Build a quote list of Osha Trade models and send it on WhatsApp. No online payment; we reply with price and availability.', `
