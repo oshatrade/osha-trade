@@ -163,6 +163,19 @@ function webpSize(file) {
   return null;
 }
 
+function webpHasAlpha(file) {
+  try {
+    const b = fs.readFileSync(file);
+    if (b.toString('ascii', 0, 4) !== 'RIFF') return false;
+    const fmt = b.toString('ascii', 12, 16);
+    if (fmt === 'VP8X') return !!(b[20] & 0x10);
+    if (fmt === 'VP8L') return true;
+    return false;
+  } catch (e) { return false; }
+}
+/* only opaque files (white ground baked in) get multiply; transparent renders are left alone */
+const blendCls = (f) => (f && !webpHasAlpha(imgPath(f)) ? ' blend' : '');
+
 const imgPath = (f) => path.join(ROOT, 'assets', 'img', f);
 const imgOk = (f) => !!f && fs.existsSync(imgPath(f));
 
@@ -276,7 +289,7 @@ function mediaBlock(m, cls) {
   if (imgOk(m.image)) {
     const dim = webpSize(imgPath(m.image));
     const wh = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
-    return `<div class="${cls}"><img src="/assets/img/${esc(m.image)}" alt="${esc(m.model)} — ${esc(m.name_ar)}" loading="lazy" decoding="async"${wh}></div>`;
+    return `<div class="${cls}"><img class="${blendCls(m.image).trim()}" src="/assets/img/${esc(m.image)}" alt="${esc(m.model)} — ${esc(m.name_ar)}" loading="lazy" decoding="async"${wh}></div>`;
   }
   return `<div class="${cls}"><div class="media-ph">${CAM_SVG}<span>صورة قريبًا</span></div></div>`;
 }
@@ -291,7 +304,7 @@ function catCard(b, c, count, all) {
   const dim = img ? webpSize(imgPath(img)) : null;
   return `<a class="card cat-card" href="/b/${b}/${c}/">
   <div class="cat-img">${img
-    ? `<img src="/assets/img/${esc(img)}" alt="${esc((CATS[b + '|' + c] || [c, ''])[0])}" loading="eager" fetchpriority="high" decoding="sync"${dim ? ` width="${dim[0]}" height="${dim[1]}"` : ''}>`
+    ? `<img class="${blendCls(img).trim()}" src="/assets/img/${esc(img)}" alt="${esc((CATS[b + '|' + c] || [c, ''])[0])}" loading="eager" fetchpriority="high" decoding="sync"${dim ? ` width="${dim[0]}" height="${dim[1]}"` : ''}>`
     : `<span class="row-ph">${CAM_SVG}</span>`}</div>
   <div class="cat-body"><div class="kicker">${esc(BRANDS[b] ? BRANDS[b].en : b)}</div>
   <h3>${esc((CATS[b + '|' + c] || [c, ''])[0])}</h3></div>
