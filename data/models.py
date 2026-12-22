@@ -87,7 +87,7 @@ LB = dict(
     bw=("معدل البيانات", "Bandwidth"), storage=("التخزين", "Storage"),
     vout=("مخارج الفيديو", "Video output"), net=("الشبكة", "Network"),
     usb=("USB", "USB"), smart=("الذكاء", "Analytics"), osd=("قائمة OSD", "OSD"),
-    mount=("التثبيت", "Mount"), rec=("دقة التسجيل", "Recording resolution"),
+    mount=("التثبيت", "Mount"), rec=("دقة التسجيل", "Recording resolution"), iface=("الواجهة", "Interface"),
 )
 
 MODELS = []
@@ -96,7 +96,8 @@ def M(**kw):
     """quick = list of (ar, en) chips; specs = list of (label_key, value)."""
     quick = [dict(ar=a, en=e) for a, e in kw.pop("quick")]
     specs = [dict(label_ar=LB[k][0], label_en=LB[k][1], value=v) for k, v in kw.pop("specs")]
-    MODELS.append(dict(quick=quick, specs=specs, visible=True, **kw))
+    kw.setdefault("visible", True)
+    MODELS.append(dict(quick=quick, specs=specs, **kw))
 
 # ============================ UNIVIEW — IP cameras ========================
 M(brand="uniview", category="ip-cameras", model="IPC2315LE-ADF40KM-WP",
@@ -438,6 +439,137 @@ M(brand="uniview", category="ip-cameras", model="IPC3625LE-ADF28K-WP",
          ("prot", "IP67 (IEC 60529)"),
          ("dim", "قطر 118 مم × 106 مم"), ("weight", "0.48 كجم"),
          ("env", "-30° إلى 60° مئوية — رطوبة حتى 95%")])
+
+# ============================ ZKTeco ====================================
+M(brand="zkteco", category="time-attendance", model="K50 PRO",
+  name_ar="جهاز بصمة — حضور وانصراف K50 Pro", name_en="K50 Pro Fingerprint Time Attendance Terminal",
+  image="zkteco-k50-pro.webp", sort=200,
+  quick=[("بصمة", "Fingerprint"), ("3,000 مستخدم", "3,000 users"), ("TCP/IP", "TCP/IP"), ("بطارية داخلية", "Battery")],
+  specs=[("type", "جهاز بصمة للحضور والانصراف مع تحكم دخول بسيط"),
+         ("sensor", "قارئ بصمة SSR"),
+         ("ch", "3,000 بصمة — 3,000 كارت (أو 1,000 مع SSR)"),
+         ("storage", "100,000 عملية مسجلة"),
+         ("osd", "شاشة TFT 2.8 بوصة"),
+         ("net", "TCP/IP — USB Host"),
+         ("smart", "جرس — إدخال T9 — كود مستخدم 9 أرقام — ADMS — بطارية داخلية"),
+         ("power", "DC 5V/0.8A"),
+         ("iface", "مخرج لقفل كهربائي وزر خروج")])
+
+M(brand="zkteco", category="time-attendance", model="K60 Pro (WIFI)",
+  name_ar="جهاز بصمة — حضور وانصراف K60 Pro واي فاي", name_en="K60 Pro Fingerprint Time Attendance Terminal (Wi-Fi)",
+  image="zkteco-k60-pro.webp", sort=210,
+  quick=[("بصمة", "Fingerprint"), ("3,000 مستخدم", "3,000 users"), ("واي فاي", "Wi-Fi"), ("TCP/IP", "TCP/IP")],
+  specs=[("type", "جهاز بصمة للحضور والانصراف مع تحكم دخول بسيط"),
+         ("ch", "3,000 بصمة — 3,000 كارت (أو 1,000 مع SSR)"),
+         ("storage", "200,000 عملية مسجلة"),
+         ("osd", "شاشة TFT 2.8 بوصة"),
+         ("net", "TCP/IP — USB Host — واي فاي"),
+         ("smart", "جرس — إدخال T9 — كود مستخدم 9 أرقام — ADMS — SSR — بطارية داخلية"),
+         ("power", "DC 12V/1.5A"),
+         ("iface", "مخرج لقفل كهربائي وزر خروج")])
+
+M(brand="zkteco", category="access-control", model="MB2000",
+  name_ar="جهاز بصمة ووجه — تحكم دخول MB2000", name_en="MB2000 Multi-Biometric Access Control Terminal",
+  image="zkteco-mb2000.webp", sort=220,
+  quick=[("وجه + بصمة", "Face + fingerprint"), ("2,000 وجه", "2,000 faces"), ("3,000 بصمة", "3,000 prints"), ("كارت ID", "ID card")],
+  specs=[("type", "جهاز متعدد البصمات للتحكم في الدخول والحضور"),
+         ("ch", "2,000 وجه — 3,000 بصمة — 3,000 كارت ID"),
+         ("storage", "100,000 عملية مسجلة"),
+         ("osd", "شاشة TFT 2.8 بوصة"),
+         ("smart", "خوارزمية ZKFinger 10.0 / ZKFace 7.0 — قارئ BioID — منع تسجيل الوجه المكرر — كشف الوجه المزيف — تشغيل تلقائي بالأشعة"),
+         ("net", "TCP/IP — USB")])
+
+M(brand="zkteco", category="access-control", model="MB5000",
+  name_ar="جهاز بصمة ووجه — تحكم دخول MB5000", name_en="MB5000 Multi-Biometric Access Control Terminal",
+  image="zkteco-mb5000.webp", sort=230,
+  quick=[("وجه + بصمة", "Face + fingerprint"), ("1,500 وجه", "1,500 faces"), ("2,000 بصمة", "2,000 prints"), ("واي فاي اختياري", "Wi-Fi optional")],
+  specs=[("type", "جهاز بصمة ووجه للتحكم في الدخول والحضور"),
+         ("ch", "1,500 وجه — 2,000 بصمة — 2,000 كارت"),
+         ("storage", "100,000 عملية مسجلة"),
+         ("smart", "تحقق أقل من ثانية — طرق تحقق متعددة (وجه / بصمة / كارت / رقم سري)"),
+         ("net", "TCP/IP — USB Host — واي فاي (اختياري)")])
+
+M(brand="zkteco", category="access-control", model="MB6000 ID",
+  name_ar="جهاز بصمة ووجه — تحكم دخول MB6000 بقارئ ID", name_en="MB6000 Multi-Biometric Access Control Terminal (ID)",
+  image="zkteco-mb6000.webp", sort=240,
+  quick=[("وجه + بصمة", "Face + fingerprint"), ("2,000 وجه", "2,000 faces"), ("3,000 بصمة", "3,000 prints"), ("RS485", "RS485")],
+  specs=[("type", "جهاز متعدد البصمات للتحكم في الدخول والحضور"),
+         ("ch", "2,000 وجه — 3,000 بصمة — 3,000 كارت ID"),
+         ("storage", "100,000 عملية مسجلة"),
+         ("osd", "شاشة TFT 2.8 بوصة"),
+         ("net", "RS232/485 — TCP/IP — USB Host"),
+         ("smart", "قارئ BioID — منع تسجيل الوجه المكرر — كشف الوجه المزيف — تشغيل تلقائي بالأشعة")])
+
+M(brand="zkteco", category="access-control", model="MB1000",
+  name_ar="جهاز بصمة ووجه — تحكم دخول MB1000", name_en="MB1000 Multi-Biometric Access Control Terminal",
+  image="zkteco-mb1000.webp", sort=250,
+  quick=[("وجه + بصمة", "Face + fingerprint"), ("2,000 وجه", "2,000 faces"), ("3,000 بصمة", "3,000 prints"), ("TCP/IP", "TCP/IP")],
+  specs=[("type", "جهاز متعدد البصمات للتحكم في الدخول والحضور"),
+         ("ch", "2,000 وجه — 3,000 بصمة — 3,000 كارت ID"),
+         ("storage", "100,000 عملية مسجلة"),
+         ("osd", "شاشة TFT 2.8 بوصة"),
+         ("net", "RS232/485 — TCP/IP — USB Host"),
+         ("smart", "قارئ BioID — منع تسجيل الوجه المكرر — كشف الوجه المزيف — تشغيل تلقائي بالأشعة")])
+
+M(brand="zkteco", category="access-control", model="MB20-VL ID",
+  name_ar="جهاز وجه وبصمة — تحكم دخول MB20-VL بقارئ ID", name_en="MB20-VL Visible Light Face & Fingerprint Terminal (ID)",
+  image="", sort=260, visible=False,
+  quick=[("وجه + بصمة", "Face + fingerprint"), ("تعرف 30-50 سم", "30-50cm"), ("TCP/IP", "TCP/IP"), ("واي فاي اختياري", "Wi-Fi optional")],
+  specs=[("type", "جهاز تعرف متعدد البصمات بدون تلامس — تعرف وجه بالضوء المرئي"),
+         ("ch", "100 وجه (اختياري 800) — 500 بصمة (اختياري 800)"),
+         ("osd", "شاشة TFT 2.8 بوصة"),
+         ("smart", "تعرف على مسافة 30-50 سم — تشغيل تلقائي عند كشف الوجه — طرق تحقق: وجه / بصمة / كارت / رقم سري"),
+         ("net", "TCP/IP — USB Host — واي فاي (اختياري)"),
+         ("iface", "قارئ كارت 125 كيلوهرتز ID (EM) أو 13.56 ميجاهرتز IC (اختياري)")])
+
+M(brand="zkteco", category="time-attendance", model="K20 Pro ID",
+  name_ar="جهاز بصمة — حضور وانصراف K20 Pro بقارئ ID", name_en="K20 Pro Fingerprint Time Attendance Terminal (ID)",
+  image="", sort=270, visible=False,
+  quick=[("بصمة", "Fingerprint"), ("3,000 مستخدم", "3,000 users"), ("TCP/IP", "TCP/IP"), ("كارت ID", "ID card")],
+  specs=[("type", "جهاز بصمة للحضور والانصراف مع تحكم دخول بسيط"),
+         ("ch", "3,000 بصمة — 3,000 كارت (أو 1,000 مع SSR)"),
+         ("storage", "200,000 عملية مسجلة"),
+         ("osd", "شاشة TFT 2.8 بوصة"),
+         ("net", "TCP/IP — USB Host"),
+         ("power", "DC 5V/800mA"),
+         ("env", "0 إلى 45 درجة مئوية"),
+         ("dim", "183.8 × 135 × 47.76 مم")])
+
+M(brand="zkteco", category="time-attendance", model="LX15",
+  name_ar="جهاز بصمة — حضور وانصراف LX15", name_en="LX15 Fingerprint Time Attendance Terminal",
+  image="", sort=280, visible=False,
+  quick=[("بصمة", "Fingerprint"), ("500 مستخدم", "500 users"), ("USB", "USB"), ("2.8 بوصة", "2.8\"")],
+  specs=[("type", "جهاز بصمة بسيط للحضور والانصراف"),
+         ("ch", "500 مستخدم — 500 بصمة"),
+         ("storage", "50,000 عملية مسجلة"),
+         ("osd", "شاشة TFT 2.8 بوصة"),
+         ("net", "USB Host / Client"),
+         ("power", "5V 800mA"),
+         ("dim", "185 × 140 × 30 مم")])
+
+M(brand="zkteco", category="time-attendance", model="LX17",
+  name_ar="جهاز بصمة — حضور وانصراف LX17", name_en="LX17 Fingerprint Time Attendance Terminal",
+  image="", sort=290, visible=False,
+  quick=[("بصمة", "Fingerprint"), ("500 مستخدم", "500 users"), ("USB", "USB"), ("2.8 بوصة", "2.8\"")],
+  specs=[("type", "جهاز بصمة بسيط للحضور والانصراف"),
+         ("ch", "500 مستخدم — 500 بصمة"),
+         ("storage", "50,000 عملية مسجلة"),
+         ("osd", "شاشة TFT 2.8 بوصة"),
+         ("net", "USB Host / Client"),
+         ("power", "5V 800mA"),
+         ("dim", "185 × 140 × 30 مم")])
+
+M(brand="zkteco", category="time-attendance", model="LX90",
+  name_ar="جهاز بصمة — حضور وانصراف LX90", name_en="LX90 Fingerprint Time Attendance Terminal",
+  image="", sort=300, visible=False,
+  quick=[("بصمة", "Fingerprint"), ("500 مستخدم", "500 users"), ("USB", "USB"), ("2.8 بوصة", "2.8\"")],
+  specs=[("type", "جهاز بصمة بسيط للحضور والانصراف"),
+         ("ch", "500 مستخدم — 500 بصمة"),
+         ("storage", "50,000 عملية مسجلة"),
+         ("osd", "شاشة TFT 2.8 بوصة"),
+         ("net", "USB Host / Client"),
+         ("power", "5V 800mA"),
+         ("dim", "185 × 135 × 36 مم")])
 
 def main():
     ids = set()

@@ -251,14 +251,14 @@
      "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC2315LE-ADF40KM-WP",
    "name_ar": "كاميرا IP بوليت 5 ميجا — ColorHunter",
    "name_en": "5MP ColorHunter Fixed Bullet IP Camera",
    "image": "ipc2315le.webp",
-   "sort": 10
+   "sort": 10,
+   "visible": true
   },
   {
    "quick": [
@@ -351,14 +351,14 @@
      "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC2125LB-AF40K-A2",
    "name_ar": "كاميرا IP بوليت 5 ميجا — IR",
    "name_en": "5MP Fixed IR Bullet Network Camera",
    "image": "ipc2125lb.webp",
-   "sort": 20
+   "sort": 20,
+   "visible": true
   },
   {
    "quick": [
@@ -431,14 +431,14 @@
      "value": "0.24 كجم"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC2125LB-AF40K-DL",
    "name_ar": "كاميرا IP بوليت 5 ميجا — إضاءة مزدوجة",
    "name_en": "5MP Fixed Dual-light Bullet Network Camera",
    "image": "ipc2125lb-af40k-dl.webp",
-   "sort": 30
+   "sort": 30,
+   "visible": true
   },
   {
    "quick": [
@@ -526,14 +526,14 @@
      "value": "سقف (افتراضي) — حامل حائط أو عمود اختياري"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-T115-F28",
    "name_ar": "كاميرا HD توريت 5 ميجا (أنالوج)",
    "name_en": "5MP Fixed IR Turret Analog Camera",
    "image": "uac-t115-f28.webp",
-   "sort": 40
+   "sort": 40,
+   "visible": true
   },
   {
    "quick": [
@@ -621,14 +621,14 @@
      "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-T112-F28-X",
    "name_ar": "كاميرا HD توريت 2 ميجا (أنالوج)",
    "name_en": "2MP Fixed IR Turret Analog Camera",
    "image": "uac-t112-f28-x.webp",
-   "sort": 50
+   "sort": 50,
+   "visible": true
   },
   {
    "quick": [
@@ -711,14 +711,14 @@
      "value": "182 جرام"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-T112-AF28",
    "name_ar": "كاميرا HD توريت 2 ميجا — صوت (أنالوج)",
    "name_en": "2MP Fixed IR Turret Analog Camera with Audio",
    "image": "uac-t112-af28.webp",
-   "sort": 60
+   "sort": 60,
+   "visible": true
   },
   {
    "quick": [
@@ -801,14 +801,14 @@
      "value": "135 جرام"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-B112-AF40",
    "name_ar": "كاميرا HD بوليت 2 ميجا — صوت (أنالوج)",
    "name_en": "2MP Fixed IR Bullet Analog Camera with Audio",
    "image": "uac-b112-af40.webp",
-   "sort": 70
+   "sort": 70,
+   "visible": true
   },
   {
    "quick": [
@@ -886,14 +886,14 @@
      "value": "135 جرام"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-B112-F40-X",
    "name_ar": "كاميرا HD بوليت 2 ميجا (أنالوج)",
    "name_en": "2MP Fixed IR Bullet Analog Camera",
    "image": "uac-b112-f40-x.webp",
-   "sort": 80
+   "sort": 80,
+   "visible": true
   },
   {
    "quick": [
@@ -971,14 +971,14 @@
      "value": "145 جرام"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-B112-F40-W-X",
    "name_ar": "كاميرا HD بوليت 2 ميجا — إضاءة بيضاء (أنالوج)",
    "name_en": "2MP Fixed White-light Bullet Analog Camera",
    "image": "uac-b112-f40-w-x.webp",
-   "sort": 90
+   "sort": 90,
+   "visible": true
   },
   {
    "quick": [
@@ -1056,14 +1056,14 @@
      "value": "135 جرام"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-B115-F40",
    "name_ar": "كاميرا HD بوليت 5 ميجا (أنالوج)",
    "name_en": "5MP Fixed IR Bullet Analog Camera",
    "image": "uac-b115-f40.webp",
-   "sort": 100
+   "sort": 100,
+   "visible": true
   },
   {
    "quick": [
@@ -1141,14 +1141,14 @@
      "value": "145 جرام"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-B115-F40-W",
    "name_ar": "كاميرا HD بوليت 5 ميجا — إضاءة بيضاء (أنالوج)",
    "name_en": "5MP Fixed White-light Bullet Analog Camera",
    "image": "uac-b115-f40-w.webp",
-   "sort": 110
+   "sort": 110,
+   "visible": true
   },
   {
    "quick": [
@@ -1226,14 +1226,14 @@
      "value": "205 جرام"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-T115-F28-W-X",
    "name_ar": "كاميرا HD توريت 5 ميجا — إضاءة بيضاء (أنالوج)",
    "name_en": "5MP Fixed White-light Turret Analog Camera",
    "image": "uac-t115-f28-w-x.webp",
-   "sort": 120
+   "sort": 120,
+   "visible": true
   },
   {
    "quick": [
@@ -1316,14 +1316,14 @@
      "value": "3.4 كجم"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "nvr",
    "model": "NVR304-32B-IQ",
    "name_ar": "مسجل NVR 32 قناة",
    "name_en": "32-Channel Network Video Recorder",
    "image": "nvr304.webp",
-   "sort": 130
+   "sort": 130,
+   "visible": true
   },
   {
    "quick": [
@@ -1411,14 +1411,14 @@
      "value": "-10° إلى 55° مئوية — رطوبة حتى 90%"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "nvr",
    "model": "NVR301-16S3",
    "name_ar": "مسجل NVR 16 قناة",
    "name_en": "16-Channel 1-SATA Network Video Recorder",
    "image": "nvr301-16s3.webp",
-   "sort": 140
+   "sort": 140,
+   "visible": true
   },
   {
    "quick": [
@@ -1506,14 +1506,14 @@
      "value": "-10° إلى 55° مئوية — رطوبة حتى 90%"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "nvr",
    "model": "NVR301-08S3",
    "name_ar": "مسجل NVR 8 قنوات",
    "name_en": "8-Channel 1-SATA Network Video Recorder",
    "image": "nvr301-08s3.webp",
-   "sort": 150
+   "sort": 150,
+   "visible": true
   },
   {
    "quick": [
@@ -1571,14 +1571,14 @@
      "value": "DC 12V/1.5A"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "xvr",
    "model": "XVR301-04F",
    "name_ar": "مسجل XVR هجين 4 قنوات",
    "name_en": "4-Channel Hybrid DVR",
    "image": "xvr301-04f.webp",
-   "sort": 160
+   "sort": 160,
+   "visible": true
   },
   {
    "quick": [
@@ -1636,14 +1636,14 @@
      "value": "DC 12V/1.5A"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "xvr",
    "model": "XVR301-08F",
    "name_ar": "مسجل XVR هجين 8 قنوات",
    "name_en": "8-Channel Hybrid DVR",
    "image": "xvr301-08f.webp",
-   "sort": 170
+   "sort": 170,
+   "visible": true
   },
   {
    "quick": [
@@ -1696,14 +1696,14 @@
      "value": "أقصى استهلاك 10 وات بدون قرص"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "xvr",
    "model": "XVR301-16G3",
    "name_ar": "مسجل XVR هجين 16 قناة 5 ميجا",
    "name_en": "16-Channel 5MP Hybrid DVR",
    "image": "xvr301-16g3.webp",
-   "sort": 180
+   "sort": 180,
+   "visible": true
   },
   {
    "quick": [
@@ -1791,14 +1791,14 @@
      "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC2122LB-AF40-ECO",
    "name_ar": "كاميرا IP بوليت 2 ميجا — Easy Series",
    "name_en": "2MP Mini Fixed IR Bullet Network Camera",
    "image": "ipc2122lb-af40-eco.webp",
-   "sort": 35
+   "sort": 35,
+   "visible": true
   },
   {
    "quick": [
@@ -1886,14 +1886,14 @@
      "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC2122LB-AF40-DL-ECO",
    "name_ar": "كاميرا IP بوليت 2 ميجا — إضاءة مزدوجة (ECO)",
    "name_en": "2MP Fixed Dual-light Bullet Network Camera",
    "image": "ipc2122lb-af40-dl-eco.webp",
-   "sort": 36
+   "sort": 36,
+   "visible": true
   },
   {
    "quick": [
@@ -1981,14 +1981,14 @@
      "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC3615LB-AF28K-DL2",
    "name_ar": "كاميرا IP توريت 5 ميجا — إضاءة مزدوجة",
    "name_en": "5MP Fixed Dual-light Turret Network Camera",
    "image": "ipc3615lb-af28k-dl2.webp",
-   "sort": 37
+   "sort": 37,
+   "visible": true
   },
   {
    "quick": [
@@ -2076,14 +2076,719 @@
      "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
     }
    ],
-   "visible": true,
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC3625LE-ADF28K-WP",
    "name_ar": "كاميرا IP توريت 5 ميجا — ColorHunter",
    "name_en": "5MP ColorHunter Fixed Eyeball Network Camera",
    "image": "ipc3625le-adf28k-wp.webp",
-   "sort": 38
+   "sort": 38,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "بصمة",
+     "en": "Fingerprint"
+    },
+    {
+     "ar": "3,000 مستخدم",
+     "en": "3,000 users"
+    },
+    {
+     "ar": "TCP/IP",
+     "en": "TCP/IP"
+    },
+    {
+     "ar": "بطارية داخلية",
+     "en": "Battery"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "جهاز بصمة للحضور والانصراف مع تحكم دخول بسيط"
+    },
+    {
+     "label_ar": "الحساس",
+     "label_en": "Sensor",
+     "value": "قارئ بصمة SSR"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "3,000 بصمة — 3,000 كارت (أو 1,000 مع SSR)"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "100,000 عملية مسجلة"
+    },
+    {
+     "label_ar": "قائمة OSD",
+     "label_en": "OSD",
+     "value": "شاشة TFT 2.8 بوصة"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "TCP/IP — USB Host"
+    },
+    {
+     "label_ar": "الذكاء",
+     "label_en": "Analytics",
+     "value": "جرس — إدخال T9 — كود مستخدم 9 أرقام — ADMS — بطارية داخلية"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 5V/0.8A"
+    },
+    {
+     "label_ar": "الواجهة",
+     "label_en": "Interface",
+     "value": "مخرج لقفل كهربائي وزر خروج"
+    }
+   ],
+   "brand": "zkteco",
+   "category": "time-attendance",
+   "model": "K50 PRO",
+   "name_ar": "جهاز بصمة — حضور وانصراف K50 Pro",
+   "name_en": "K50 Pro Fingerprint Time Attendance Terminal",
+   "image": "zkteco-k50-pro.webp",
+   "sort": 200,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "بصمة",
+     "en": "Fingerprint"
+    },
+    {
+     "ar": "3,000 مستخدم",
+     "en": "3,000 users"
+    },
+    {
+     "ar": "واي فاي",
+     "en": "Wi-Fi"
+    },
+    {
+     "ar": "TCP/IP",
+     "en": "TCP/IP"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "جهاز بصمة للحضور والانصراف مع تحكم دخول بسيط"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "3,000 بصمة — 3,000 كارت (أو 1,000 مع SSR)"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "200,000 عملية مسجلة"
+    },
+    {
+     "label_ar": "قائمة OSD",
+     "label_en": "OSD",
+     "value": "شاشة TFT 2.8 بوصة"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "TCP/IP — USB Host — واي فاي"
+    },
+    {
+     "label_ar": "الذكاء",
+     "label_en": "Analytics",
+     "value": "جرس — إدخال T9 — كود مستخدم 9 أرقام — ADMS — SSR — بطارية داخلية"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 12V/1.5A"
+    },
+    {
+     "label_ar": "الواجهة",
+     "label_en": "Interface",
+     "value": "مخرج لقفل كهربائي وزر خروج"
+    }
+   ],
+   "brand": "zkteco",
+   "category": "time-attendance",
+   "model": "K60 Pro (WIFI)",
+   "name_ar": "جهاز بصمة — حضور وانصراف K60 Pro واي فاي",
+   "name_en": "K60 Pro Fingerprint Time Attendance Terminal (Wi-Fi)",
+   "image": "zkteco-k60-pro.webp",
+   "sort": 210,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "وجه + بصمة",
+     "en": "Face + fingerprint"
+    },
+    {
+     "ar": "2,000 وجه",
+     "en": "2,000 faces"
+    },
+    {
+     "ar": "3,000 بصمة",
+     "en": "3,000 prints"
+    },
+    {
+     "ar": "كارت ID",
+     "en": "ID card"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "جهاز متعدد البصمات للتحكم في الدخول والحضور"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "2,000 وجه — 3,000 بصمة — 3,000 كارت ID"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "100,000 عملية مسجلة"
+    },
+    {
+     "label_ar": "قائمة OSD",
+     "label_en": "OSD",
+     "value": "شاشة TFT 2.8 بوصة"
+    },
+    {
+     "label_ar": "الذكاء",
+     "label_en": "Analytics",
+     "value": "خوارزمية ZKFinger 10.0 / ZKFace 7.0 — قارئ BioID — منع تسجيل الوجه المكرر — كشف الوجه المزيف — تشغيل تلقائي بالأشعة"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "TCP/IP — USB"
+    }
+   ],
+   "brand": "zkteco",
+   "category": "access-control",
+   "model": "MB2000",
+   "name_ar": "جهاز بصمة ووجه — تحكم دخول MB2000",
+   "name_en": "MB2000 Multi-Biometric Access Control Terminal",
+   "image": "zkteco-mb2000.webp",
+   "sort": 220,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "وجه + بصمة",
+     "en": "Face + fingerprint"
+    },
+    {
+     "ar": "1,500 وجه",
+     "en": "1,500 faces"
+    },
+    {
+     "ar": "2,000 بصمة",
+     "en": "2,000 prints"
+    },
+    {
+     "ar": "واي فاي اختياري",
+     "en": "Wi-Fi optional"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "جهاز بصمة ووجه للتحكم في الدخول والحضور"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "1,500 وجه — 2,000 بصمة — 2,000 كارت"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "100,000 عملية مسجلة"
+    },
+    {
+     "label_ar": "الذكاء",
+     "label_en": "Analytics",
+     "value": "تحقق أقل من ثانية — طرق تحقق متعددة (وجه / بصمة / كارت / رقم سري)"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "TCP/IP — USB Host — واي فاي (اختياري)"
+    }
+   ],
+   "brand": "zkteco",
+   "category": "access-control",
+   "model": "MB5000",
+   "name_ar": "جهاز بصمة ووجه — تحكم دخول MB5000",
+   "name_en": "MB5000 Multi-Biometric Access Control Terminal",
+   "image": "zkteco-mb5000.webp",
+   "sort": 230,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "وجه + بصمة",
+     "en": "Face + fingerprint"
+    },
+    {
+     "ar": "2,000 وجه",
+     "en": "2,000 faces"
+    },
+    {
+     "ar": "3,000 بصمة",
+     "en": "3,000 prints"
+    },
+    {
+     "ar": "RS485",
+     "en": "RS485"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "جهاز متعدد البصمات للتحكم في الدخول والحضور"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "2,000 وجه — 3,000 بصمة — 3,000 كارت ID"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "100,000 عملية مسجلة"
+    },
+    {
+     "label_ar": "قائمة OSD",
+     "label_en": "OSD",
+     "value": "شاشة TFT 2.8 بوصة"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "RS232/485 — TCP/IP — USB Host"
+    },
+    {
+     "label_ar": "الذكاء",
+     "label_en": "Analytics",
+     "value": "قارئ BioID — منع تسجيل الوجه المكرر — كشف الوجه المزيف — تشغيل تلقائي بالأشعة"
+    }
+   ],
+   "brand": "zkteco",
+   "category": "access-control",
+   "model": "MB6000 ID",
+   "name_ar": "جهاز بصمة ووجه — تحكم دخول MB6000 بقارئ ID",
+   "name_en": "MB6000 Multi-Biometric Access Control Terminal (ID)",
+   "image": "zkteco-mb6000.webp",
+   "sort": 240,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "وجه + بصمة",
+     "en": "Face + fingerprint"
+    },
+    {
+     "ar": "2,000 وجه",
+     "en": "2,000 faces"
+    },
+    {
+     "ar": "3,000 بصمة",
+     "en": "3,000 prints"
+    },
+    {
+     "ar": "TCP/IP",
+     "en": "TCP/IP"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "جهاز متعدد البصمات للتحكم في الدخول والحضور"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "2,000 وجه — 3,000 بصمة — 3,000 كارت ID"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "100,000 عملية مسجلة"
+    },
+    {
+     "label_ar": "قائمة OSD",
+     "label_en": "OSD",
+     "value": "شاشة TFT 2.8 بوصة"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "RS232/485 — TCP/IP — USB Host"
+    },
+    {
+     "label_ar": "الذكاء",
+     "label_en": "Analytics",
+     "value": "قارئ BioID — منع تسجيل الوجه المكرر — كشف الوجه المزيف — تشغيل تلقائي بالأشعة"
+    }
+   ],
+   "brand": "zkteco",
+   "category": "access-control",
+   "model": "MB1000",
+   "name_ar": "جهاز بصمة ووجه — تحكم دخول MB1000",
+   "name_en": "MB1000 Multi-Biometric Access Control Terminal",
+   "image": "zkteco-mb1000.webp",
+   "sort": 250,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "وجه + بصمة",
+     "en": "Face + fingerprint"
+    },
+    {
+     "ar": "تعرف 30-50 سم",
+     "en": "30-50cm"
+    },
+    {
+     "ar": "TCP/IP",
+     "en": "TCP/IP"
+    },
+    {
+     "ar": "واي فاي اختياري",
+     "en": "Wi-Fi optional"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "جهاز تعرف متعدد البصمات بدون تلامس — تعرف وجه بالضوء المرئي"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "100 وجه (اختياري 800) — 500 بصمة (اختياري 800)"
+    },
+    {
+     "label_ar": "قائمة OSD",
+     "label_en": "OSD",
+     "value": "شاشة TFT 2.8 بوصة"
+    },
+    {
+     "label_ar": "الذكاء",
+     "label_en": "Analytics",
+     "value": "تعرف على مسافة 30-50 سم — تشغيل تلقائي عند كشف الوجه — طرق تحقق: وجه / بصمة / كارت / رقم سري"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "TCP/IP — USB Host — واي فاي (اختياري)"
+    },
+    {
+     "label_ar": "الواجهة",
+     "label_en": "Interface",
+     "value": "قارئ كارت 125 كيلوهرتز ID (EM) أو 13.56 ميجاهرتز IC (اختياري)"
+    }
+   ],
+   "brand": "zkteco",
+   "category": "access-control",
+   "model": "MB20-VL ID",
+   "name_ar": "جهاز وجه وبصمة — تحكم دخول MB20-VL بقارئ ID",
+   "name_en": "MB20-VL Visible Light Face & Fingerprint Terminal (ID)",
+   "image": "",
+   "sort": 260,
+   "visible": false
+  },
+  {
+   "quick": [
+    {
+     "ar": "بصمة",
+     "en": "Fingerprint"
+    },
+    {
+     "ar": "3,000 مستخدم",
+     "en": "3,000 users"
+    },
+    {
+     "ar": "TCP/IP",
+     "en": "TCP/IP"
+    },
+    {
+     "ar": "كارت ID",
+     "en": "ID card"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "جهاز بصمة للحضور والانصراف مع تحكم دخول بسيط"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "3,000 بصمة — 3,000 كارت (أو 1,000 مع SSR)"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "200,000 عملية مسجلة"
+    },
+    {
+     "label_ar": "قائمة OSD",
+     "label_en": "OSD",
+     "value": "شاشة TFT 2.8 بوصة"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "TCP/IP — USB Host"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "DC 5V/800mA"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "0 إلى 45 درجة مئوية"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "183.8 × 135 × 47.76 مم"
+    }
+   ],
+   "brand": "zkteco",
+   "category": "time-attendance",
+   "model": "K20 Pro ID",
+   "name_ar": "جهاز بصمة — حضور وانصراف K20 Pro بقارئ ID",
+   "name_en": "K20 Pro Fingerprint Time Attendance Terminal (ID)",
+   "image": "",
+   "sort": 270,
+   "visible": false
+  },
+  {
+   "quick": [
+    {
+     "ar": "بصمة",
+     "en": "Fingerprint"
+    },
+    {
+     "ar": "500 مستخدم",
+     "en": "500 users"
+    },
+    {
+     "ar": "USB",
+     "en": "USB"
+    },
+    {
+     "ar": "2.8 بوصة",
+     "en": "2.8\""
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "جهاز بصمة بسيط للحضور والانصراف"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "500 مستخدم — 500 بصمة"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "50,000 عملية مسجلة"
+    },
+    {
+     "label_ar": "قائمة OSD",
+     "label_en": "OSD",
+     "value": "شاشة TFT 2.8 بوصة"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "USB Host / Client"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "5V 800mA"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "185 × 140 × 30 مم"
+    }
+   ],
+   "brand": "zkteco",
+   "category": "time-attendance",
+   "model": "LX15",
+   "name_ar": "جهاز بصمة — حضور وانصراف LX15",
+   "name_en": "LX15 Fingerprint Time Attendance Terminal",
+   "image": "",
+   "sort": 280,
+   "visible": false
+  },
+  {
+   "quick": [
+    {
+     "ar": "بصمة",
+     "en": "Fingerprint"
+    },
+    {
+     "ar": "500 مستخدم",
+     "en": "500 users"
+    },
+    {
+     "ar": "USB",
+     "en": "USB"
+    },
+    {
+     "ar": "2.8 بوصة",
+     "en": "2.8\""
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "جهاز بصمة بسيط للحضور والانصراف"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "500 مستخدم — 500 بصمة"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "50,000 عملية مسجلة"
+    },
+    {
+     "label_ar": "قائمة OSD",
+     "label_en": "OSD",
+     "value": "شاشة TFT 2.8 بوصة"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "USB Host / Client"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "5V 800mA"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "185 × 140 × 30 مم"
+    }
+   ],
+   "brand": "zkteco",
+   "category": "time-attendance",
+   "model": "LX17",
+   "name_ar": "جهاز بصمة — حضور وانصراف LX17",
+   "name_en": "LX17 Fingerprint Time Attendance Terminal",
+   "image": "",
+   "sort": 290,
+   "visible": false
+  },
+  {
+   "quick": [
+    {
+     "ar": "بصمة",
+     "en": "Fingerprint"
+    },
+    {
+     "ar": "500 مستخدم",
+     "en": "500 users"
+    },
+    {
+     "ar": "USB",
+     "en": "USB"
+    },
+    {
+     "ar": "2.8 بوصة",
+     "en": "2.8\""
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "جهاز بصمة بسيط للحضور والانصراف"
+    },
+    {
+     "label_ar": "القنوات",
+     "label_en": "Channels",
+     "value": "500 مستخدم — 500 بصمة"
+    },
+    {
+     "label_ar": "التخزين",
+     "label_en": "Storage",
+     "value": "50,000 عملية مسجلة"
+    },
+    {
+     "label_ar": "قائمة OSD",
+     "label_en": "OSD",
+     "value": "شاشة TFT 2.8 بوصة"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "USB Host / Client"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "5V 800mA"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "185 × 135 × 36 مم"
+    }
+   ],
+   "brand": "zkteco",
+   "category": "time-attendance",
+   "model": "LX90",
+   "name_ar": "جهاز بصمة — حضور وانصراف LX90",
+   "name_en": "LX90 Fingerprint Time Attendance Terminal",
+   "image": "",
+   "sort": 300,
+   "visible": false
   }
  ]
 }
