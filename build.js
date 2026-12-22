@@ -1066,7 +1066,7 @@ ${(opts.jsonld || []).map((o) => `<script type="application/ld+json">${JSON.stri
       <a href="/models/">All models</a>
       <a href="/contact/">Contact</a>
     </nav>
-    <form class="searchbox" action="/models/" method="get" role="search">
+    <form class="searchbox" action="/en/models/" method="get" role="search">
       <input type="search" name="q" placeholder="Model code — e.g. IPC2315" aria-label="Search by model code">
       <button type="submit" aria-label="Search">Search</button>
     </form>
@@ -1127,7 +1127,8 @@ function buildEnPages(rows) {
     const img = m.image && imgOk(m.image)
       ? `<img class="${blendCls(m.image).trim()}" src="/assets/img/${esc(m.image)}" alt="${esc(m.name_en || m.model)}" loading="lazy" decoding="async">`
       : `<span class="row-ph">${CAM_SVG}</span>`;
-    return `<article class="card model-card">
+    const key = (m.model + ' ' + (m.name_en || '') + ' ' + m.brand + ' ' + m.cat).toLowerCase();
+    return `<article class="card model-card" data-s="${esc(key)}">
   <div class="model-media">${img}</div>
   <div class="model-body">
     <div class="model-code">${esc(m.model)}</div>
@@ -1156,9 +1157,24 @@ function buildEnPages(rows) {
     `<section class="block" style="border-bottom:0"><div class="wrap">
   <nav class="crumbs"><a href="/en/">Home</a><span>/</span><span>All models</span></nav>
   <div class="page-head"><h1>All models</h1><p>${rows.length} models across ${brands.length} brands. Prices are quoted on WhatsApp.</p></div>
+  <div class="filterbar"><input id="model-filter" type="search" placeholder="Model code, name or brand…" aria-label="Filter models"></div>
   ${note}
-  <div class="grid grid-models">${rows.map(enCard).join('')}</div>
-</div></section>`));
+  <div class="grid grid-models" id="en-models">${rows.map(enCard).join('')}</div>
+  <p class="small muted" id="en-none" style="display:none;margin-top:16px">No model matches that. Try the model code, or ask us on WhatsApp.</p>
+</div></section>
+<script>
+(function(){
+  var q=document.getElementById('model-filter'), grid=document.getElementById('en-models'),
+      items=[].slice.call(grid.children), none=document.getElementById('en-none');
+  var pre=new URLSearchParams(location.search).get('q'); if(pre){q.value=pre;}
+  function run(){
+    var v=(q.value||'').trim().toLowerCase(), shown=0;
+    items.forEach(function(el){var hit=!v||(el.getAttribute('data-s')||'').indexOf(v)>-1;el.style.display=hit?'':'none';if(hit)shown++;});
+    if(none) none.style.display=shown?'none':'block';
+  }
+  q.addEventListener('input',run); run();
+})();
+</script>`));
 
   write('en/contact/', enShell('Contact — Osha Trade',
     'Phone, WhatsApp and address for Osha Trade, wholesale supplier of CCTV and security systems in Bab El Louk, Downtown Cairo.',
@@ -1171,7 +1187,31 @@ function buildEnPages(rows) {
     <div class="info"><span>Address</span><b>Bab El Louk, Downtown Cairo, Egypt</b></div>
   </div>
   <p class="muted" style="margin-top:26px;max-width:70ch">Osha Trade is an authorised Uniview (UNV) distributor and supplies CCTV cameras and security systems to dealers, distributors and contractors. Prices are sent as a written quotation on WhatsApp, based on the models and quantities you ask for.</p>
-  <p style="margin-top:22px"><a class="btn btn-primary" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">Ask for a price on WhatsApp</a></p>
+  <form class="ask-form" id="en-ask-form" style="margin-top:26px;max-width:520px">
+    <div class="field"><label for="en-name">Name</label><input id="en-name" type="text" placeholder="Your name or shop name" autocomplete="name"></div>
+    <div class="field"><label for="en-phone">Mobile number</label><input id="en-phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="tel"><span class="field-err" id="en-phone-err"></span></div>
+    <div class="field"><label for="en-msg">What do you need?</label><textarea id="en-msg" rows="3" placeholder="For example: price for 8 x IPC2125LB and an NVR301-08S3"></textarea></div>
+    <button class="btn btn-primary" id="en-ask" type="button">Send on WhatsApp</button>
+    <p class="small muted" style="margin-top:10px">Opens WhatsApp with the message already written. No online payment.</p>
+  </form>
+  <script>
+  (function(){
+    var b=document.getElementById('en-ask'); if(!b) return;
+    b.addEventListener('click', function(){
+      var g=function(id){var e=document.getElementById(id);return e?e.value.trim():'';};
+      var name=g('en-name'), phone=g('en-phone'), msg=g('en-msg'), err=document.getElementById('en-phone-err');
+      var digits=phone.replace(/[^0-9]/g,'');
+      var ok=/^(20)?01[0-9]{9}$/.test(digits)||/^01[0-9]{9}$/.test(digits);
+      if(err) err.textContent = ok ? '' : 'Enter a valid Egyptian mobile number — 11 digits starting 01';
+      if(!ok){ return; }
+      var L=['Message from the Osha Trade website','', 'Name: '+(name||'—'), 'Mobile: '+phone];
+      if(msg){ L.push(''); L.push('Needs: '+msg); }
+      L.push(''); L.push('Please send price and availability — thank you.');
+      window.open('https://wa.me/${PHONE_INTL}?text='+encodeURIComponent(L.join('\n')),'_blank');
+    });
+  })();
+  </script>
+  <p style="margin-top:22px"><a class="btn btn-ghost" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">Or open WhatsApp directly</a></p>
 </div></section>`));
 
   write('en/cart/', enShell('Quote list — Osha Trade',
