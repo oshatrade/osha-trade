@@ -2859,7 +2859,10 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
-   "images": [],
+   "images": [
+    "zkteco-lx17.webp",
+    "zkteco-lx17-2.webp"
+   ],
    "brand": "zkteco",
    "category": "time-attendance",
    "model": "LX17",
@@ -3876,7 +3879,8 @@
     }
    ],
    "images": [
-    "tapo-c320ws.webp"
+    "tapo-c320ws.webp",
+    "tapo-c320ws-2.webp"
    ],
    "brand": "tplink",
    "category": "tapo-cameras",
