@@ -264,7 +264,7 @@ const FOOT = (brandsWithModels) => `</main>
     <span class="legal">${esc(TRUST.legal)}</span>
   </div>
 </div></footer>
-<script src="/assets/app.js"></script>
+<script src="/assets/app.js?v=${CSSV}"></script>
 <script>(function(){var b=document.querySelector('[data-burger]');if(!b)return;b.addEventListener('click',function(){var open=document.body.classList.toggle('menu-open');b.setAttribute('aria-expanded',open?'true':'false');});})();</script>
 </body></html>
 `;
