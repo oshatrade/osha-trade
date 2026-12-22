@@ -200,7 +200,22 @@ ${ld}
       <button type="submit" aria-label="بحث">بحث</button>
     </form>
     <a class="cart-link" href="/cart/">السلة <span class="cart-count" data-n="0">0</span></a>
+    <button class="burger" type="button" aria-label="القائمة" aria-expanded="false" data-burger>
+      <span></span><span></span><span></span>
+    </button>
   </div>
+  <nav class="mobile-menu" data-menu>
+    <a href="/">الرئيسية</a>
+    <a href="/brands/">البراندات</a>
+    <a href="/models/">كل الموديلات</a>
+    <a href="/cart/">السلة</a>
+    <a href="/contact/">تواصل</a>
+    <form class="mm-search" action="/models/" method="get" role="search">
+      <input type="search" name="q" placeholder="اكتب كود الموديل" aria-label="ابحث بكود الموديل">
+      <button type="submit">بحث</button>
+    </form>
+    <a class="mm-wa" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">كلّمنا على واتساب</a>
+  </nav>
 </div></header>
 <main>
 `;
@@ -242,6 +257,7 @@ const FOOT = (brandsWithModels) => `</main>
   </div>
 </div></footer>
 <script src="/assets/app.js"></script>
+<script>(function(){var b=document.querySelector('[data-burger]');if(!b)return;b.addEventListener('click',function(){var open=document.body.classList.toggle('menu-open');b.setAttribute('aria-expanded',open?'true':'false');});})();</script>
 </body></html>
 `;
 
