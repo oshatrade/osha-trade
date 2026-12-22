@@ -186,6 +186,19 @@
     if(q){ setQty(q.getAttribute('data-qty'), q.value); renderCart(); }
   });
 
+  /* ---------- model page gallery ---------- */
+  document.addEventListener('click', function(ev){
+    var t = ev.target.closest('.gal-thumb');
+    if(!t) return;
+    var box = t.closest('.detail-media') || document.querySelector('[data-gallery]');
+    var main = document.querySelector('.gal-main');
+    if(!main) return;
+    main.src = t.getAttribute('data-full');
+    main.className = 'gal-main ' + (t.getAttribute('data-blend') || '');
+    document.querySelectorAll('.gal-thumb').forEach(function(b){ b.classList.remove('on'); b.setAttribute('aria-pressed','false'); });
+    t.classList.add('on'); t.setAttribute('aria-pressed','true');
+  });
+
   /* ---------- whatsapp / quote ---------- */
   document.addEventListener('click', function(ev){
     var b = ev.target.closest('#send-wa');

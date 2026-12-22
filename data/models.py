@@ -33,8 +33,8 @@ BRANDS = [
     dict(id="mercusys", name_en="Mercusys", name_ar="ميركوسيس", h1_ar="شبكات وكاميرات مراقبة",
          tag_en="Cameras, switches, extenders and adapters",
          tag_ar="كاميرات، سويتشات، مقويات، ومحولات شبكة",
-         desc_en="The Mercusys line: surveillance cameras, switches, range extenders and adapters, the economical side of the same group as TP-Link.",
-         desc_ar="خط ميركوسيس: كاميرات مراقبة، سويتشات، مقويات شبكة، ومحولات، الجانب الاقتصادي من نفس مجموعة TP-Link."),
+         desc_en="The Mercusys line: surveillance cameras, switches, range extenders and network adapters, a brand of its own.",
+         desc_ar="خط ميركوسيس: كاميرات مراقبة، سويتشات، مقويات شبكة، ومحولات شبكة، براند مستقل بقنواته ومواصفاته."),
 ]
 
 CATS = [
@@ -104,6 +104,11 @@ LB = dict(
     screen=("الشاشة", "Display"), funcs=("الوظائف", "Functions"),
     tx=("المعاملات المسجلة", "Logged transactions"), cert=("الاعتمادات", "Certifications"),
     net2=("الشبكة اللاسلكية", "Wireless"),
+    freq=("النطاقات", "Frequency bands"), speeds=("سرعات الواي فاي", "WiFi speeds"),
+    antenna=("الهوائيات", "Antennas"), mode=("أوضاع التشغيل", "Operation mode"),
+    wan=("نوع الاتصال WAN", "WAN type"), security=("تشفير الشبكة", "Wireless security"),
+    guest=("شبكة الضيوف", "Guest network"), contents=("محتويات العلبة", "Package contents"),
+    ports=("المنافذ", "Ports"),
 )
 
 # Warranty period is a commercial term only the supplier can state, so the site
@@ -115,6 +120,7 @@ MODELS = []
 
 def M(**kw):
     """quick = list of (ar, en) chips; specs = list of (label_key, value)."""
+    images = kw.pop("images", [])
     quick = [dict(ar=a, en=e) for a, e in kw.pop("quick")]
     specs = [dict(label_ar=LB[k][0], label_en=LB[k][1], value=v) for k, v in kw.pop("specs")]
     have = {s["label_en"] for s in specs}
@@ -136,7 +142,7 @@ def M(**kw):
     if kw.pop("warranty", True):
         specs.append(dict(label_ar=LB["warranty"][0], label_en=LB["warranty"][1], value=WARRANTY_AR))
     kw.setdefault("visible", True)
-    MODELS.append(dict(quick=quick, specs=specs, **kw))
+    MODELS.append(dict(quick=quick, specs=specs, images=images, **kw))
 
 # ============================ UNIVIEW — IP cameras ========================
 M(brand="uniview", category="ip-cameras", model="IPC2315LE-ADF40KM-WP",
@@ -865,6 +871,29 @@ M(brand="tplink", category="adapters", model="TL-WN725N",
          ("dim", "18.6 × 15 × 7.1 مم — الوزن 2.1 جرام"),
          ("cert", "CE / FCC / IC / RoHS")])
 
+# ---- Mercusys (own brand, separate from TP-Link) ----
+# Source: https://www.mercusys.com/en/product/wifi-router/ac10/v1/ (spec table + 4 gallery renders)
+M(brand="mercusys", category="routers", model="AC10",
+  name_ar="راوتر ميركوسيس AC1200 مزدوج النطاق — AC10",
+  name_en="AC10 AC1200 Wireless Dual Band Router",
+  image="ac10.webp", images=["ac10.webp", "ac10-2.webp", "ac10-3.webp", "ac10-4.webp"], sort=700,
+  quick=[("AC1200", "AC1200"), ("مزدوج النطاق", "Dual band"), ("4 هوائيات", "4 antennas"), ("3 منافذ", "3 ports")],
+  specs=[("type", "راوتر واي فاي مزدوج النطاق AC1200"),
+         ("net", "IEEE 802.11ac/n/a 5 جيجاهرتز — IEEE 802.11b/g/n 2.4 جيجاهرتز"),
+         ("freq", "2.4 جيجاهرتز و5 جيجاهرتز"),
+         ("speeds", "حتى 300 ميجا على 2.4 جيجاهرتز و867 ميجا على 5 جيجاهرتز"),
+         ("ports", "منفذ WAN واحد 10/100 ميجا + منفذان LAN 10/100 ميجا"),
+         ("antenna", "4 هوائيات ثابتة 5 dBi متعددة الاتجاهات"),
+         ("mode", "وضع الراوتر ووضع نقطة الوصول (AP)"),
+         ("wan", "Dynamic IP / Static IP / PPPoE / L2TP / PPTP"),
+         ("security", "WEP — WPA/WPA2-Personal — WPA2/WPA3-Personal"),
+         ("guest", "شبكة ضيوف على 2.4 جيجاهرتز وشبكة ضيوف على 5 جيجاهرتز"),
+         ("power", "محول طاقة 9V / 0.85A"),
+         ("dim", "114 × 94 × 26 مم (4.5 × 3.7 × 1.0 بوصة)"),
+         ("env", "0 إلى 40 °مئوية — رطوبة 10% إلى 90% غير متكثفة"),
+         ("contents", "الراوتر + محول الطاقة + دليل تركيب سريع")],
+  name_en_extra="")
+
 def main():
     ids = set()
     for m in MODELS:
@@ -877,13 +906,13 @@ def main():
     with io.open(cp, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, quoting=csv.QUOTE_ALL)
         w.writerow(["brand", "category", "model", "name_ar", "name_en", "quick_ar", "quick_en",
-                    "specs", "image", "sort", "visible", "pair_with", "price"])
+                    "specs", "image", "images", "sort", "visible", "pair_with", "price"])
         for m in sorted(MODELS, key=lambda x: (x["brand"], x["sort"], x["model"])):
             w.writerow([m["brand"], m["category"], m["model"], m["name_ar"], m["name_en"],
                         " | ".join(q["ar"] for q in m["quick"]),
                         " | ".join(q["en"] for q in m["quick"]),
                         " || ".join("%s|%s::%s" % (sp["label_ar"], sp["label_en"], sp["value"]) for sp in m["specs"]),
-                        m["image"], m["sort"],
+                        m["image"], " | ".join(m.get("images") or []), m["sort"],
                         "true" if m.get("visible", True) else "false",
                         " | ".join(m.get("pair_with", [])),
                         m.get("price", 0)])

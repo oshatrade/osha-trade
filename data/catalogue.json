@@ -47,8 +47,8 @@
    "h1_ar": "شبكات وكاميرات مراقبة",
    "tag_en": "Cameras, switches, extenders and adapters",
    "tag_ar": "كاميرات، سويتشات، مقويات، ومحولات شبكة",
-   "desc_en": "The Mercusys line: surveillance cameras, switches, range extenders and adapters, the economical side of the same group as TP-Link.",
-   "desc_ar": "خط ميركوسيس: كاميرات مراقبة، سويتشات، مقويات شبكة، ومحولات، الجانب الاقتصادي من نفس مجموعة TP-Link."
+   "desc_en": "The Mercusys line: surveillance cameras, switches, range extenders and network adapters, a brand of its own.",
+   "desc_ar": "خط ميركوسيس: كاميرات مراقبة، سويتشات، مقويات شبكة، ومحولات شبكة، براند مستقل بقنواته ومواصفاته."
   }
  ],
  "categories": [
@@ -285,6 +285,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC2315LE-ADF40KM-WP",
@@ -405,6 +406,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC2125LB-AF40K-A2",
@@ -500,6 +502,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC2125LB-AF40K-DL",
@@ -605,6 +608,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-T115-F28",
@@ -715,6 +719,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-T112-F28-X",
@@ -815,6 +820,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-T112-AF28",
@@ -915,6 +921,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-B112-AF40",
@@ -1010,6 +1017,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-B112-F40-X",
@@ -1105,6 +1113,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-B112-F40-W-X",
@@ -1200,6 +1209,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-B115-F40",
@@ -1295,6 +1305,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-B115-F40-W",
@@ -1390,6 +1401,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "hd-cameras",
    "model": "UAC-T115-F28-W-X",
@@ -1495,6 +1507,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "nvr",
    "model": "NVR304-32B-IQ",
@@ -1605,6 +1618,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "nvr",
    "model": "NVR301-16S3",
@@ -1715,6 +1729,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "nvr",
    "model": "NVR301-08S3",
@@ -1795,6 +1810,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "xvr",
    "model": "XVR301-04F",
@@ -1875,6 +1891,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "xvr",
    "model": "XVR301-08F",
@@ -1955,6 +1972,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "xvr",
    "model": "XVR301-16G3",
@@ -2065,6 +2083,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC2122LB-AF40-ECO",
@@ -2175,6 +2194,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC2122LB-AF40-DL-ECO",
@@ -2285,6 +2305,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC3615LB-AF28K-DL2",
@@ -2395,6 +2416,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "uniview",
    "category": "ip-cameras",
    "model": "IPC3625LE-ADF28K-WP",
@@ -2470,6 +2492,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "zkteco",
    "category": "time-attendance",
    "model": "K50 PRO",
@@ -2545,6 +2568,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "zkteco",
    "category": "time-attendance",
    "model": "K60 Pro (WIFI)",
@@ -2625,6 +2649,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "zkteco",
    "category": "time-attendance",
    "model": "K20 Pro ID",
@@ -2700,6 +2725,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "zkteco",
    "category": "time-attendance",
    "model": "LX15",
@@ -2775,6 +2801,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "zkteco",
    "category": "time-attendance",
    "model": "LX17",
@@ -2850,6 +2877,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "zkteco",
    "category": "time-attendance",
    "model": "LX90",
@@ -2930,6 +2958,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "zkteco",
    "category": "access-control",
    "model": "MB2000",
@@ -3000,6 +3029,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "zkteco",
    "category": "access-control",
    "model": "MB5000",
@@ -3080,6 +3110,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "zkteco",
    "category": "access-control",
    "model": "MB1000",
@@ -3160,6 +3191,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "zkteco",
    "category": "access-control",
    "model": "MB6000 ID",
@@ -3240,6 +3272,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "zkteco",
    "category": "access-control",
    "model": "MB20-VL ID",
@@ -3345,6 +3378,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "tplink",
    "category": "tapo-cameras",
    "model": "Tapo C210",
@@ -3450,6 +3484,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "tplink",
    "category": "tapo-cameras",
    "model": "Tapo C211",
@@ -3555,6 +3590,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "tplink",
    "category": "tapo-cameras",
    "model": "Tapo C216",
@@ -3650,6 +3686,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "tplink",
    "category": "tapo-cameras",
    "model": "Tapo C310",
@@ -3745,6 +3782,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "tplink",
    "category": "tapo-cameras",
    "model": "Tapo C320WS",
@@ -3855,6 +3893,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "tplink",
    "category": "tapo-cameras",
    "model": "Tapo C500",
@@ -3960,6 +3999,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "tplink",
    "category": "tapo-cameras",
    "model": "Tapo C510W",
@@ -4065,6 +4105,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "tplink",
    "category": "tapo-cameras",
    "model": "Tapo C520WS",
@@ -4145,6 +4186,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "tplink",
    "category": "routers",
    "model": "TD-W9960",
@@ -4230,6 +4272,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "tplink",
    "category": "extenders",
    "model": "TL-WA850RE",
@@ -4315,6 +4358,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "tplink",
    "category": "extenders",
    "model": "TL-WA855RE",
@@ -4395,6 +4439,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "tplink",
    "category": "adapters",
    "model": "TL-WN722N",
@@ -4475,6 +4520,7 @@
      "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
     }
    ],
+   "images": [],
    "brand": "tplink",
    "category": "adapters",
    "model": "TL-WN725N",
@@ -4482,6 +4528,118 @@
    "name_en": "TL-WN725N 150Mbps Wireless N Nano USB Adapter",
    "image": "tplink-tl-wn725n.webp",
    "sort": 560,
+   "visible": true
+  },
+  {
+   "quick": [
+    {
+     "ar": "AC1200",
+     "en": "AC1200"
+    },
+    {
+     "ar": "مزدوج النطاق",
+     "en": "Dual band"
+    },
+    {
+     "ar": "4 هوائيات",
+     "en": "4 antennas"
+    },
+    {
+     "ar": "3 منافذ",
+     "en": "3 ports"
+    }
+   ],
+   "specs": [
+    {
+     "label_ar": "النوع",
+     "label_en": "Type",
+     "value": "راوتر واي فاي مزدوج النطاق AC1200"
+    },
+    {
+     "label_ar": "الشبكة",
+     "label_en": "Network",
+     "value": "IEEE 802.11ac/n/a 5 جيجاهرتز — IEEE 802.11b/g/n 2.4 جيجاهرتز"
+    },
+    {
+     "label_ar": "النطاقات",
+     "label_en": "Frequency bands",
+     "value": "2.4 جيجاهرتز و5 جيجاهرتز"
+    },
+    {
+     "label_ar": "سرعات الواي فاي",
+     "label_en": "WiFi speeds",
+     "value": "حتى 300 ميجا على 2.4 جيجاهرتز و867 ميجا على 5 جيجاهرتز"
+    },
+    {
+     "label_ar": "المنافذ",
+     "label_en": "Ports",
+     "value": "منفذ WAN واحد 10/100 ميجا + منفذان LAN 10/100 ميجا"
+    },
+    {
+     "label_ar": "الهوائيات",
+     "label_en": "Antennas",
+     "value": "4 هوائيات ثابتة 5 dBi متعددة الاتجاهات"
+    },
+    {
+     "label_ar": "أوضاع التشغيل",
+     "label_en": "Operation mode",
+     "value": "وضع الراوتر ووضع نقطة الوصول (AP)"
+    },
+    {
+     "label_ar": "نوع الاتصال WAN",
+     "label_en": "WAN type",
+     "value": "Dynamic IP / Static IP / PPPoE / L2TP / PPTP"
+    },
+    {
+     "label_ar": "تشفير الشبكة",
+     "label_en": "Wireless security",
+     "value": "WEP — WPA/WPA2-Personal — WPA2/WPA3-Personal"
+    },
+    {
+     "label_ar": "شبكة الضيوف",
+     "label_en": "Guest network",
+     "value": "شبكة ضيوف على 2.4 جيجاهرتز وشبكة ضيوف على 5 جيجاهرتز"
+    },
+    {
+     "label_ar": "الطاقة",
+     "label_en": "Power",
+     "value": "محول طاقة 9V / 0.85A"
+    },
+    {
+     "label_ar": "الأبعاد",
+     "label_en": "Dimensions",
+     "value": "114 × 94 × 26 مم (4.5 × 3.7 × 1.0 بوصة)"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "0 إلى 40 °مئوية — رطوبة 10% إلى 90% غير متكثفة"
+    },
+    {
+     "label_ar": "محتويات العلبة",
+     "label_en": "Package contents",
+     "value": "الراوتر + محول الطاقة + دليل تركيب سريع"
+    },
+    {
+     "label_ar": "الضمان",
+     "label_en": "Warranty",
+     "value": "ضمان المورّد — المدة بتتأكد في عرض السعر"
+    }
+   ],
+   "images": [
+    "ac10.webp",
+    "ac10-2.webp",
+    "ac10-3.webp",
+    "ac10-4.webp"
+   ],
+   "brand": "mercusys",
+   "category": "routers",
+   "model": "AC10",
+   "name_ar": "راوتر ميركوسيس AC1200 مزدوج النطاق — AC10",
+   "name_en": "AC10 AC1200 Wireless Dual Band Router",
+   "image": "ac10.webp",
+   "sort": 700,
+   "name_en_extra": "",
    "visible": true
   }
  ]

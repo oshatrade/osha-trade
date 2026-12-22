@@ -54,7 +54,7 @@ const BRANDS = {
   mercusys: {
     en: 'Mercusys', ar: 'ميركوسيس', alt: ['Mercusys'],
     tag: 'كاميرات، سويتشات، مقويات، ومحولات شبكة',
-    desc: 'خط Mercusys: كاميرات مراقبة، سويتشات، مقويات شبكة، ومحولات — نفس مجموعة TP-Link باقتصادي.',
+    desc: 'خط Mercusys: كاميرات مراقبة، سويتشات، مقويات شبكة، ومحولات شبكة — براند مستقل بقنواته ومواصفاته وأسعاره.',
   },
 };
 
@@ -138,7 +138,9 @@ function readRows(file) {
       const [la, le] = lab.split('|').map((s) => s.trim());
       return [la || le || '', le || la || '', val];
     }).filter((s) => s[0] && s[2]),
-    image: r.image || '', sort: parseInt(r.sort, 10) || 0,
+    image: r.image || '',
+    images: (r.images || '').split('|').map((s) => s.trim()).filter((s) => s && imgOk(s)),
+    sort: parseInt(r.sort, 10) || 0,
     price: parseFloat(r.price) || 0,
     pair_with: (r.pair_with || '').split('|').map((s) => s.trim()).filter(Boolean),
   }));
@@ -288,6 +290,19 @@ const CAM_SVG = '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stro
 
 function mediaBlock(m, cls) {
   cls = cls || 'model-media';
+  /* model page: manufacturer gallery, primary render plus the maker's own extra shots */
+  if (cls === 'detail-media' && imgOk(m.image)) {
+    const list = (m.images && m.images.length ? m.images : [m.image]).filter(imgOk);
+    const main = list[0];
+    const dim = webpSize(imgPath(main));
+    const wh = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
+    const thumbs = list.length > 1 ? `<div class="gal-thumbs">${list.map((f, i) => {
+      const d2 = webpSize(imgPath(f));
+      const w2 = d2 ? ` width="${d2[0]}" height="${d2[1]}"` : '';
+      return `<button type="button" class="gal-thumb${i === 0 ? ' on' : ''}" data-full="/assets/img/${esc(f)}" data-blend="${blendCls(f).trim()}" aria-label="${esc(m.model)} — صورة ${i + 1}" aria-pressed="${i === 0 ? 'true' : 'false'}"><img class="${blendCls(f).trim()}" src="/assets/img/${esc(f)}" alt="" loading="lazy" decoding="async"${w2}></button>`;
+    }).join('')}</div>` : '';
+    return `<div class="${cls}" data-gallery><img class="gal-main ${blendCls(main).trim()}" src="/assets/img/${esc(main)}" alt="${esc(m.model)} — ${esc(m.name_ar)}" decoding="async"${wh}></div>${thumbs}`;
+  }
   if (imgOk(m.image)) {
     const dim = webpSize(imgPath(m.image));
     const wh = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';

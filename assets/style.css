@@ -658,6 +658,12 @@ footer .muted{color:#8E8B84}
 
 /* white grounds dissolve into the paper: blending, never image editing */
 .detail-media,.model-card .model-media,.cat-img,.cart-thumb{background:var(--paper);isolation:isolate}
+.gal-thumbs{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.gal-thumb{width:56px;height:56px;padding:4px;border:1px solid var(--line-2);border-radius:10px;background:var(--paper);isolation:isolate;display:flex;align-items:center;justify-content:center;cursor:pointer;overflow:hidden}
+.gal-thumb img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.gal-thumb.on{border-color:var(--orange);box-shadow:0 0 0 1px var(--orange) inset}
+.gal-thumb img.blend{mix-blend-mode:multiply}
+@media (max-width:520px){.gal-thumb{width:48px;height:48px}}
 .detail-media img.blend,.model-card .model-media img.blend,.cat-img img.blend,.cart-thumb img.blend{mix-blend-mode:multiply}
 /* transparent manufacturer renders keep normal blending; multiply would sink a white product into the paper */
 .detail-media img,.model-card .model-media img,.cat-img img,.cart-thumb img{mix-blend-mode:normal}
