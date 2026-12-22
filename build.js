@@ -179,19 +179,26 @@ ${opts.noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="
 ${ld}
 </head>
 <body>
-<header class="site-head"><div class="wrap head-in">
-  <a class="brandmark" href="/"><img src="/assets/img/logo-ar-ink.png" alt="أوشا تريد" width="120" height="40"></a>
-  <nav class="nav">
-    <a href="/">الرئيسية</a>
-    <a href="/brands/">البراندات</a>
-    <a href="/models/">كل الموديلات</a>
-    <a href="/contact/">تواصل</a>
-  </nav>
-  <form class="searchbox" action="/models/" method="get" role="search">
-    <input type="search" name="q" placeholder="اكتب كود الموديل — مثال IPC2315" aria-label="ابحث بكود الموديل">
-    <button type="submit" aria-label="بحث">بحث</button>
-  </form>
-  <div class="head-actions">
+<header class="site-head"><div class="wrap head-shell">
+  <div class="head-top">
+    <span class="ht-l">توريد جملة للتجار والموزعين والمقاولين — ${esc(ADDRESS)}</span>
+    <span class="ht-r">
+      <a href="tel:${PHONE_LOCAL}" dir="ltr">${PHONE_LOCAL}</a>
+      <a class="ht-wa" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">واتساب</a>
+    </span>
+  </div>
+  <div class="head-in">
+    <a class="brandmark" href="/"><img src="/assets/img/logo-ar-ink.png" alt="أوشا تريد" width="120" height="40"></a>
+    <nav class="nav">
+      <a href="/">الرئيسية</a>
+      <a href="/brands/">البراندات</a>
+      <a href="/models/">كل الموديلات</a>
+      <a href="/contact/">تواصل</a>
+    </nav>
+    <form class="searchbox" action="/models/" method="get" role="search">
+      <input type="search" name="q" placeholder="اكتب كود الموديل — مثال IPC2315" aria-label="ابحث بكود الموديل">
+      <button type="submit" aria-label="بحث">بحث</button>
+    </form>
     <a class="cart-link" href="/cart/">السلة <span class="cart-count" data-n="0">0</span></a>
   </div>
 </div></header>
@@ -488,16 +495,29 @@ function build(rows) {
     write(`b/${b}/index.html`, layout(T(`${meta.ar} ${CORE} — ${meta.en}`),
       `${meta.en} (${meta.ar}): ${meta.tag}. ${ms.length} موديل بمواصفات من كتالوج المُصنّع، والسعر بعرض على واتساب.`,
       crumbs([['الرئيسية', '/'], ['البراندات', '/brands/'], [meta.ar, null]]) + `
-<div class="wrap page-head"><div class="kicker" style="color:var(--orange);font-size:13px;font-weight:600;margin-bottom:8px">${esc(meta.en)}</div>
-<h1>${esc(meta.ar)} — ${CORE}</h1><p>${esc(meta.desc)}</p>${altLine}</div>
-<section class="block"><div class="wrap">
-  <div class="sec-head"><div><h2>الفئات</h2></div></div>
-  <div class="grid grid-cats">${catCards}</div>
-</div></section>
-<section class="block" style="border-bottom:0"><div class="wrap">
-  <div class="sec-head"><div><h2>الموديلات</h2><p>${ms.length} موديل في الكتالوج.</p></div></div>
-  <div class="grid grid-models">${ms.map(modelCard).join('')}</div>
-</div></section>`,
+<div class="wrap listing-head">
+  <div class="eyebrow">${esc(meta.en)} — ${esc(meta.tag)}</div>
+  <h1>${esc(meta.ar)} — ${CORE}</h1>
+  <div class="listing-meta"><b>${ms.length}</b> موديل · <b>${catKeys.length}</b> فئة · مواصفات من كتالوج المُصنّع</div>
+  <p class="listing-intro">${esc(meta.desc)}</p>${altLine}
+</div>
+<div class="wrap listing">
+  <aside class="rail">
+    <div class="rail-block">
+      <h2>الفئات</h2>
+      ${catKeys.map((c) => `<a href="/b/${b}/${c}/"><span>${esc(catName(b, c))}</span><b>${cats[c].length}</b></a>`).join('')}
+    </div>
+    <div class="rail-block rail-cta">
+      <b>محتاج عرض سعر؟</b>
+      <p class="small muted">ابعت قايمة الموديلات والكميات على واتساب وبنرد بالسعر والتوافر.</p>
+      <a class="btn btn-primary btn-sm btn-block" href="${waAsk}" target="_blank" rel="noopener">كلّمنا على واتساب</a>
+    </div>
+  </aside>
+  <div class="listing-main">
+    <div class="grid grid-cats">${catCards}</div>
+    <div class="grid grid-models">${ms.map(modelCard).join('')}</div>
+  </div>
+</div>`,
       { jsonld: [crumbLD([['الرئيسية', '/'], ['البراندات', '/brands/'], [meta.ar, `/b/${b}/`]]),
         itemListLD(ms.map((m) => ({ name: m.model, url: modelUrl(m) })), `${meta.ar} — ${CORE}`)] }));
 
@@ -507,31 +527,48 @@ function build(rows) {
       const cdesc = (CATS[b + '|' + c] || ['', ''])[1];
       write(`b/${b}/${c}/index.html`, layout(T(`${cn} ${meta.ar} — ${CORE}`), `${cn} من ${meta.ar}: ${cdesc} ${cms.length} موديل بمواصفات منشورة.`,
         crumbs([['الرئيسية', '/'], ['البراندات', '/brands/'], [meta.ar, `/b/${b}/`], [cn, null]]) + `
-<div class="wrap page-head"><h1>${esc(cn)} — ${esc(meta.ar)}</h1><p>${esc(cdesc)}</p></div>
-<section class="block" style="border-bottom:0"><div class="wrap">
-  <div class="grid grid-models">${cms.map(modelCard).join('')}</div>
-</div></section>`,
+<div class="wrap listing-head">
+  <div class="eyebrow">${esc(meta.en)} — ${esc(cn)}</div>
+  <h1>${esc(cn)} — ${esc(meta.ar)}</h1>
+  <div class="listing-meta"><b>${cms.length}</b> موديل · الأسعار عند الطلب</div>
+  <p class="listing-intro">${esc(cdesc)}</p>
+</div>
+<div class="wrap listing">
+  <aside class="rail">
+    <div class="rail-block">
+      <h2>فئات ${esc(meta.ar)}</h2>
+      ${catKeys.map((k) => `<a href="/b/${b}/${k}/"${k === c ? ' class="on"' : ''}><span>${esc(catName(b, k))}</span><b>${cats[k].length}</b></a>`).join('')}
+    </div>
+    <div class="rail-block rail-cta">
+      <b>عايز تسأل عن موديل؟</b>
+      <p class="small muted">ابعت الكود أو الاسم على واتساب ونقولك السعر والتوافر.</p>
+      <a class="btn btn-primary btn-sm btn-block" href="${waAsk}" target="_blank" rel="noopener">كلّمنا على واتساب</a>
+    </div>
+  </aside>
+  <div class="listing-main">
+    <div class="grid grid-models">${cms.map(modelCard).join('')}</div>
+  </div>
+</div>`,
         { jsonld: [crumbLD([['الرئيسية', '/'], ['البراندات', '/brands/'], [meta.ar, `/b/${b}/`], [cn, `/b/${b}/${c}/`]]),
           itemListLD(cms.map((m) => ({ name: m.model, url: modelUrl(m) })), `${cn} — ${meta.ar}`)] }));
 
       cms.forEach((m) => {
-        const specs = m.specs.map(([la, le, v]) => `<div class="spec-row"><dt>${esc(la)}</dt><dd>${esc(v)}</dd></div>`).join('');
+        const specs = m.specs.map(([la, le, v]) => `<div class="spec-tile"><span>${esc(la)}</span><b>${esc(v)}</b></div>`).join('');
         const chips = m.quick_ar.map((q) => `<span class="chip">${esc(q)}</span>`).join('');
         const waMsg = encodeURIComponent(`عايز أعرف سعر وتوافر: ${meta.ar} ${m.model}`);
         const pairs = recordersFor(m, rows);
-        const pairHtml = pairs.length ? `<section class="pairs"><div class="wrap">
-  <h2>مسجلات متوافقة</h2>
+        const pairsInner = pairs.length ? `
   <p class="small muted">${/5MP/i.test(m.name_en || '') && m.cat === 'hd-cameras'
     ? 'الكاميرا دي 5 ميجا على القناة الأنالوج — محتاجة مسجل بيسجل 5MP على القناة الأنالوج. المسجلات اللي بتسجل 1080P Lite مش هتاخد الدقة كاملة.'
     : 'المسجلات دي بتسجل الكاميرا دي بنفس الدقة والبروتوكول.'}</p>
   <div class="pair-list">${pairs.map((p) => `<a class="pair" href="${modelUrl(p)}">
     <b dir="ltr">${esc(p.model)}</b><span>${esc(p.name_ar)}</span>
-    <em>${esc((p.specs.find((s) => s[1] === 'Recording resolution') || [])[2] || '')}</em></a>`).join('')}</div>
-</div></section>` : '';
+    <em>${esc((p.specs.find((x) => x[1] === 'Recording resolution') || [])[2] || '')}</em></a>`).join('')}</div>`
+  : '<p class="muted">مفيش مسجلات مرتبطة بالموديل ده في الكتالوج.</p>';
         const rel = cms.filter((x) => x.model !== m.model).slice(0, 3);
-        const relHtml = rel.length ? `<section class="block" style="border-bottom:0"><div class="wrap">
-  <div class="sec-head"><div><h2>موديلات تانية في نفس الفئة</h2></div></div>
-  <div class="grid grid-models">${rel.map(modelCard).join('')}</div></div></section>` : '';
+        const relInner = rel.length
+          ? `<div class="grid grid-models">${rel.map(modelCard).join('')}</div>`
+          : '<p class="muted">مفيش موديلات تانية في الفئة دي.</p>';
         write(`b/${b}/${c}/${slug(m.model)}/index.html`,
           layout(T(`${m.model} — ${m.name_ar}`),
             `${m.model} من ${meta.ar}: ${m.name_ar}. المواصفات من كتالوج المُصنّع، والسعر عند الطلب على واتساب.`,
@@ -557,14 +594,20 @@ function build(rows) {
     <div class="trust-line">${esc(TRUST.warranty)} · ${esc(TRUST.wholesale)}</div>
   </div>
 </div>
-<div class="specs">
-  <h2>المواصفات</h2>
-  <dl>${specs}</dl>
+<div style="height:36px"></div></div>
+<div class="wrap"><div class="tabs" role="tablist">
+  <button class="tab on" type="button" data-tab="specs">المواصفات الكاملة</button>
+  <button class="tab" type="button" data-tab="pairs">مسجلات متوافقة${pairs.length ? ` (${pairs.length})` : ''}</button>
+  <button class="tab" type="button" data-tab="rel">موديلات مشابهة</button>
+</div>
+<div class="tab-panel on" data-panel="specs">
+  <div class="spec-tiles">${specs}</div>
   <div class="note">المواصفات منشورة من كتالوج المُصنّع. التوافر والسعر بيتأكدوا معاك على واتساب قبل الطلب.</div>
 </div>
-<div style="height:48px"></div></div>
-${pairHtml}
-${relHtml}`,
+<div class="tab-panel" data-panel="pairs">${pairsInner}</div>
+<div class="tab-panel" data-panel="rel">${relInner}</div>
+</div>
+<script>(function(){var t=document.querySelectorAll('.tab'),p=document.querySelectorAll('.tab-panel');for(var i=0;i<t.length;i++){t[i].addEventListener('click',function(){var k=this.getAttribute('data-tab');for(var j=0;j<t.length;j++){t[j].className='tab'+(t[j].getAttribute('data-tab')===k?' on':'');}for(var m2=0;m2<p.length;m2++){p[m2].className='tab-panel'+(p[m2].getAttribute('data-panel')===k?' on':'');}});}})();</script>`,
             { jsonld: [crumbLD([['الرئيسية', '/'], ['البراندات', '/brands/'], [meta.ar, `/b/${b}/`], [cn, `/b/${b}/${c}/`], [m.model, modelUrl(m)]]),
               productLD(m, cn, meta.ar)] }));
       });
