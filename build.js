@@ -227,6 +227,7 @@ ${opts.noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="
 <link rel="stylesheet" href="/assets/style.css?v=${CSSV}">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8SKZP9GCFP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8SKZP9GCFP');</script>
+${(opts.hreflang || []).map((l) => `<link rel="alternate" hreflang="${l[0]}" href="${l[1]}">`).join('\n')}
 ${ld}
 </head>
 <body>
@@ -236,6 +237,7 @@ ${ld}
     <span class="ht-r">
       <a href="tel:${PHONE_LOCAL}" dir="ltr">${PHONE_LOCAL}</a>
       <a class="ht-wa" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">واتساب</a>
+      <a class="ht-lang" href="/en/" hreflang="en" lang="en">English</a>
     </span>
   </div>
   <div class="head-in">
@@ -831,7 +833,8 @@ ${index.map((it) => `    <li data-s="${esc((it.c + ' ' + it.n + ' ' + it.e + ' '
     '',
   ].join('\n'), 'utf8');
 
-  const urls = ['/', '/brands/', '/models/', '/contact/'];
+  buildEn(rows, brandsWithModels);
+  const urls = ['/', '/en/', '/brands/', '/models/', '/contact/'];
   brandsWithModels.forEach((b) => {
     urls.push(`/b/${b}/`);
     const seen = new Set();
@@ -852,3 +855,151 @@ ${index.map((it) => `    <li data-s="${esc((it.c + ' ' + it.n + ' ' + it.e + ' '
 }
 
 build(readRows(DATA));
+
+/* ---------------- English home page (/en/) ----------------
+   Model pages stay Arabic until English spec values exist, so the English side
+   is the home page: banner hero, brand band, category band, English chrome. */
+function buildEn(rows, brandsWithModels) {
+  const META = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'meta.json'), 'utf8'));
+  const cats = META.categories;
+  const brandOf = {};
+  META.brands.forEach((b) => { brandOf[b.id] = b; });
+
+  const firstImg = (list) => list.find((m) => imgOk(m.image));
+  const card = (href, kicker, title, sub, img) => `<a class="card cat-card" href="${href}">
+  <div class="cat-img">${img ? `<img class="${blendCls(img.image).trim()}" src="/assets/img/${esc(img.image)}" alt="${esc(title)}" loading="lazy" decoding="async">` : `<span class="row-ph">${CAM_SVG}</span>`}</div>
+  <div class="cat-body"><div class="kicker">${esc(kicker)}</div><h3>${esc(title)}</h3>${sub ? `<p class="small muted">${esc(sub)}</p>` : ''}</div>
+</a>`;
+
+  const brandBand = brandsWithModels.map((id) => {
+    const b = brandOf[id] || { name_en: id };
+    const list = rows.filter((m) => m.brand === id);
+    const img = firstImg(list);
+    return card(`/b/${id}/`, 'Brand', b.name_en, `${list.length} models`, img);
+  }).join('');
+
+  const catBand = cats.filter((c) => rows.some((m) => m.brand === c.brand && m.cat === c.id)).map((c) => {
+    const list = rows.filter((m) => m.brand === c.brand && m.cat === c.id);
+    const img = firstImg(list);
+    const b = brandOf[c.brand] || { name_en: c.brand };
+    return card(`/b/${c.brand}/${c.id}/`, b.name_en, c.name_en, `${list.length} models`, img);
+  }).join('');
+
+  const html = `<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security and network wholesale supply — Cairo | Osha Trade</title>
+<meta name="description" content="Osha Trade supplies CCTV cameras, recorders, access control and networking to dealers, distributors and contractors in Cairo. Authorised Uniview (UNV) distributor. Prices on request by WhatsApp.">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="ar" href="${BASE}/">
+<link rel="alternate" hreflang="en" href="${BASE}/en/">
+<link rel="alternate" hreflang="x-default" href="${BASE}/">
+<meta property="og:title" content="Security and network wholesale supply — Cairo | Osha Trade">
+<meta property="og:description" content="CCTV cameras, recorders, access control and networking — wholesale for dealers, distributors and contractors in Cairo.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Osha Trade">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/style.css?v=${CSSV}">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8SKZP9GCFP"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8SKZP9GCFP');</script>
+</head>
+<body>
+<header class="site-head"><div class="wrap head-shell">
+  <div class="head-top">
+    <span class="ht-l">Wholesale supply for dealers, distributors and contractors — Bab El Louk, Downtown Cairo</span>
+    <span class="ht-r">
+      <a href="tel:${PHONE_LOCAL}" dir="ltr">${PHONE_LOCAL}</a>
+      <a class="ht-wa" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="ht-lang" href="/" hreflang="ar" lang="ar">العربية</a>
+    </span>
+  </div>
+  <div class="head-in">
+    <a class="brandmark" href="/en/"><img class="logo-invert" src="/assets/img/logo-en.svg" alt="Osha Trade" width="132" height="34"></a>
+    <nav class="nav">
+      <a href="/en/">Home</a>
+      <a href="/brands/">Brands</a>
+      <a href="/models/">All models</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <form class="searchbox" action="/models/" method="get" role="search">
+      <input type="search" name="q" placeholder="Model code — e.g. IPC2315" aria-label="Search by model code">
+      <button type="submit" aria-label="Search">Search</button>
+    </form>
+    <a class="cart-link" href="/cart/">Quote list <span class="cart-count" data-n="0">0</span></a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" data-burger>
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-menu" data-menu>
+    <a href="/en/">Home</a>
+    <a href="/brands/">Brands</a>
+    <a href="/models/">All models</a>
+    <a href="/cart/">Quote list</a>
+    <a href="/contact/">Contact</a>
+    <form class="mm-search" action="/models/" method="get" role="search">
+      <input type="search" name="q" placeholder="Model code" aria-label="Search by model code">
+      <button type="submit">Search</button>
+    </form>
+    <a class="mm-wa" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">Chat on WhatsApp</a>
+  </nav>
+</div></header>
+<main>
+${heroBanner('en')}
+
+<section class="block"><div class="wrap">
+  <div class="sec-head">
+    <div><h2>Brands</h2><p>Each brand is split into categories, and every category lists the models we stock.</p></div>
+    <a class="btn btn-ghost btn-sm" href="/brands/">All brands</a>
+  </div>
+  <div class="grid grid-cats">${brandBand}</div>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <div class="sec-head"><div><h2>Categories</h2><p>Cameras, recorders, attendance and access control, and networking.</p></div></div>
+  <div class="grid grid-cats">${catBand}</div>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <div class="sec-head"><div><h2>How ordering works</h2><p>No sign-up, no online payment — the list reaches us on WhatsApp ready to quote.</p></div></div>
+  <div class="grid grid-cats steps">
+    <div class="step"><h3>Pick the models</h3><p>Brand, then category, then model — add what you need to the quote list.</p></div>
+    <div class="step"><h3>Set quantities</h3><p>Open the quote list, set the quantity of each model and add your name and notes.</p></div>
+    <div class="step"><h3>Send on WhatsApp</h3><p>One button opens WhatsApp with the models and quantities — we reply with price and availability.</p></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div class="trust">
+    <div><b>Warranty</b><span>Supplier warranty — the period is confirmed in the quotation.</span></div>
+    <div><b>Wholesale</b><span>Trade prices for dealers, distributors and contractors.</span></div>
+    <div><b>Supply</b><span>From stock in Cairo, or ordered to your quantity.</span></div>
+    <div><b>Returns</b><span>Returns and swaps as stated in your quotation.</span></div>
+  </div>
+  <div class="foot-grid">
+    <div>
+      <img class="foot-logo logo-invert" src="/assets/img/logo-en.svg" alt="Osha Trade" width="150" height="38">
+      <p class="small muted">CCTV and security systems supply — wholesale for dealers, distributors and contractors.</p>
+    </div>
+    <div>
+      <h4>Catalogue</h4>
+      <a href="/brands/">All brands</a>
+      ${brandsWithModels.map((id) => `<a href="/b/${id}/">${esc((brandOf[id] || {}).name_en || id)}</a>`).join('\n      ')}
+      <a href="/models/">All models</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a href="tel:${PHONE_LOCAL}" dir="ltr">${PHONE_LOCAL}</a>
+      <a href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">WhatsApp</a>
+      <span class="small muted">Bab El Louk, Downtown Cairo, Egypt</span>
+    </div>
+  </div>
+  <div class="foot-bot"><span>© ${new Date().getFullYear()} Osha Trade</span><span>Prices on request — we reply with a written quotation.</span></div>
+</div></footer>
+<script src="/assets/app.js?v=${CSSV}"></script>
+</body>
+</html>`;
+  write('en/', html);
+}
