@@ -287,8 +287,7 @@ function catCard(b, c, count, all) {
     ? `<img src="/assets/img/${esc(img)}" alt="${esc((CATS[b + '|' + c] || [c, ''])[0])}" loading="eager" fetchpriority="high" decoding="sync"${dim ? ` width="${dim[0]}" height="${dim[1]}"` : ''}>`
     : `<span class="row-ph">${CAM_SVG}</span>`}</div>
   <div class="cat-body"><div class="kicker">${esc(BRANDS[b] ? BRANDS[b].en : b)}</div>
-  <h3>${esc((CATS[b + '|' + c] || [c, ''])[0])}</h3>
-  <div class="count">${count} موديل</div></div>
+  <h3>${esc((CATS[b + '|' + c] || [c, ''])[0])}</h3></div>
 </a>`;
 }
 
@@ -337,7 +336,6 @@ function crumbLD(items) {
 function itemListLD(items, name) {
   return {
     '@context': 'https://schema.org', '@type': 'ItemList', name,
-    numberOfItems: items.length,
     itemListElement: items.map((it, i) => ({
       '@type': 'ListItem', position: i + 1, name: it.name, url: BASE + it.url,
     })),
@@ -425,14 +423,20 @@ function build(rows) {
     return `<a class="brand-hero${compact ? ' compact' : ''}" href="/b/${b}/">
   <div class="bh-logo">${imgOk(logo) ? `<img src="/assets/img/${esc(logo)}" alt="${esc(meta.en)} logo" class="logo-${b}" loading="lazy" decoding="async">` : `<span>${esc(meta.en)}</span>`}</div>
   <h2>${esc(meta.ar)}</h2>
-  <div class="bh-meta"><b>${ms.length}</b> موديل · ${cats.length} فئة</div>
   <div class="bh-cats">${esc(catLine)}</div>
   <span class="bh-go">تصفح منتجات ${esc(meta.ar)} ←</span>
 </a>`;
   };
 
   /* ---------------- home ---------------- */
-  const brandCards = brandsWithModels.map((b) => brandHeroBlock(b, true)).join('');
+  const brandStripItem = (b) => {
+    const meta = BRANDS[b]; const logo = BRAND_LOGO[b];
+    return `<a class="brand-strip-item" href="/b/${b}/">
+  <span class="bs-logo">${imgOk(logo) ? `<img src="/assets/img/${esc(logo)}" alt="${esc(meta.en)} logo" class="logo-${b}" loading="lazy" decoding="async">` : ''}</span>
+  <span class="bs-name">${esc(meta.ar)}</span>
+</a>`;
+  };
+  const brandCards = brandsWithModels.map(brandStripItem).join('');
 
   const featured = rows.filter((m) => imgOk(m.image)).slice(0, 8);
   const catBlocks = brandsWithModels.flatMap((b) => {
@@ -454,21 +458,14 @@ function build(rows) {
   </div>
   <div class="hero-art"><img src="/assets/img/ipc2125lb.webp" alt="كاميرا يوني فيو IPC2125LB-AF40K-A2" width="1000" height="428"></div>
 </div>
-<div class="wrap">
-  <div class="stats">
-    <div class="stat"><b>${brandsWithModels.length}</b><span>براندات في الكتالوج</span></div>
-    <div class="stat"><b>${n}</b><span>موديل بصفحة ومواصفات</span></div>
-    <div class="stat"><b>${withImg}</b><span>موديل بصورته الرسمية</span></div>
-    <div class="stat"><b dir="ltr">${esc(PHONE_LOCAL)}</b><span>للطلب والاستفسار</span></div>
-  </div>
-</div></section>
+</section>
 
 <section class="block"><div class="wrap">
   <div class="sec-head">
     <div><h2>البراندات</h2><p>كل براند مقسّم لفئات، وكل فئة فيها الموديلات المتاحة.</p></div>
     <a class="btn btn-ghost btn-sm" href="/brands/">كل البراندات</a>
   </div>
-  <div class="brand-list">${brandCards}</div>
+  <div class="brand-strip">${brandCards}</div>
 </div></section>
 
 <section class="block"><div class="wrap">
@@ -525,12 +522,12 @@ function build(rows) {
       ? `<p class="muted small">يُكتب أيضًا: ${meta.alt.join(' — ')}</p>` : '';
 
     write(`b/${b}/index.html`, layout(T(`${meta.ar} ${CORE} — ${meta.en}`),
-      `${meta.en} (${meta.ar}): ${meta.tag}. ${ms.length} موديل بمواصفات من كتالوج المُصنّع، والسعر بعرض على واتساب.`,
+      `${meta.en} (${meta.ar}): ${meta.tag}. مواصفات من كتالوج المُصنّع، والسعر بعرض على واتساب.`,
       crumbs([['الرئيسية', '/'], ['البراندات', '/brands/'], [meta.ar, null]]) + `
 <div class="wrap listing-head">
   <div class="eyebrow">${esc(meta.en)} — ${esc(meta.tag)}</div>
   <h1>${esc(meta.ar)} — ${esc(meta.h1 || CORE)}</h1>
-  <div class="listing-meta"><b>${ms.length}</b> موديل · <b>${catKeys.length}</b> فئة · مواصفات من كتالوج المُصنّع</div>
+  <div class="listing-meta">مواصفات من كتالوج المُصنّع · الأسعار عند الطلب</div>
   <p class="listing-intro">${esc(meta.desc)}</p>${altLine}
 </div>
 <div class="wrap listing">
@@ -557,12 +554,12 @@ function build(rows) {
       const cms = cats[c];
       const cn = catName(b, c);
       const cdesc = (CATS[b + '|' + c] || ['', ''])[1];
-      write(`b/${b}/${c}/index.html`, layout(T(`${cn} ${meta.ar} — ${CORE}`), `${cn} من ${meta.ar}: ${cdesc} ${cms.length} موديل بمواصفات منشورة.`,
+      write(`b/${b}/${c}/index.html`, layout(T(`${cn} ${meta.ar} — ${CORE}`), `${cn} من ${meta.ar}: ${cdesc} مواصفات من كتالوج المُصنّع، والسعر بعرض على واتساب.`,
         crumbs([['الرئيسية', '/'], ['البراندات', '/brands/'], [meta.ar, `/b/${b}/`], [cn, null]]) + `
 <div class="wrap listing-head">
   <div class="eyebrow">${esc(meta.en)} — ${esc(cn)}</div>
   <h1>${esc(cn)} — ${esc(meta.ar)}</h1>
-  <div class="listing-meta"><b>${cms.length}</b> موديل · الأسعار عند الطلب</div>
+  <div class="listing-meta">الأسعار عند الطلب · مواصفات من كتالوج المُصنّع</div>
   <p class="listing-intro">${esc(cdesc)}</p>
 </div>
 <div class="wrap listing">
@@ -657,11 +654,10 @@ function build(rows) {
   write('models/index.html', layout(T('كل الموديلات — بحث بكود الموديل'),
     'كل موديلات أوشا تريد في صفحة واحدة — ابحث بكود الموديل أو الاسم وروح لصفحة المواصفات على طول.', `
 <div class="wrap page-head"><h1>كل الموديلات</h1>
-<p>${n} موديل. اكتب كود الموديل (مثال IPC2315 أو K50) أو اسم الفئة، والنتيجة تظهر تحت.</p></div>
+<p>اكتب كود الموديل (مثال IPC2315 أو K50) أو اسم الفئة، والنتيجة تظهر تحت.</p></div>
 <section class="block" style="border-bottom:0"><div class="wrap">
   <div class="filterbar">
     <input id="model-filter" type="search" placeholder="كود الموديل أو الاسم…" aria-label="فلترة الموديلات">
-    <span class="small muted" id="model-count">${n} موديل</span>
   </div>
   <ul class="allmodels" id="allmodels">
 ${index.map((it) => `    <li data-s="${esc((it.c + ' ' + it.n + ' ' + it.e + ' ' + it.b + ' ' + it.k).toLowerCase())}"><a href="${it.u}">
@@ -674,12 +670,11 @@ ${index.map((it) => `    <li data-s="${esc((it.c + ' ' + it.n + ' ' + it.e + ' '
 <script>
 (function(){
   var q=document.getElementById('model-filter'), list=document.getElementById('allmodels'),
-      cnt=document.getElementById('model-count'), items=[].slice.call(list.children);
+      items=[].slice.call(list.children);
   var pre=new URLSearchParams(location.search).get('q'); if(pre){q.value=pre;}
   function run(){
     var t=(q.value||'').trim().toLowerCase(), shown=0;
     items.forEach(function(li){var hit=!t||li.getAttribute('data-s').indexOf(t)>-1;li.style.display=hit?'':'none';if(hit)shown++;});
-    cnt.textContent=shown+' موديل';
   }
   q.addEventListener('input',run); run();
 })();
