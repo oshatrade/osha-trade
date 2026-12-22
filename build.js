@@ -316,6 +316,38 @@ function catImage(brandId, catId, all) {
   return hit ? hit.image : '';
 }
 
+/* hero media slot: the Uniview range board when it is in the repo, else the product stage.
+   The board is a wide data graphic, so it runs full width under the copy - never behind text. */
+function heroBoard(all) {
+  const wide = 'hero-board-ar.webp';
+  const wide2 = 'hero-board-ar-2x.webp';
+  const tall = 'hero-board-ar-m.webp';
+  const lines = (all || []).filter((m) => m.brand === 'uniview');
+  const cats = [...new Set(lines.map((m) => m.cat))].map((c) => (CATS['uniview|' + c] || [c, ''])[0]);
+  const alt = cats.length ? `لوحة خطوط يونيفيو: ${cats.join('، ')}` : 'خطوط يونيفيو المتاحة للتوريد';
+  if (imgOk(wide)) {
+    const d1 = webpSize(imgPath(wide));
+    const d2 = imgOk(wide2) ? webpSize(imgPath(wide2)) : null;
+    const srcset = [`/assets/img/${wide} ${d1 ? d1[0] : 2400}w`]
+      .concat(d2 ? [`/assets/img/${wide2} ${d2[0]}w`] : []).join(', ');
+    return `<div class="hero-board">
+    <div class="wrap">
+      <picture>
+        ${imgOk(tall) ? `<source media="(max-width:700px)" srcset="/assets/img/${tall}">` : ''}
+        <img src="/assets/img/${wide}" srcset="${srcset}" sizes="(max-width:1240px) 100vw, 1180px" alt="${esc(alt)}" width="${d1 ? d1[0] : 2400}" height="${d1 ? d1[1] : 1350}" decoding="async" fetchpriority="high">
+      </picture>
+      <div class="hero-board-foot">
+        <span class="hero-board-cap">${esc(alt)}</span>
+        <a class="btn btn-ghost btn-sm" href="/b/uniview/">كل موديلات يونيفيو</a>
+      </div>
+    </div>
+  </div>`;
+  }
+  return `<div class="hero-board hero-board-single"><div class="wrap">
+    <img src="/assets/img/ipc2125lb.webp" alt="كاميرا يوني فيو IPC2125LB-AF40K-A2" width="1000" height="428" decoding="async">
+  </div></div>`;
+}
+
 function catCard(b, c, count, all) {
   const img = catImage(b, c, all);
   const dim = img ? webpSize(imgPath(img)) : null;
@@ -484,18 +516,17 @@ function build(rows) {
 
   write('index.html', layout(T('توريد كاميرات مراقبة وأنظمة أمنية بالجملة — القاهرة'),
     'أوشا تريد: توريد كاميرات مراقبة وأنظمة أمنية بالجملة — كتالوج براندات وفئات وموديلات بمواصفات من كتالوج المُصنّع، والطلب بعرض سعر على واتساب.', `
-<section class="hero"><div class="wrap hero-in hero-grid">
-  <div>
-  <div class="eyebrow">توريد جملة — ${esc(ADDRESS)}</div>
-  <h1>كاميرات مراقبة وأنظمة أمنية — توريد للتجار والموزعين</h1>
-  <p class="lead">أوشا تريد موزع معتمد يونيفيو (UNV) وبتورّد كاميرات المراقبة وأجهزة الحضور والأكسس كنترول بأسعار الجملة. الكتالوج مقسّم براند ← فئة ← موديل، وكل موديل بصفحة فيها مواصفاته من كتالوج المُصنّع. السعر بيتبعت بعرض على واتساب.</p>
-  <div class="hero-cta">
-    <a class="btn btn-primary" href="/brands/">تصفح الكتالوج</a>
-    <a class="btn btn-ghost" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">كلّمنا على واتساب</a>
+<section class="hero">
+  <div class="wrap hero-copy">
+    <div class="eyebrow">توريد جملة — ${esc(ADDRESS)}</div>
+    <h1>كاميرات مراقبة وأنظمة أمنية — توريد للتجار والموزعين</h1>
+    <p class="lead">أوشا تريد موزع معتمد يونيفيو (UNV) وبتورّد كاميرات المراقبة وأجهزة الحضور والأكسس كنترول بأسعار الجملة. الكتالوج مقسّم براند ← فئة ← موديل، وكل موديل بصفحة فيها مواصفاته من كتالوج المُصنّع. السعر بيتبعت بعرض على واتساب.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="/brands/">تصفح الكتالوج</a>
+      <a class="btn btn-ghost" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">كلّمنا على واتساب</a>
+    </div>
   </div>
-  </div>
-  <div class="hero-art"><img src="/assets/img/ipc2125lb.webp" alt="كاميرا يوني فيو IPC2125LB-AF40K-A2" width="1000" height="428"></div>
-</div>
+  ${heroBoard(rows)}
 </section>
 
 <section class="block"><div class="wrap">
@@ -523,6 +554,16 @@ function build(rows) {
     <div class="step"><h3>اختار الموديلات</h3><p>اتنقل براند ← فئة ← موديل، وضيف اللي محتاجه للسلة.</p></div>
     <div class="step"><h3>حدد الكميات</h3><p>افتح السلة وظبط كمية كل موديل، واكتب اسمك وملاحظاتك.</p></div>
     <div class="step"><h3>ابعت على واتساب</h3><p>زرار واحد يفتح واتساب بقايمة الموديلات والكميات — وبنرد بعرض السعر والتوافر.</p></div>
+  </div>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <div class="sec-head"><div><h2>لماذا أوشا تريد</h2><p>بائع جملة للأنظمة، مش متجر أونلاين.</p></div></div>
+  <div class="grid grid-cats why-grid">
+    <div class="why"><h3>موزع معتمد يونيفيو</h3><p>خط UNV كامل: كاميرات IP وأنالوج HD ومسجلات NVR وXVR من كتالوج المُصنّع.</p></div>
+    <div class="why"><h3>مواصفات من المصدر</h3><p>كل رقم في صفحة الموديل من كتالوج الشركة المصنّعة أو الـdatasheet الرسمي، من غير تقديرات.</p></div>
+    <div class="why"><h3>أسعار الجملة بعرض سعر</h3><p>السعر بيتحدد على الكمية والتوافر، وبيوصلك عرض مكتوب على واتساب.</p></div>
+    <div class="why"><h3>للتجار والموزعين والمقاولين</h3><p>تسعير وكميات للمشاريع، مع دعم فني في اختيار الموديل المناسب للاستخدام.</p></div>
   </div>
 </div></section>
 

@@ -787,3 +787,21 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .mm-wa,body.menu-open .site-head .mm-wa{color:var(--ink);font-weight:700}
 .cat-body .kicker,.kicker,.pairs .kicker,.rail-block .kicker{color:var(--ink-2)}
 .btn-ghost{color:var(--ink)}
+
+/* ---- hero: copy band on ink, media band on paper (board-ready) ---- */
+.hero-copy{max-width:860px;padding:56px 0 40px}
+.hero-copy h1{max-width:26ch}
+.hero-board{background:var(--paper);border-top:1px solid rgba(244,242,236,.12);padding:28px 0 20px}
+.hero-board img{display:block;width:100%;height:auto;max-width:var(--max);margin:0 auto;border-radius:var(--r-md);background:#fff}
+.hero-board-single img{max-width:640px;border-radius:var(--r-lg)}
+.hero-board-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:14px}
+.hero-board-cap{font-size:12.5px;color:var(--muted);line-height:1.6}
+@media (max-width:900px){
+  .hero-copy{padding:32px 0 26px}
+  .hero-board{padding:16px 0 14px}
+  .hero-board img{border-radius:var(--r-sm)}
+}
+/* why-choose block */
+.why{padding:18px 18px 20px}
+.why h3{font-size:15px;margin:0 0 6px}
+.why p{margin:0;font-size:13px;color:var(--muted);line-height:1.75}
