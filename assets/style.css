@@ -347,7 +347,7 @@ footer .muted{color:#8E8B84}
 /* image-led category cards */
 .grid-cats{gap:16px}
 .cat-card{padding:0;overflow:hidden;border-radius:16px}
-.cat-img{aspect-ratio:16/10;background:radial-gradient(circle at 50% 40%,#fff,#F1EEE6 78%);
+.cat-img{aspect-ratio:16/10;background:transparent;
   display:flex;align-items:center;justify-content:center;padding:14px;border-bottom:1px solid var(--line)}
 .cat-img img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 8px 14px rgba(20,18,15,.13))}
 .cat-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px}
@@ -366,10 +366,9 @@ footer .muted{color:#8E8B84}
 .detail-media{aspect-ratio:16/11;padding:26px}
 @media (min-width:1000px){.detail{grid-template-columns:1.1fr .9fr}}
 
-/* a category well must never read as empty, even before its image lands */
-.cat-img{position:relative;background:#fff}
-.cat-img::before{content:"";position:absolute;inset:14px;border-radius:10px;
-  background:radial-gradient(circle at 50% 45%,#F6F4EE,#EDE9DF 80%)}
+/* wells stay the paper colour so a blended white ground has nothing to band against */
+.cat-img{position:relative;background:var(--paper)}
+.cat-img::before{display:none}
 .cat-img img{position:relative;z-index:1}
 
 /* ================= product imagery: smaller everywhere ================= */

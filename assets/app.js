@@ -46,6 +46,18 @@
     clearTimeout(tmr); tmr = setTimeout(function(){ el.classList.remove('show'); }, 2200);
   }
 
+  /* ---------- analytics ---------- */
+  function track(name, params){
+    try { if(typeof gtag === 'function') gtag('event', name, params || {}); } catch(e){}
+  }
+  function payKey(){
+    var v = fields().pay;
+    if(!v) return 'cash';
+    if(v.indexOf('فودافون') > -1) return 'vodafone_cash';
+    if(v.indexOf('إنستا') > -1) return 'instapay';
+    return 'cash';
+  }
+
   /* add-to-cart buttons anywhere */
   document.addEventListener('click', function(ev){
     var b = ev.target.closest('[data-add]');
@@ -55,6 +67,7 @@
     try { item = JSON.parse(b.getAttribute('data-add')); } catch(e){ return; }
     var qtyEl = document.getElementById('qty');
     add(item, qtyEl ? qtyEl.value : 1);
+    track('add_to_cart', { item_id: item.model, item_name: item.name || '' });
   });
 
   /* ---------- cart page ---------- */
@@ -182,6 +195,7 @@
     if(!validate()){ toast('راجع رقم الموبايل والعنوان'); return; }
     var url = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(buildMessage());
     window.open(url, '_blank');
+    track('quote_request', { payment_method: payKey() });
   });
 
   document.addEventListener('click', function(ev){
@@ -189,7 +203,7 @@
     if(!c) return;
     ev.preventDefault();
     var text = buildMessage();
-    var done = function(){ toast('تم نسخ الرسالة'); };
+    var done = function(){ toast('تم نسخ الرسالة'); track('quote_request', { payment_method: payKey() }); };
     if(navigator.clipboard && navigator.clipboard.writeText){
       navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text); done(); });
     } else { fallbackCopy(text); done(); }

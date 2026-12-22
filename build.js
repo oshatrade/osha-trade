@@ -197,6 +197,8 @@ ${opts.noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="
 <meta property="og:site_name" content="${esc(SITE_NAME)}">
 <link rel="icon" href="/assets/img/favicon.png">
 <link rel="stylesheet" href="/assets/style.css?v=${CSSV}">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8SKZP9GCFP"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8SKZP9GCFP');</script>
 ${ld}
 </head>
 <body>
