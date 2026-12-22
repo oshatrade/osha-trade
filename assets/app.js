@@ -106,7 +106,9 @@
 
   function fields(){
     var g = function(id){ var el = document.getElementById(id); return el ? el.value.trim() : ''; };
-    return { name: g('cust-name'), phone: g('cust-phone'), addr: g('cust-addr'), note: g('cust-note') };
+    var payEl = document.querySelector('input[name="pay"]:checked');
+    return { name: g('cust-name'), phone: g('cust-phone'), addr: g('cust-addr'), note: g('cust-note'),
+             pay: payEl ? payEl.value : '' };
   }
 
   function buildMessage(){
@@ -122,6 +124,7 @@
     L.push('الاسم: ' + (f.name || '—'));
     L.push('الموبايل: ' + (f.phone || '—'));
     L.push('العنوان: ' + (f.addr || '—'));
+    L.push('طريقة الدفع: ' + (f.pay || '—'));
     L.push('');
     L.push('الأصناف المطلوبة:');
     items.forEach(function(i, n){
@@ -153,6 +156,9 @@
     var addrOk = f.addr.length >= 10;
     if(aErr){ aErr.textContent = addrOk ? '' : 'اكتب العنوان بالتفصيل — المحافظة والشارع على الأقل'; }
     if(!addrOk) ok = false;
+    var payErr = document.getElementById('err-pay');
+    if(!f.pay){ if(payErr) payErr.textContent = 'اختار طريقة الدفع'; ok = false; }
+    else if(payErr){ payErr.textContent = ''; }
     return ok;
   }
 

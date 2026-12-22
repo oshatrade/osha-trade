@@ -708,6 +708,12 @@ ${index.map((it) => `    <li data-s="${esc((it.c + ' ' + it.n + ' ' + it.e + ' '
     <div class="field" style="margin-top:14px"><label for="cust-name">الاسم</label><input id="cust-name" type="text" placeholder="اسمك أو اسم المحل" autocomplete="name"></div>
     <div class="field"><label for="cust-phone">رقم الموبايل</label><input id="cust-phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="tel"><span class="field-err" id="err-phone"></span></div>
     <div class="field"><label for="cust-addr">العنوان</label><textarea id="cust-addr" rows="2" placeholder="المحافظة — المدينة — الشارع" autocomplete="street-address"></textarea><span class="field-err" id="err-addr"></span></div>
+    <div class="field"><label>طريقة الدفع</label>
+      <div class="pay-opts">
+        <label class="pay-opt"><input type="radio" name="pay" value="الدفع عند الاستلام"><span>الدفع عند الاستلام</span></label>
+        <label class="pay-opt"><input type="radio" name="pay" value="فودافون كاش"><span>فودافون كاش</span></label>
+        <label class="pay-opt"><input type="radio" name="pay" value="إنستا باي"><span>إنستا باي</span></label>
+      </div><span class="field-err" id="err-pay"></span></div>
     <div class="field"><label for="cust-note">ملاحظات (اختياري)</label><textarea id="cust-note" rows="2" placeholder="مثلاً: عايز 8 كاميرات ومسجل 8 قنوات"></textarea></div>
     <div class="quote-preview"><div class="qp-head">الرسالة اللي هتتبعت</div><pre id="quote-text"></pre></div>
     <button class="btn btn-primary btn-block" id="send-wa" type="button">أرسل عرض السعر على واتساب</button>
