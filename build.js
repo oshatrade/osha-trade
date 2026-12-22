@@ -454,6 +454,10 @@ function productLD(m, catName, brandName) {
 }
 
 function write(p, content) {
+  if (/<head/i.test(content) && !/rel="canonical"/.test(content)) {
+    const rel = '/' + String(p).replace(/index\.html$/, '');
+    content = content.replace(/<head([^>]*)>/i, (m, a) => `<head${a}>\n<link rel="canonical" href="https://oshatrade.github.io${rel}">`);
+  }
   const full = p.endsWith('/') ? path.join(OUT, p.replace(/^\/|\/$/g, ''), 'index.html') : path.join(OUT, p.replace(/^\//, ''));
   fs.mkdirSync(path.dirname(full), { recursive: true });
   fs.writeFileSync(full, content, 'utf8');
@@ -1172,7 +1176,7 @@ function buildEnPages(rows) {
 </article>`;
   };
 
-  const note = `<p class="small muted" style="margin:0 0 18px">${Object.keys(enSpecFor).length} of these models open their manufacturer datasheet in English; the rest open the Arabic spec sheet until their English page is ready. Prices are quoted on WhatsApp.</p>`;
+  const note = `<p class="small muted" style="margin:0 0 18px">Every model in the catalogue has its own English specification page here, built from the manufacturer's own datasheet for that model code. Prices are quoted on WhatsApp.</p>`;
 
   const brands = META.brands.filter((b) => rows.some((m) => m.brand === b.id));
   const brandCards = brands.map((b) => {
