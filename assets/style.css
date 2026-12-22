@@ -740,3 +740,8 @@ footer{padding:var(--s8) 0 var(--s6)}
   .site-head{background:var(--ink);padding:0}
   .head-shell{background:transparent;border:0;border-radius:0}
 }
+
+/* stage 2 start: white wells so the 800x800 canvas disappears into the frame */
+.model-card .model-media,.cat-img,.detail-media,.cart-thumb,.gal-thumb{background:#fff}
+.card{background:#fff}
+.hero-art img{background:#fff}
