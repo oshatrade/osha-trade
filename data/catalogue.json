@@ -4,11 +4,11 @@
    "id": "uniview",
    "name_en": "Uniview",
    "name_ar": "يوني فيو",
-   "h1_ar": "كاميرات مراقبة ومسجلات",
+   "h1_ar": "كاميرات مراقبة وأجهزة التسجيل",
    "tag_en": "Authorised Uniview (UNV) distributor — IP cameras, HD analog cameras, NVR and XVR recorders",
-   "tag_ar": "موزع معتمد يونيفيو (UNV) — كاميرات IP وكاميرات أنالوج HD ومسجلات NVR وXVR",
+   "tag_ar": "موزع معتمد يونيفيو (UNV) — كاميرات IP وكاميرات أنالوج HD وأجهزة تسجيل NVR وXVR",
    "desc_en": "Authorised Uniview (UNV) distributor. The full line: 5MP IP cameras, analog turret and bullet cameras with TVI/AHD/CVI/CVBS output, and NVR/XVR recorders from 4 to 32 channels.",
-   "desc_ar": "موزع معتمد يونيفيو (UNV). خط يوني فيو الكامل: كاميرات IP بدقة 5 ميجابكسل، كاميرات توريت وبوليت أنالوج بخرج TVI/AHD/CVI/CVBS، ومسجلات NVR وDVR هجينة من 4 قنوات لحد 32 قناة."
+   "desc_ar": "موزع معتمد يونيفيو (UNV). خط يوني فيو الكامل: كاميرات IP بدقة 5 ميجابكسل، كاميرات توريت وبوليت أنالوج بخرج TVI/AHD/CVI/CVBS، وأجهزة تسجيل NVR وDVR هجينة من 4 قنوات لحد 32 قناة."
   },
   {
    "id": "zkteco",
@@ -26,9 +26,9 @@
    "name_ar": "تي بي لينك",
    "h1_ar": "شبكات وكاميرات مراقبة",
    "tag_en": "Routers, range extenders, switches, adapters",
-   "tag_ar": "راوترات، مقويات شبكة، سويتشات، وكروت شبكة",
+   "tag_ar": "راوترات، موسّعات نطاق واي فاي، سويتشات، وكروت واي فاي USB",
    "desc_en": "TP-Link networking: wireless and ADSL routers, range extenders, PoE and unmanaged switches, and network adapters.",
-   "desc_ar": "خط TP-Link الكامل: راوترات لاسلكية وADSL، مقويات شبكة، سويتشات PoE وعادية، وكروت ومحولات شبكة."
+   "desc_ar": "خط TP-Link الكامل: راوترات لاسلكية وADSL، موسّعات نطاق واي فاي، سويتشات PoE وعادية، وكروت واي فاي USB."
   },
   {
    "id": "tapo",
@@ -46,9 +46,9 @@
    "name_ar": "ميركوسيس",
    "h1_ar": "شبكات وكاميرات مراقبة",
    "tag_en": "Cameras, switches, extenders and adapters",
-   "tag_ar": "كاميرات، سويتشات، مقويات، ومحولات شبكة",
+   "tag_ar": "كاميرات، سويتشات، موسّعات نطاق واي فاي، وكروت واي فاي USB",
    "desc_en": "The Mercusys line: surveillance cameras, switches, range extenders and network adapters, a brand of its own.",
-   "desc_ar": "خط ميركوسيس: كاميرات مراقبة، سويتشات، مقويات شبكة، ومحولات شبكة، براند مستقل بقنواته ومواصفاته."
+   "desc_ar": "خط ميركوسيس: كاميرات مراقبة، سويتشات، موسّعات نطاق واي فاي، وكروت واي فاي USB، براند مستقل بقنواته ومواصفاته."
   }
  ],
  "categories": [
@@ -63,25 +63,25 @@
   {
    "id": "hd-cameras",
    "brand": "uniview",
-   "name_ar": "كاميرات أنالوج HD (AHD/TVI)",
-   "name_en": "HD Analog Cameras (AHD/TVI)",
-   "desc_ar": "كاميرات توريت وبوليت بخرج BNC تدعم TVI / AHD / CVI / CVBS وتتوصل على مسجلات DVR الهجينة (XVR).",
+   "name_ar": "كاميرات أنالوج HD (AHD/TVI/CVI)",
+   "name_en": "HD Analog Cameras (AHD/TVI/CVI)",
+   "desc_ar": "كاميرات توريت وبوليت بخرج BNC تدعم TVI / AHD / CVI / CVBS وتتوصل على أجهزة التسجيل DVR الهجينة (XVR).",
    "desc_en": "Turret and bullet cameras with BNC output supporting TVI / AHD / CVI / CVBS, wired to hybrid DVR (XVR) recorders."
   },
   {
    "id": "nvr",
    "brand": "uniview",
-   "name_ar": "مسجلات NVR",
+   "name_ar": "أجهزة تسجيل NVR",
    "name_en": "NVR Recorders",
-   "desc_ar": "مسجلات شبكة لتسجيل كاميرات IP — من 4 قنوات لحد 32 قناة.",
+   "desc_ar": "أجهزة التسجيل شبكة لتسجيل كاميرات IP — من 4 قنوات لحد 32 قناة.",
    "desc_en": "Network recorders for IP cameras, from 4 channels up to 32."
   },
   {
    "id": "xvr",
    "brand": "uniview",
-   "name_ar": "مسجلات DVR هجين (XVR)",
+   "name_ar": "أجهزة تسجيل هجينة (XVR)",
    "name_en": "Hybrid DVR Recorders (XVR)",
-   "desc_ar": "مسجلات DVR هجينة تجمع الكاميرات الأنالوج وكاميرات IP على جهاز واحد.",
+   "desc_ar": "أجهزة تسجيل هجينة تجمع الكاميرات الأنالوج وكاميرات IP على جهاز واحد.",
    "desc_en": "Hybrid DVR recorders that take analog cameras and IP cameras on one box."
   },
   {
@@ -103,8 +103,8 @@
   {
    "id": "tapo-cameras",
    "brand": "tplink",
-   "name_ar": "كاميرات Tapo",
-   "name_en": "Tapo Cameras",
+   "name_ar": "كاميرات",
+   "name_en": "Cameras",
    "desc_ar": "كاميرات مراقبة منزلية من Tapo — Wi-Fi، رؤية ليلية، وكشف حركة.",
    "desc_en": "Tapo home cameras with Wi-Fi, night vision and motion detection."
   },
@@ -119,9 +119,9 @@
   {
    "id": "extenders",
    "brand": "tplink",
-   "name_ar": "مقويات الشبكة",
+   "name_ar": "موسّعات نطاق واي فاي (Range Extender)",
    "name_en": "Range Extenders",
-   "desc_ar": "مقويات Wi-Fi لتوسيع التغطية في المنزل أو المكتب.",
+   "desc_ar": "موسّعات نطاق واي فاي لتوسيع التغطية في المنزل أو المكتب.",
    "desc_en": "Wi-Fi range extenders that widen coverage at home or in the office."
   },
   {
@@ -135,9 +135,9 @@
   {
    "id": "adapters",
    "brand": "tplink",
-   "name_ar": "كروت ومحولات شبكة",
-   "name_en": "Adapters",
-   "desc_ar": "كروت Wi-Fi USB ومحولات شبكة.",
+   "name_ar": "كروت واي فاي USB",
+   "name_en": "USB Wi-Fi Adapters",
+   "desc_ar": "كروت واي فاي USB لتوصيل الكمبيوتر بشبكة لاسلكية.",
    "desc_en": "USB Wi-Fi adapters and network adapters."
   },
   {
@@ -167,9 +167,9 @@
   {
    "id": "adapters",
    "brand": "mercusys",
-   "name_ar": "محولات",
-   "name_en": "Adapters",
-   "desc_ar": "كروت واي فاي USB ومحولات شبكة من ميركوسيس.",
+   "name_ar": "كروت واي فاي USB",
+   "name_en": "USB Wi-Fi Adapters",
+   "desc_ar": "كروت واي فاي USB نانو من ميركوسيس.",
    "desc_en": "Mercusys USB Wi-Fi adapters."
   }
  ],
@@ -275,7 +275,7 @@
      "value": "ONVIF Profile S/G/T — RTSP — API/SDK"
     },
     {
-     "label_ar": "التوافق مع المسجلات",
+     "label_ar": "التوافق مع أجهزة التسجيل",
      "label_en": "Recorder compatibility",
      "value": "تعمل على أي NVR يدعم ONVIF/RTSP، أو تسجل على كارت ميموري"
     },
@@ -396,7 +396,7 @@
      "value": "ONVIF Profile S/G/T — RTSP — API/SDK"
     },
     {
-     "label_ar": "التوافق مع المسجلات",
+     "label_ar": "التوافق مع أجهزة التسجيل",
      "label_en": "Recorder compatibility",
      "value": "تعمل على أي NVR يدعم ONVIF/RTSP، أو تسجل على كارت ميموري"
     },
@@ -492,7 +492,7 @@
      "value": "ONVIF Profile S/G/T — RTSP — API/SDK"
     },
     {
-     "label_ar": "التوافق مع المسجلات",
+     "label_ar": "التوافق مع أجهزة التسجيل",
      "label_en": "Recorder compatibility",
      "value": "تعمل على أي NVR يدعم ONVIF/RTSP، أو تسجل على كارت ميموري"
     },
@@ -598,9 +598,9 @@
      "value": "سقف (افتراضي) — حامل حائط أو عمود اختياري"
     },
     {
-     "label_ar": "التوافق مع المسجلات",
+     "label_ar": "التوافق مع أجهزة التسجيل",
      "label_en": "Recorder compatibility",
-     "value": "تسجيل 5 ميجا على القناة الأنالوج يحتاج مسجل يدعم 5MP مثل XVR301-16G3 (5MP Lite@6fps) — مسجلات XVR301-04F/08F تسجل حتى 1080P Lite فقط"
+     "value": "تسجيل 5 ميجا على القناة الأنالوج يحتاج جهاز تسجيل يدعم 5MP مثل XVR301-16G3 (5MP Lite@6fps) — أجهزة التسجيل XVR301-04F/08F تسجل حتى 1080P Lite فقط"
     },
     {
      "label_ar": "الضمان",
@@ -709,9 +709,9 @@
      "value": "-30° إلى 60° مئوية — رطوبة حتى 95%"
     },
     {
-     "label_ar": "التوافق مع المسجلات",
+     "label_ar": "التوافق مع أجهزة التسجيل",
      "label_en": "Recorder compatibility",
-     "value": "تعمل على كل مسجلات DVR الهجينة (XVR) التي تسجل 1080P — مثل XVR301-04F و XVR301-08F"
+     "value": "تعمل على كل أجهزة التسجيل DVR الهجينة (XVR) التي تسجل 1080P — مثل XVR301-04F و XVR301-08F"
     },
     {
      "label_ar": "الضمان",
@@ -810,9 +810,9 @@
      "value": "182 جرام"
     },
     {
-     "label_ar": "التوافق مع المسجلات",
+     "label_ar": "التوافق مع أجهزة التسجيل",
      "label_en": "Recorder compatibility",
-     "value": "تعمل على كل مسجلات DVR الهجينة (XVR) التي تسجل 1080P — مثل XVR301-04F و XVR301-08F"
+     "value": "تعمل على كل أجهزة التسجيل DVR الهجينة (XVR) التي تسجل 1080P — مثل XVR301-04F و XVR301-08F"
     },
     {
      "label_ar": "الضمان",
@@ -911,9 +911,9 @@
      "value": "135 جرام"
     },
     {
-     "label_ar": "التوافق مع المسجلات",
+     "label_ar": "التوافق مع أجهزة التسجيل",
      "label_en": "Recorder compatibility",
-     "value": "تعمل على كل مسجلات DVR الهجينة (XVR) التي تسجل 1080P — مثل XVR301-04F و XVR301-08F"
+     "value": "تعمل على كل أجهزة التسجيل DVR الهجينة (XVR) التي تسجل 1080P — مثل XVR301-04F و XVR301-08F"
     },
     {
      "label_ar": "الضمان",
@@ -1007,9 +1007,9 @@
      "value": "135 جرام"
     },
     {
-     "label_ar": "التوافق مع المسجلات",
+     "label_ar": "التوافق مع أجهزة التسجيل",
      "label_en": "Recorder compatibility",
-     "value": "تعمل على كل مسجلات DVR الهجينة (XVR) التي تسجل 1080P — مثل XVR301-04F و XVR301-08F"
+     "value": "تعمل على كل أجهزة التسجيل DVR الهجينة (XVR) التي تسجل 1080P — مثل XVR301-04F و XVR301-08F"
     },
     {
      "label_ar": "الضمان",
@@ -1103,9 +1103,9 @@
      "value": "145 جرام"
     },
     {
-     "label_ar": "التوافق مع المسجلات",
+     "label_ar": "التوافق مع أجهزة التسجيل",
      "label_en": "Recorder compatibility",
-     "value": "تعمل على كل مسجلات DVR الهجينة (XVR) التي تسجل 1080P — مثل XVR301-04F و XVR301-08F"
+     "value": "تعمل على كل أجهزة التسجيل DVR الهجينة (XVR) التي تسجل 1080P — مثل XVR301-04F و XVR301-08F"
     },
     {
      "label_ar": "الضمان",
@@ -1199,9 +1199,9 @@
      "value": "135 جرام"
     },
     {
-     "label_ar": "التوافق مع المسجلات",
+     "label_ar": "التوافق مع أجهزة التسجيل",
      "label_en": "Recorder compatibility",
-     "value": "تسجيل 5 ميجا على القناة الأنالوج يحتاج مسجل يدعم 5MP مثل XVR301-16G3 (5MP Lite@6fps) — مسجلات XVR301-04F/08F تسجل حتى 1080P Lite فقط"
+     "value": "تسجيل 5 ميجا على القناة الأنالوج يحتاج جهاز تسجيل يدعم 5MP مثل XVR301-16G3 (5MP Lite@6fps) — أجهزة التسجيل XVR301-04F/08F تسجل حتى 1080P Lite فقط"
     },
     {
      "label_ar": "الضمان",
@@ -1295,9 +1295,9 @@
      "value": "145 جرام"
     },
     {
-     "label_ar": "التوافق مع المسجلات",
+     "label_ar": "التوافق مع أجهزة التسجيل",
      "label_en": "Recorder compatibility",
-     "value": "تسجيل 5 ميجا على القناة الأنالوج يحتاج مسجل يدعم 5MP مثل XVR301-16G3 (5MP Lite@6fps) — مسجلات XVR301-04F/08F تسجل حتى 1080P Lite فقط"
+     "value": "تسجيل 5 ميجا على القناة الأنالوج يحتاج جهاز تسجيل يدعم 5MP مثل XVR301-16G3 (5MP Lite@6fps) — أجهزة التسجيل XVR301-04F/08F تسجل حتى 1080P Lite فقط"
     },
     {
      "label_ar": "الضمان",
@@ -1391,9 +1391,9 @@
      "value": "205 جرام"
     },
     {
-     "label_ar": "التوافق مع المسجلات",
+     "label_ar": "التوافق مع أجهزة التسجيل",
      "label_en": "Recorder compatibility",
-     "value": "تسجيل 5 ميجا على القناة الأنالوج يحتاج مسجل يدعم 5MP مثل XVR301-16G3 (5MP Lite@6fps) — مسجلات XVR301-04F/08F تسجل حتى 1080P Lite فقط"
+     "value": "تسجيل 5 ميجا على القناة الأنالوج يحتاج جهاز تسجيل يدعم 5MP مثل XVR301-16G3 (5MP Lite@6fps) — أجهزة التسجيل XVR301-04F/08F تسجل حتى 1080P Lite فقط"
     },
     {
      "label_ar": "الضمان",
@@ -1434,7 +1434,7 @@
     {
      "label_ar": "النوع",
      "label_en": "Type",
-     "value": "مسجل شبكي NVR — سلسلة NVR304-B-IQ"
+     "value": "جهاز تسجيل شبكي (NVR) — سلسلة NVR304-B-IQ"
     },
     {
      "label_ar": "القنوات",
@@ -1511,7 +1511,7 @@
    "brand": "uniview",
    "category": "nvr",
    "model": "NVR304-32B-IQ",
-   "name_ar": "مسجل NVR 32 قناة",
+   "name_ar": "جهاز تسجيل NVR 32 قناة",
    "name_en": "32-Channel Network Video Recorder",
    "image": "nvr304.webp",
    "sort": 130,
@@ -1540,7 +1540,7 @@
     {
      "label_ar": "النوع",
      "label_en": "Type",
-     "value": "مسجل شبكي NVR — سلسلة NVR301-S3"
+     "value": "جهاز تسجيل شبكي (NVR) — سلسلة NVR301-S3"
     },
     {
      "label_ar": "القنوات",
@@ -1622,7 +1622,7 @@
    "brand": "uniview",
    "category": "nvr",
    "model": "NVR301-16S3",
-   "name_ar": "مسجل NVR 16 قناة",
+   "name_ar": "جهاز تسجيل NVR 16 قناة",
    "name_en": "16-Channel 1-SATA Network Video Recorder",
    "image": "nvr301-16s3.webp",
    "sort": 140,
@@ -1651,7 +1651,7 @@
     {
      "label_ar": "النوع",
      "label_en": "Type",
-     "value": "مسجل شبكي NVR — سلسلة NVR301-S3"
+     "value": "جهاز تسجيل شبكي (NVR) — سلسلة NVR301-S3"
     },
     {
      "label_ar": "القنوات",
@@ -1733,7 +1733,7 @@
    "brand": "uniview",
    "category": "nvr",
    "model": "NVR301-08S3",
-   "name_ar": "مسجل NVR 8 قنوات",
+   "name_ar": "جهاز تسجيل NVR 8 قنوات",
    "name_en": "8-Channel 1-SATA Network Video Recorder",
    "image": "nvr301-08s3.webp",
    "sort": 150,
@@ -1762,7 +1762,7 @@
     {
      "label_ar": "النوع",
      "label_en": "Type",
-     "value": "مسجل هجين XVR — سلسلة XVR301-F"
+     "value": "جهاز تسجيل هجين (XVR) — سلسلة XVR301-F"
     },
     {
      "label_ar": "القنوات",
@@ -1814,7 +1814,7 @@
    "brand": "uniview",
    "category": "xvr",
    "model": "XVR301-04F",
-   "name_ar": "مسجل XVR هجين 4 قنوات",
+   "name_ar": "جهاز تسجيل XVR هجين 4 قنوات",
    "name_en": "4-Channel Hybrid DVR",
    "image": "xvr301-04f.webp",
    "sort": 160,
@@ -1843,7 +1843,7 @@
     {
      "label_ar": "النوع",
      "label_en": "Type",
-     "value": "مسجل هجين XVR — سلسلة XVR301-F"
+     "value": "جهاز تسجيل هجين (XVR) — سلسلة XVR301-F"
     },
     {
      "label_ar": "القنوات",
@@ -1895,7 +1895,7 @@
    "brand": "uniview",
    "category": "xvr",
    "model": "XVR301-08F",
-   "name_ar": "مسجل XVR هجين 8 قنوات",
+   "name_ar": "جهاز تسجيل XVR هجين 8 قنوات",
    "name_en": "8-Channel Hybrid DVR",
    "image": "xvr301-08f.webp",
    "sort": 170,
@@ -1924,7 +1924,7 @@
     {
      "label_ar": "النوع",
      "label_en": "Type",
-     "value": "مسجل هجين XVR — سلسلة XVR301-G3"
+     "value": "جهاز تسجيل هجين (XVR) — سلسلة XVR301-G3"
     },
     {
      "label_ar": "القنوات",
@@ -1976,7 +1976,7 @@
    "brand": "uniview",
    "category": "xvr",
    "model": "XVR301-16G3",
-   "name_ar": "مسجل XVR هجين 16 قناة 5 ميجا",
+   "name_ar": "جهاز تسجيل XVR هجين 16 قناة 5 ميجا",
    "name_en": "16-Channel 5MP Hybrid DVR",
    "image": "xvr301-16g3.webp",
    "sort": 180,
@@ -2073,7 +2073,7 @@
      "value": "ONVIF Profile S/G/T — RTSP — API/SDK"
     },
     {
-     "label_ar": "التوافق مع المسجلات",
+     "label_ar": "التوافق مع أجهزة التسجيل",
      "label_en": "Recorder compatibility",
      "value": "تعمل على أي NVR يدعم ONVIF/RTSP، أو تسجل على كارت ميموري"
     },
@@ -2184,7 +2184,7 @@
      "value": "ONVIF Profile S/G/T — RTSP — API/SDK"
     },
     {
-     "label_ar": "التوافق مع المسجلات",
+     "label_ar": "التوافق مع أجهزة التسجيل",
      "label_en": "Recorder compatibility",
      "value": "تعمل على أي NVR يدعم ONVIF/RTSP، أو تسجل على كارت ميموري"
     },
@@ -2295,7 +2295,7 @@
      "value": "ONVIF Profile S/G/T — RTSP — API/SDK"
     },
     {
-     "label_ar": "التوافق مع المسجلات",
+     "label_ar": "التوافق مع أجهزة التسجيل",
      "label_en": "Recorder compatibility",
      "value": "تعمل على أي NVR يدعم ONVIF/RTSP، أو تسجل على كارت ميموري"
     },
@@ -2406,7 +2406,7 @@
      "value": "ONVIF Profile S/G/T — RTSP — API/SDK"
     },
     {
-     "label_ar": "التوافق مع المسجلات",
+     "label_ar": "التوافق مع أجهزة التسجيل",
      "label_en": "Recorder compatibility",
      "value": "تعمل على أي NVR يدعم ONVIF/RTSP، أو تسجل على كارت ميموري"
     },
@@ -2454,7 +2454,7 @@
     {
      "label_ar": "السعة",
      "label_en": "Capacity",
-     "value": "3,000 بصمة — 3,000 كارت (أو 1,000 مع SSR)"
+     "value": "3,000 بصمة — 3,000 كارت"
     },
     {
      "label_ar": "المعاملات المسجلة",
@@ -4219,7 +4219,7 @@
     {
      "label_ar": "النوع",
      "label_en": "Type",
-     "value": "مقوي شبكة لاسلكية بتركيب حائط"
+     "value": "موسّع نطاق واي فاي لاسلكي بتركيب حائط"
     },
     {
      "label_ar": "الشبكة",
@@ -4232,23 +4232,23 @@
      "value": "زر RE للتوسيع وزر إعادة ضبط"
     },
     {
-     "label_ar": "بيئة التشغيل",
-     "label_en": "Operating environment",
+     "label_ar": "النطاق الترددي",
+     "label_en": "Frequency band",
      "value": "2.4 إلى 2.4835 جيجاهرتز — IEEE 802.11n/g/b"
     },
     {
-     "label_ar": "زاوية الرؤية",
-     "label_en": "Angle of view",
+     "label_ar": "الهوائي",
+     "label_en": "Antenna",
      "value": "هوائيان داخليان"
     },
     {
-     "label_ar": "الرؤية الليلية",
-     "label_en": "Night vision",
+     "label_ar": "معدل النقل",
+     "label_en": "Transfer rate",
      "value": "معدل الإرسال: حتى 300 ميجابت (11n) / 54 (11g) / 11 (11b)"
     },
     {
-     "label_ar": "الضغط",
-     "label_en": "Compression",
+     "label_ar": "التشفير",
+     "label_en": "Encryption",
      "value": "تشفير WEP 64/128/152 و WPA-PSK / WPA2-PSK"
     },
     {
@@ -4260,6 +4260,11 @@
      "label_ar": "الأبعاد",
      "label_en": "Dimensions",
      "value": "110.0 × 65.8 × 75.2 مم"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "0 إلى 40 °مئوية — تخزين -40 إلى 70 °مئوية"
     },
     {
      "label_ar": "الاعتمادات",
@@ -4276,7 +4281,7 @@
    "brand": "tplink",
    "category": "extenders",
    "model": "TL-WA850RE",
-   "name_ar": "مقوي واي فاي 300 ميجا — TL-WA850RE",
+   "name_ar": "موسّع نطاق واي فاي 300 ميجا — TL-WA850RE",
    "name_en": "TL-WA850RE 300Mbps Wi-Fi Range Extender",
    "image": "tplink-tl-wa850re.webp",
    "sort": 530,
@@ -4305,7 +4310,7 @@
     {
      "label_ar": "النوع",
      "label_en": "Type",
-     "value": "مقوي شبكة لاسلكية بهوائيين خارجيين"
+     "value": "موسّع نطاق واي فاي لاسلكي بهوائيين خارجيين"
     },
     {
      "label_ar": "الشبكة",
@@ -4318,23 +4323,23 @@
      "value": "زر WPS وزر إعادة ضبط"
     },
     {
-     "label_ar": "بيئة التشغيل",
-     "label_en": "Operating environment",
+     "label_ar": "النطاق الترددي",
+     "label_en": "Frequency band",
      "value": "2.4 إلى 2.4835 جيجاهرتز — IEEE 802.11n/g/b"
     },
     {
-     "label_ar": "زاوية الرؤية",
-     "label_en": "Angle of view",
+     "label_ar": "الهوائي",
+     "label_en": "Antenna",
      "value": "هوائيان خارجيان"
     },
     {
-     "label_ar": "الرؤية الليلية",
-     "label_en": "Night vision",
+     "label_ar": "معدل النقل",
+     "label_en": "Transfer rate",
      "value": "معدل الإرسال: حتى 300 ميجابت (11n) / 54 (11g) / 11 (11b)"
     },
     {
-     "label_ar": "الضغط",
-     "label_en": "Compression",
+     "label_ar": "التشفير",
+     "label_en": "Encryption",
      "value": "تشفير WEP 64/128/152 و WPA-PSK / WPA2-PSK"
     },
     {
@@ -4346,6 +4351,11 @@
      "label_ar": "الأبعاد",
      "label_en": "Dimensions",
      "value": "80 × 77.8 × 77.3 مم"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "0 إلى 40 °مئوية — تخزين -40 إلى 70 °مئوية"
     },
     {
      "label_ar": "الاعتمادات",
@@ -4362,7 +4372,7 @@
    "brand": "tplink",
    "category": "extenders",
    "model": "TL-WA855RE",
-   "name_ar": "مقوي واي فاي 300 ميجا — TL-WA855RE",
+   "name_ar": "موسّع نطاق واي فاي 300 ميجا — TL-WA855RE",
    "name_en": "TL-WA855RE 300Mbps Wi-Fi Range Extender",
    "image": "tplink-tl-wa855re.webp",
    "sort": 540,
@@ -4399,23 +4409,23 @@
      "value": "USB 2.0"
     },
     {
-     "label_ar": "زاوية الرؤية",
-     "label_en": "Angle of view",
+     "label_ar": "الهوائي",
+     "label_en": "Antenna",
      "value": "هوائي خارجي متعدد الاتجاهات 4dBi (RP-SMA) — قابل للفك"
     },
     {
-     "label_ar": "بيئة التشغيل",
-     "label_en": "Operating environment",
+     "label_ar": "النطاق الترددي",
+     "label_en": "Frequency band",
      "value": "2.400 إلى 2.4835 جيجاهرتز — IEEE 802.11n/g/b"
     },
     {
-     "label_ar": "الرؤية الليلية",
-     "label_en": "Night vision",
+     "label_ar": "معدل النقل",
+     "label_en": "Transfer rate",
      "value": "معدل الإرسال: حتى 150 ميجابت (11n) / 54 (11g) / 11 (11b)"
     },
     {
-     "label_ar": "الضغط",
-     "label_en": "Compression",
+     "label_ar": "التشفير",
+     "label_en": "Encryption",
      "value": "تشفير WEP 64/128 و WPA-PSK / WPA2-PSK — زر WPS"
     },
     {
@@ -4427,6 +4437,11 @@
      "label_ar": "الأبعاد",
      "label_en": "Dimensions",
      "value": "93.5 × 26 × 11 مم"
+    },
+    {
+     "label_ar": "بيئة التشغيل",
+     "label_en": "Operating environment",
+     "value": "0 إلى 40 °مئوية — تخزين -40 إلى 70 °مئوية"
     },
     {
      "label_ar": "الاعتمادات",
@@ -4480,23 +4495,23 @@
      "value": "USB 2.0"
     },
     {
-     "label_ar": "زاوية الرؤية",
-     "label_en": "Angle of view",
+     "label_ar": "الهوائي",
+     "label_en": "Antenna",
      "value": "هوائي داخلي"
     },
     {
-     "label_ar": "بيئة التشغيل",
-     "label_en": "Operating environment",
+     "label_ar": "النطاق الترددي",
+     "label_en": "Frequency band",
      "value": "2.400 إلى 2.4835 جيجاهرتز — IEEE 802.11b/g/n"
     },
     {
-     "label_ar": "الرؤية الليلية",
-     "label_en": "Night vision",
+     "label_ar": "معدل النقل",
+     "label_en": "Transfer rate",
      "value": "معدل الإرسال: حتى 150 ميجابت (11n) / 54 (11g) / 11 (11b)"
     },
     {
-     "label_ar": "الضغط",
-     "label_en": "Compression",
+     "label_ar": "التشفير",
+     "label_en": "Encryption",
      "value": "تشفير WEP 64/128 و WPA/WPA2 — دعم IEEE 802.1X"
     },
     {
@@ -4683,13 +4698,13 @@
      "value": "4 مم — فتحة F2.0 — زاوية 80° قطرية / 71° أفقية / 39° رأسية"
     },
     {
-     "label_ar": "زاوية الرؤية",
-     "label_en": "Angle of view",
+     "label_ar": "مدى الدوران (Pan/Tilt)",
+     "label_en": "Pan/Tilt range",
      "value": "دوران أفقي 340° (تغطية 360°) ورأسي 70° (تغطية 110°)"
     },
     {
-     "label_ar": "الرؤية الليلية",
-     "label_en": "Night vision",
+     "label_ar": "معدل النقل",
+     "label_en": "Transfer rate",
      "value": "أشعة تحت حمراء 850 نانومتر حتى 12 متر (40 قدم)"
     },
     {
@@ -4799,8 +4814,8 @@
      "value": "4 مم — فتحة F2.0 — زاوية 86° قطرية / 73° أفقية / 40° رأسية"
     },
     {
-     "label_ar": "زاوية الرؤية",
-     "label_en": "Angle of view",
+     "label_ar": "مدى الدوران (Pan/Tilt)",
+     "label_en": "Pan/Tilt range",
      "value": "دوران أفقي 340° (تغطية 360°) ورأسي 70° (تغطية 110°)"
     },
     {
@@ -4915,8 +4930,8 @@
      "value": "4 مم — فتحة F2.0 — زاوية 87° قطرية / 74° أفقية / 40° رأسية"
     },
     {
-     "label_ar": "زاوية الرؤية",
-     "label_en": "Angle of view",
+     "label_ar": "مدى الدوران (Pan/Tilt)",
+     "label_en": "Pan/Tilt range",
      "value": "دوران أفقي 340° (تغطية 360°) ورأسي 90° (تغطية 130°)"
     },
     {
@@ -5036,8 +5051,8 @@
      "value": "4 مم — فتحة F2.0 — زاوية 87° قطرية / 74° أفقية / 40° رأسية"
     },
     {
-     "label_ar": "زاوية الرؤية",
-     "label_en": "Angle of view",
+     "label_ar": "مدى الدوران (Pan/Tilt)",
+     "label_en": "Pan/Tilt range",
      "value": "دوران أفقي 340° (تغطية 360°) ورأسي 90° (تغطية 130°)"
     },
     {

@@ -811,3 +811,17 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 @media (max-width:700px){
   .hero-board-m2{display:block;width:100%;height:auto;max-width:var(--max);margin:10px auto 0;border-radius:var(--r-sm);background:#fff}
 }
+
+/* hero = approved family-line banner (baked artwork, real link over the CTA) */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.hero-banner-hero{background:var(--paper);border-bottom:1px solid var(--line);overflow:visible}
+.hero-banner{position:relative;max-width:2400px;margin:0 auto;line-height:0}
+.hero-banner img{display:block;width:100%;height:auto;max-width:2400px}
+.hero-banner-cta{position:absolute;right:5.75%;top:38.44%;width:17.67%;height:6.22%;border-radius:999px;line-height:1}
+.hero-banner-cta:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.hero-foot{display:flex;justify-content:flex-end;padding:14px 0 0}
+@media (max-width:700px){
+  .hero-banner-cta{right:6.3%;top:73.26%;width:37.41%;height:5.78%}
+  .hero-foot{justify-content:center;padding:12px 0 0}
+  .hero-foot .btn{width:100%;justify-content:center}
+}

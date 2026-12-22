@@ -21,6 +21,32 @@ const money = (v) => Number(v).toLocaleString('en-US');
 const priceHTML = (m, big) => (m.price > 0
   ? `<div class="price${big ? ' price-lg' : ''}"><b>${money(m.price)}</b> <span>ج.م</span></div>`
   : `<div class="price${big ? ' price-lg' : ''} price-ask">السعر عند الطلب</div>`);
+// Hero banner per language: swapping the English side in = add/replace the "en" entry only.
+const HERO_BANNER = {
+  ar: {
+    wide: 'hero-banner-ar.webp', wide2: 'hero-banner-ar-2x.webp', tall: 'hero-banner-ar-m.webp',
+    alt: 'أوشا تريد ويونيفيو — شريكك في توريد حلول الأمن والشبكات: كاميرات، أجهزة التسجيل، شبكات وأنظمة أمن',
+    cta: '/b/uniview/', ctaLabel: 'تصفح منتجات يونيفيو',
+  },
+  // en: { wide: 'hero-banner-en.webp', wide2: 'hero-banner-en-2x.webp', tall: 'hero-banner-en-m.webp',
+  //       alt: 'Osha Trade + Uniview — your supply partner for security and network solutions',
+  //       cta: '/en/b/uniview/', ctaLabel: 'Browse Uniview products' },
+};
+function heroBanner(lang) {
+  const h = HERO_BANNER[lang] || HERO_BANNER.ar;
+  return `<section class="hero hero-banner-hero">
+  <h1 class="sr-only">${esc(h.alt)}</h1>
+  <div class="hero-banner">
+    <picture>
+      <source media="(max-width:700px)" srcset="/assets/img/${h.tall}">
+      <img src="/assets/img/${h.wide}" srcset="/assets/img/${h.wide} 1200w, /assets/img/${h.wide2} 2400w" sizes="100vw" alt="${esc(h.alt)}" width="2400" height="1350" decoding="async" fetchpriority="high">
+    </picture>
+    <a class="hero-banner-cta" href="${h.cta}" aria-label="${esc(h.ctaLabel)}"><span class="sr-only">${esc(h.ctaLabel)}</span></a>
+  </div>
+  <div class="wrap hero-foot"><a class="btn btn-ghost btn-sm" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">أو كلّمنا على واتساب</a></div>
+</section>`;
+}
+
 const ADDRESS = 'باب اللوق — وسط البلد، القاهرة';
 const SITE_NAME = 'أوشا تريد';
 const NAME_AR = 'أوشا تريد';
@@ -33,8 +59,8 @@ const T = (page) => `${page} | ${NAME_AR} — ${CORE}`;
 const BRANDS = {
   uniview: {
     en: 'Uniview', ar: 'يوني فيو', alt: ['UNV', 'يونيفيو', 'يوني فيو'],
-    tag: 'كاميرات IP وكاميرات أنالوج HD ومسجلات NVR وDVR',
-    desc: 'خط يوني فيو (UNV) الكامل: كاميرات IP بدقة 5 ميجابكسل، كاميرات توريت وبوليت أنالوج بخرج TVI/AHD/CVI/CVBS، ومسجلات NVR وDVR هجينة بقنوات مختلفة. كل موديل بصفحة فيها مواصفاته وأمر الشراء على واتساب.',
+    tag: 'كاميرات IP وكاميرات أنالوج HD وأجهزة التسجيل NVR وDVR',
+    desc: 'خط يوني فيو (UNV) الكامل: كاميرات IP بدقة 5 ميجابكسل، كاميرات توريت وبوليت أنالوج بخرج TVI/AHD/CVI/CVBS، وأجهزة التسجيل NVR وDVR هجينة بقنوات مختلفة. كل موديل بصفحة فيها مواصفاته وأمر الشراء على واتساب.',
   },
   zkteco: {
     en: 'ZKTeco', ar: 'زد كي تيكو', alt: ['ZKTeco'],
@@ -43,8 +69,8 @@ const BRANDS = {
   },
   tplink: {
     en: 'TP-Link', ar: 'تي بي لينك', alt: ['TP-Link', 'تي بي لينك'],
-    tag: 'راوترات، مقويات شبكة، سويتشات، وكروت شبكة',
-    desc: 'شبكات TP-Link: راوترات ADSL ولاسلكية، مقويات شبكة، سويتشات PoE وعادية، وكروت ومحولات شبكة.',
+    tag: 'راوترات، موسّعات نطاق واي فاي، سويتشات، وكروت واي فاي USB',
+    desc: 'شبكات TP-Link: راوترات ADSL ولاسلكية، موسّعات نطاق واي فاي، سويتشات PoE وعادية، وكروت واي فاي USB.',
   },
   tapo: {
     en: 'Tapo', ar: 'تابو', alt: ['Tapo'],
@@ -53,27 +79,27 @@ const BRANDS = {
   },
   mercusys: {
     en: 'Mercusys', ar: 'ميركوسيس', alt: ['Mercusys'],
-    tag: 'كاميرات، سويتشات، مقويات، ومحولات شبكة',
-    desc: 'خط Mercusys: كاميرات مراقبة، سويتشات، مقويات شبكة، ومحولات شبكة — براند مستقل بقنواته ومواصفاته وأسعاره.',
+    tag: 'كاميرات، سويتشات، موسّعات نطاق واي فاي، وكروت واي فاي USB',
+    desc: 'خط Mercusys: كاميرات مراقبة، سويتشات، موسّعات نطاق واي فاي، وكروت واي فاي USB — براند مستقل بقنواته ومواصفاته وأسعاره.',
   },
 };
 
 const CATS = {
   'uniview|ip-cameras': ['كاميرات IP', 'كاميرات شبكة بدقة 5 ميجابكسل، PoE، تسجيل على كارت ميموري أو على الـNVR.'],
-  'uniview|hd-cameras': ['كاميرات أنالوج HD (AHD/TVI)', 'كاميرات توريت وبوليت بخرج BNC تدعم TVI / AHD / CVI / CVBS — تتوصل على مسجلات DVR الهجينة (XVR).'],
-  'uniview|nvr': ['مسجلات NVR', 'مسجلات شبكة لتسجيل كاميرات IP — من 4 قنوات لحد 32 قناة.'],
-  'uniview|xvr': ['مسجلات DVR هجين (XVR)', 'مسجلات DVR هجينة تجمع الكاميرات الأنالوج وكاميرات IP على جهاز واحد.'],
+  'uniview|hd-cameras': ['كاميرات أنالوج HD (AHD/TVI/CVI)', 'كاميرات توريت وبوليت بخرج BNC تدعم TVI / AHD / CVI / CVBS — تتوصل على أجهزة تسجيل DVR الهجينة (XVR).'],
+  'uniview|nvr': ['أجهزة تسجيل NVR', 'أجهزة تسجيل شبكة لتسجيل كاميرات IP — من 4 قنوات لحد 32 قناة.'],
+  'uniview|xvr': ['أجهزة تسجيل هجينة (XVR)', 'أجهزة تسجيل هجينة تجمع الكاميرات الأنالوج وكاميرات IP على جهاز واحد.'],
   'zkteco|time-attendance': ['الحضور والانصراف', 'أجهزة بصمة لتسجيل حضور الموظفين وتقارير الرواتب.'],
   'zkteco|access-control': ['أكسس كنترول (بصمة ووجه)', 'أجهزة تحكم في دخول الأبواب بالوجه والبصمة والكارت.'],
-  'tapo|tapo-cameras': ['كاميرات Tapo', 'كاميرات مراقبة منزلية من Tapo — Wi-Fi، رؤية ليلية، وكشف حركة.'],
+  'tapo|tapo-cameras': ['كاميرات', 'كاميرات مراقبة منزلية من Tapo — Wi-Fi، رؤية ليلية، وكشف حركة.'],
   'tplink|routers': ['راوترات', 'راوترات لاسلكية وراوترات ADSL/VDSL.'],
-  'tplink|extenders': ['مقويات الشبكة', 'مقويات Wi-Fi لتوسيع التغطية في المنزل أو المكتب.'],
+  'tplink|extenders': ['موسّعات نطاق واي فاي (Range Extender)', 'موسّعات نطاق واي فاي لتوسيع التغطية في المنزل أو المكتب.'],
   'tplink|switches': ['سويتشات', 'سويتشات شبكة عادية وسويتشات PoE لتغذية الكاميرات.'],
-  'tplink|adapters': ['كروت ومحولات شبكة', 'كروت Wi-Fi USB ومحولات شبكة.'],
+  'tplink|adapters': ['كروت واي فاي USB', 'كروت واي فاي USB لتوصيل الكمبيوتر بشبكة لاسلكية.'],
   'mercusys|cameras': ['كاميرات', 'كاميرات مراقبة Mercusys.'],
   'mercusys|switches': ['سويتشات', 'سويتشات شبكة Mercusys.'],
-  'mercusys|extenders': ['مقويات', 'مقويات شبكة Mercusys.'],
-  'mercusys|adapters': ['محولات', 'محولات شبكة Mercusys.'],
+  'mercusys|extenders': ['موسّعات نطاق واي فاي (Range Extender)', 'موسّعات نطاق واي فاي Mercusys.'],
+  'mercusys|adapters': ['كروت واي فاي USB', 'كروت واي فاي USB نانو من ميركوسيس.'],
 };
 
 /* Brand/category copy lives in data/meta.json, generated by data/models.py. */
@@ -318,34 +344,6 @@ function catImage(brandId, catId, all) {
 
 /* hero media slot: the Uniview range board when it is in the repo, else the product stage.
    The board is a wide data graphic, so it runs full width under the copy - never behind text. */
-function heroBoard(all) {
-  const wide = 'hero-board-ar.webp';
-  const wide2 = 'hero-board-ar-2x.webp';
-  const tall = 'hero-board-ar-m.webp';
-  const alt = 'لوحة خطوط يونيفيو: كاميرات IP، كاميرات أنالوج، كاميرات PTZ، كاميرات حرارية، مسجلات NVR، مسجلات XVR، أكسس كنترول، إنتركم، سويتشات، Edge، كاميرات مقاومة للانفجار';
-  if (imgOk(wide)) {
-    const d1 = webpSize(imgPath(wide));
-    const d2 = imgOk(wide2) ? webpSize(imgPath(wide2)) : null;
-    const srcset = [`/assets/img/${wide} ${d1 ? d1[0] : 2400}w`]
-      .concat(d2 ? [`/assets/img/${wide2} ${d2[0]}w`] : []).join(', ');
-    return `<div class="hero-board">
-    <div class="wrap">
-      <picture>
-        ${imgOk(tall) ? `<source media="(max-width:700px)" srcset="/assets/img/${tall}">` : ''}
-        <img class="hero-board-wide" src="/assets/img/${wide}" srcset="${srcset}" sizes="(max-width:1240px) 100vw, 1180px" alt="${esc(alt)}" width="${d1 ? d1[0] : 2400}" height="${d1 ? d1[1] : 1350}" decoding="async" fetchpriority="high">
-      </picture>
-      ${imgOk('hero-board-ar-m2.webp') ? `<img class="hero-board-m2" src="/assets/img/hero-board-ar-m2.webp" alt="تكملة لوحة الخطوط: أكسس كنترول، إنتركم، سويتشات، Edge، كاميرات مقاومة للانفجار" width="1080" height="1620" loading="lazy" decoding="async">` : ''}
-      <div class="hero-board-foot">
-        <span class="hero-board-cap">${esc(alt)}</span>
-        <a class="btn btn-ghost btn-sm" href="/b/uniview/">كل موديلات يونيفيو</a>
-      </div>
-    </div>
-  </div>`;
-  }
-  return `<div class="hero-board hero-board-single"><div class="wrap">
-    <img src="/assets/img/ipc2125lb.webp" alt="كاميرا يوني فيو IPC2125LB-AF40K-A2" width="1000" height="428" decoding="async">
-  </div></div>`;
-}
 
 function catCard(b, c, count, all) {
   const img = catImage(b, c, all);
@@ -515,18 +513,7 @@ function build(rows) {
 
   write('index.html', layout(T('توريد كاميرات مراقبة وأنظمة أمنية بالجملة — القاهرة'),
     'أوشا تريد: توريد كاميرات مراقبة وأنظمة أمنية بالجملة — كتالوج براندات وفئات وموديلات بمواصفات من كتالوج المُصنّع، والطلب بعرض سعر على واتساب.', `
-<section class="hero">
-  <div class="wrap hero-copy">
-    <div class="eyebrow">توريد جملة — ${esc(ADDRESS)}</div>
-    <h1>كاميرات مراقبة وأنظمة أمنية — توريد للتجار والموزعين</h1>
-    <p class="lead">أوشا تريد موزع معتمد يونيفيو (UNV) وبتورّد كاميرات المراقبة وأجهزة الحضور والأكسس كنترول بأسعار الجملة. الكتالوج مقسّم براند ← فئة ← موديل، وكل موديل بصفحة فيها مواصفاته من كتالوج المُصنّع. السعر بيتبعت بعرض على واتساب.</p>
-    <div class="hero-cta">
-      <a class="btn btn-primary" href="/brands/">تصفح الكتالوج</a>
-      <a class="btn btn-ghost" href="https://wa.me/${PHONE_INTL}" target="_blank" rel="noopener">كلّمنا على واتساب</a>
-    </div>
-  </div>
-  ${heroBoard(rows)}
-</section>
+${heroBanner('ar')}
 
 <section class="block"><div class="wrap">
   <div class="sec-head">
@@ -537,7 +524,7 @@ function build(rows) {
 </div></section>
 
 <section class="block"><div class="wrap">
-  <div class="sec-head"><div><h2>الفئات</h2><p>كاميرات، مسجلات، حضور وانصراف، أكسس كنترول، وشبكات.</p></div></div>
+  <div class="sec-head"><div><h2>الفئات</h2><p>كاميرات، أجهزة التسجيل، حضور وانصراف، أكسس كنترول، وشبكات.</p></div></div>
   <div class="grid grid-cats">${catBlocks}</div>
 </div></section>
 
@@ -559,7 +546,7 @@ function build(rows) {
 <section class="block"><div class="wrap">
   <div class="sec-head"><div><h2>لماذا أوشا تريد</h2><p>بائع جملة للأنظمة، مش متجر أونلاين.</p></div></div>
   <div class="grid grid-cats why-grid">
-    <div class="why"><h3>موزع معتمد يونيفيو</h3><p>خط UNV كامل: كاميرات IP وأنالوج HD ومسجلات NVR وXVR من كتالوج المُصنّع.</p></div>
+    <div class="why"><h3>موزع معتمد يونيفيو</h3><p>خط UNV كامل: كاميرات IP وأنالوج HD وأجهزة التسجيل NVR وXVR من كتالوج المُصنّع.</p></div>
     <div class="why"><h3>مواصفات من المصدر</h3><p>كل رقم في صفحة الموديل من كتالوج الشركة المصنّعة أو الـdatasheet الرسمي، من غير تقديرات.</p></div>
     <div class="why"><h3>أسعار الجملة بعرض سعر</h3><p>السعر بيتحدد على الكمية والتوافر، وبيوصلك عرض مكتوب على واتساب.</p></div>
     <div class="why"><h3>للتجار والموزعين والمقاولين</h3><p>تسعير وكميات للمشاريع، مع دعم فني في اختيار الموديل المناسب للاستخدام.</p></div>
@@ -666,12 +653,12 @@ function build(rows) {
         const pairs = recordersFor(m, rows);
         const pairsInner = pairs.length ? `
   <p class="small muted">${/5MP/i.test(m.name_en || '') && m.cat === 'hd-cameras'
-    ? 'الكاميرا دي 5 ميجا على القناة الأنالوج — محتاجة مسجل بيسجل 5MP على القناة الأنالوج. المسجلات اللي بتسجل 1080P Lite مش هتاخد الدقة كاملة.'
-    : 'المسجلات دي بتسجل الكاميرا دي بنفس الدقة والبروتوكول.'}</p>
+    ? 'الكاميرا دي 5 ميجا على القناة الأنالوج — محتاجة جهاز تسجيل بيسجل 5MP على القناة الأنالوج. أجهزة التسجيل اللي بتسجل 1080P Lite مش هتاخد الدقة كاملة.'
+    : 'أجهزة التسجيل دي بتسجل الكاميرا دي بنفس الدقة والبروتوكول.'}</p>
   <div class="pair-list">${pairs.map((p) => `<a class="pair" href="${modelUrl(p)}">
     <b dir="ltr">${esc(p.model)}</b><span>${esc(p.name_ar)}</span>
     <em>${esc((p.specs.find((x) => x[1] === 'Recording resolution') || [])[2] || '')}</em></a>`).join('')}</div>`
-  : '<p class="muted">مفيش مسجلات مرتبطة بالموديل ده في الكتالوج.</p>';
+  : '<p class="muted">مفيش أجهزة تسجيل مرتبطة بالموديل ده في الكتالوج.</p>';
         const rel = cms.filter((x) => x.model !== m.model).slice(0, 3);
         const relInner = rel.length
           ? `<div class="grid grid-models">${rel.map(modelCard).join('')}</div>`
@@ -706,7 +693,7 @@ function build(rows) {
 <div style="height:36px"></div></div>
 <div class="wrap"><div class="tabs" role="tablist">
   <button class="tab on" type="button" data-tab="specs">المواصفات الكاملة</button>
-  <button class="tab" type="button" data-tab="pairs">مسجلات متوافقة${pairs.length ? ` (${pairs.length})` : ''}</button>
+  <button class="tab" type="button" data-tab="pairs">أجهزة تسجيل متوافقة${pairs.length ? ` (${pairs.length})` : ''}</button>
   <button class="tab" type="button" data-tab="rel">موديلات مشابهة</button>
 </div>
 <div class="tab-panel on" data-panel="specs">
@@ -785,7 +772,7 @@ ${index.map((it) => `    <li data-s="${esc((it.c + ' ' + it.n + ' ' + it.e + ' '
         <label class="pay-opt"><input type="radio" name="pay" value="فودافون كاش"><span>فودافون كاش</span></label>
         <label class="pay-opt"><input type="radio" name="pay" value="إنستا باي"><span>إنستا باي</span></label>
       </div><span class="field-err" id="err-pay"></span></div>
-    <div class="field"><label for="cust-note">ملاحظات (اختياري)</label><textarea id="cust-note" rows="2" placeholder="مثلاً: عايز 8 كاميرات ومسجل 8 قنوات"></textarea></div>
+    <div class="field"><label for="cust-note">ملاحظات (اختياري)</label><textarea id="cust-note" rows="2" placeholder="مثلاً: عايز 8 كاميرات وجهاز تسجيل 8 قنوات"></textarea></div>
     <div class="quote-preview"><div class="qp-head">الرسالة اللي هتتبعت</div><pre id="quote-text"></pre></div>
     <button class="btn btn-primary btn-block" id="send-wa" type="button">أرسل عرض السعر على واتساب</button>
     <button class="btn btn-ghost btn-block" id="copy-quote" type="button">انسخ الرسالة</button>

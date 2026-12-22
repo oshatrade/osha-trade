@@ -4,11 +4,11 @@
    "id": "uniview",
    "name_en": "Uniview",
    "name_ar": "يوني فيو",
-   "h1_ar": "كاميرات مراقبة ومسجلات",
+   "h1_ar": "كاميرات مراقبة وأجهزة التسجيل",
    "tag_en": "Authorised Uniview (UNV) distributor — IP cameras, HD analog cameras, NVR and XVR recorders",
-   "tag_ar": "موزع معتمد يونيفيو (UNV) — كاميرات IP وكاميرات أنالوج HD ومسجلات NVR وXVR",
+   "tag_ar": "موزع معتمد يونيفيو (UNV) — كاميرات IP وكاميرات أنالوج HD وأجهزة تسجيل NVR وXVR",
    "desc_en": "Authorised Uniview (UNV) distributor. The full line: 5MP IP cameras, analog turret and bullet cameras with TVI/AHD/CVI/CVBS output, and NVR/XVR recorders from 4 to 32 channels.",
-   "desc_ar": "موزع معتمد يونيفيو (UNV). خط يوني فيو الكامل: كاميرات IP بدقة 5 ميجابكسل، كاميرات توريت وبوليت أنالوج بخرج TVI/AHD/CVI/CVBS، ومسجلات NVR وDVR هجينة من 4 قنوات لحد 32 قناة."
+   "desc_ar": "موزع معتمد يونيفيو (UNV). خط يوني فيو الكامل: كاميرات IP بدقة 5 ميجابكسل، كاميرات توريت وبوليت أنالوج بخرج TVI/AHD/CVI/CVBS، وأجهزة تسجيل NVR وDVR هجينة من 4 قنوات لحد 32 قناة."
   },
   {
    "id": "zkteco",
@@ -26,9 +26,9 @@
    "name_ar": "تي بي لينك",
    "h1_ar": "شبكات وكاميرات مراقبة",
    "tag_en": "Routers, range extenders, switches, adapters",
-   "tag_ar": "راوترات، مقويات شبكة، سويتشات، وكروت شبكة",
+   "tag_ar": "راوترات، موسّعات نطاق واي فاي، سويتشات، وكروت واي فاي USB",
    "desc_en": "TP-Link networking: wireless and ADSL routers, range extenders, PoE and unmanaged switches, and network adapters.",
-   "desc_ar": "خط TP-Link الكامل: راوترات لاسلكية وADSL، مقويات شبكة، سويتشات PoE وعادية، وكروت ومحولات شبكة."
+   "desc_ar": "خط TP-Link الكامل: راوترات لاسلكية وADSL، موسّعات نطاق واي فاي، سويتشات PoE وعادية، وكروت واي فاي USB."
   },
   {
    "id": "tapo",
@@ -46,9 +46,9 @@
    "name_ar": "ميركوسيس",
    "h1_ar": "شبكات وكاميرات مراقبة",
    "tag_en": "Cameras, switches, extenders and adapters",
-   "tag_ar": "كاميرات، سويتشات، مقويات، ومحولات شبكة",
+   "tag_ar": "كاميرات، سويتشات، موسّعات نطاق واي فاي، وكروت واي فاي USB",
    "desc_en": "The Mercusys line: surveillance cameras, switches, range extenders and network adapters, a brand of its own.",
-   "desc_ar": "خط ميركوسيس: كاميرات مراقبة، سويتشات، مقويات شبكة، ومحولات شبكة، براند مستقل بقنواته ومواصفاته."
+   "desc_ar": "خط ميركوسيس: كاميرات مراقبة، سويتشات، موسّعات نطاق واي فاي، وكروت واي فاي USB، براند مستقل بقنواته ومواصفاته."
   }
  ],
  "categories": [
@@ -63,25 +63,25 @@
   {
    "id": "hd-cameras",
    "brand": "uniview",
-   "name_ar": "كاميرات أنالوج HD (AHD/TVI)",
-   "name_en": "HD Analog Cameras (AHD/TVI)",
-   "desc_ar": "كاميرات توريت وبوليت بخرج BNC تدعم TVI / AHD / CVI / CVBS وتتوصل على مسجلات DVR الهجينة (XVR).",
+   "name_ar": "كاميرات أنالوج HD (AHD/TVI/CVI)",
+   "name_en": "HD Analog Cameras (AHD/TVI/CVI)",
+   "desc_ar": "كاميرات توريت وبوليت بخرج BNC تدعم TVI / AHD / CVI / CVBS وتتوصل على أجهزة التسجيل DVR الهجينة (XVR).",
    "desc_en": "Turret and bullet cameras with BNC output supporting TVI / AHD / CVI / CVBS, wired to hybrid DVR (XVR) recorders."
   },
   {
    "id": "nvr",
    "brand": "uniview",
-   "name_ar": "مسجلات NVR",
+   "name_ar": "أجهزة تسجيل NVR",
    "name_en": "NVR Recorders",
-   "desc_ar": "مسجلات شبكة لتسجيل كاميرات IP — من 4 قنوات لحد 32 قناة.",
+   "desc_ar": "أجهزة التسجيل شبكة لتسجيل كاميرات IP — من 4 قنوات لحد 32 قناة.",
    "desc_en": "Network recorders for IP cameras, from 4 channels up to 32."
   },
   {
    "id": "xvr",
    "brand": "uniview",
-   "name_ar": "مسجلات DVR هجين (XVR)",
+   "name_ar": "أجهزة تسجيل هجينة (XVR)",
    "name_en": "Hybrid DVR Recorders (XVR)",
-   "desc_ar": "مسجلات DVR هجينة تجمع الكاميرات الأنالوج وكاميرات IP على جهاز واحد.",
+   "desc_ar": "أجهزة تسجيل هجينة تجمع الكاميرات الأنالوج وكاميرات IP على جهاز واحد.",
    "desc_en": "Hybrid DVR recorders that take analog cameras and IP cameras on one box."
   },
   {
@@ -103,8 +103,8 @@
   {
    "id": "tapo-cameras",
    "brand": "tplink",
-   "name_ar": "كاميرات Tapo",
-   "name_en": "Tapo Cameras",
+   "name_ar": "كاميرات",
+   "name_en": "Cameras",
    "desc_ar": "كاميرات مراقبة منزلية من Tapo — Wi-Fi، رؤية ليلية، وكشف حركة.",
    "desc_en": "Tapo home cameras with Wi-Fi, night vision and motion detection."
   },
@@ -119,9 +119,9 @@
   {
    "id": "extenders",
    "brand": "tplink",
-   "name_ar": "مقويات الشبكة",
+   "name_ar": "موسّعات نطاق واي فاي (Range Extender)",
    "name_en": "Range Extenders",
-   "desc_ar": "مقويات Wi-Fi لتوسيع التغطية في المنزل أو المكتب.",
+   "desc_ar": "موسّعات نطاق واي فاي لتوسيع التغطية في المنزل أو المكتب.",
    "desc_en": "Wi-Fi range extenders that widen coverage at home or in the office."
   },
   {
@@ -135,9 +135,9 @@
   {
    "id": "adapters",
    "brand": "tplink",
-   "name_ar": "كروت ومحولات شبكة",
-   "name_en": "Adapters",
-   "desc_ar": "كروت Wi-Fi USB ومحولات شبكة.",
+   "name_ar": "كروت واي فاي USB",
+   "name_en": "USB Wi-Fi Adapters",
+   "desc_ar": "كروت واي فاي USB لتوصيل الكمبيوتر بشبكة لاسلكية.",
    "desc_en": "USB Wi-Fi adapters and network adapters."
   },
   {
@@ -167,9 +167,9 @@
   {
    "id": "adapters",
    "brand": "mercusys",
-   "name_ar": "محولات",
-   "name_en": "Adapters",
-   "desc_ar": "كروت واي فاي USB ومحولات شبكة من ميركوسيس.",
+   "name_ar": "كروت واي فاي USB",
+   "name_en": "USB Wi-Fi Adapters",
+   "desc_ar": "كروت واي فاي USB نانو من ميركوسيس.",
    "desc_en": "Mercusys USB Wi-Fi adapters."
   }
  ]
