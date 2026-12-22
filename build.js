@@ -423,7 +423,7 @@ function build(rows) {
     const catLine = cats.slice(0, 4).map((c) => catName(b, c)).join(' · ');
     const logo = BRAND_LOGO[b];
     return `<a class="brand-hero${compact ? ' compact' : ''}" href="/b/${b}/">
-  <div class="bh-logo">${imgOk(logo) ? `<img src="/assets/img/${esc(logo)}" alt="${esc(meta.en)} logo" loading="lazy" decoding="async">` : `<span>${esc(meta.en)}</span>`}</div>
+  <div class="bh-logo">${imgOk(logo) ? `<img src="/assets/img/${esc(logo)}" alt="${esc(meta.en)} logo" class="logo-${b}" loading="lazy" decoding="async">` : `<span>${esc(meta.en)}</span>`}</div>
   <h2>${esc(meta.ar)}</h2>
   <div class="bh-meta"><b>${ms.length}</b> موديل · ${cats.length} فئة</div>
   <div class="bh-cats">${esc(catLine)}</div>

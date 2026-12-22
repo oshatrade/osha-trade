@@ -477,8 +477,8 @@ footer .muted{color:#8E8B84}
   border:1px solid var(--line);border-radius:var(--radius);padding:30px 22px 24px;text-decoration:none;color:inherit;
   transition:border-color .18s,transform .18s}
 .brand-hero:hover{border-color:var(--ink);transform:translateY(-2px)}
-.bh-logo{width:100%;height:104px;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
-.bh-logo img{max-height:104px;max-width:100%;width:auto;height:auto;object-fit:contain}
+.bh-logo{width:100%;max-width:240px;height:92px;display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
+.bh-logo img{width:100%;height:100%;object-fit:contain;object-position:center}
 .bh-logo span{font-size:22px;font-weight:800;letter-spacing:.02em}
 .brand-hero h2{margin:0 0 8px;font-size:24px;letter-spacing:-.4px}
 .bh-meta{font-size:14px;color:var(--muted);margin-bottom:6px}
@@ -486,8 +486,8 @@ footer .muted{color:#8E8B84}
 .bh-cats{font-size:13px;color:var(--muted);margin-bottom:16px;line-height:1.6}
 .bh-go{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--orange);margin-top:auto}
 .brand-hero.compact{padding:20px 16px 16px}
-.brand-hero.compact .bh-logo{height:72px;margin-bottom:12px}
-.brand-hero.compact .bh-logo img{max-height:72px}
+.brand-hero.compact .bh-logo{height:66px;max-width:200px;margin-bottom:12px}
+
 .brand-hero.compact h2{font-size:19px}
 .brand-hero.compact .bh-cats{display:none}
 @media (max-width:820px){
@@ -506,4 +506,15 @@ footer .muted{color:#8E8B84}
 @media (max-width:820px){
   .detail-media{aspect-ratio:4/3;max-height:250px;padding:14px}
   .detail-media img{max-height:100%;width:auto;height:auto;margin:auto}
+}
+
+/* brand logo balance: equal visual area, not equal height (aspect ratios differ) */
+.bh-logo img.logo-uniview{max-width:68%}
+.bh-logo img.logo-zkteco{max-width:100%}
+.bh-logo img.logo-tplink{max-width:78%}
+/* breadcrumb: keep the trail on one line so it never ends on a dangling separator */
+@media (max-width:820px){
+  .crumbs{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;padding-bottom:2px}
+  .crumbs::-webkit-scrollbar{display:none}
+  .bh-logo{height:78px;max-width:210px}
 }
