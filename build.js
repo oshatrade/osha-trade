@@ -572,7 +572,12 @@ ${relHtml}`,
   });
 
   /* ---------------- /models/ : the code-first index ---------------- */
-  const index = rows.map((m) => ({ c: m.model, n: m.name_ar, e: m.name_en, u: modelUrl(m), b: BRANDS[m.brand] ? BRANDS[m.brand].ar : m.brand, k: catName(m.brand, m.cat) }));
+  const index = rows.map((m) => ({
+    c: m.model, n: m.name_ar, e: m.name_en, u: modelUrl(m),
+    b: BRANDS[m.brand] ? BRANDS[m.brand].ar : m.brand, k: catName(m.brand, m.cat),
+    img: imgOk(m.image) ? m.image : '',
+    dim: imgOk(m.image) ? webpSize(imgPath(m.image)) : null,
+  }));
   write('models/index.html', layout(T('كل الموديلات — بحث بكود الموديل'),
     'كل موديلات أوشا تريد في صفحة واحدة — ابحث بكود الموديل أو الاسم وروح لصفحة المواصفات على طول.', `
 <div class="wrap page-head"><h1>كل الموديلات</h1>
@@ -583,7 +588,11 @@ ${relHtml}`,
     <span class="small muted" id="model-count">${n} موديل</span>
   </div>
   <ul class="allmodels" id="allmodels">
-${index.map((it) => `    <li data-s="${esc((it.c + ' ' + it.n + ' ' + it.e + ' ' + it.b + ' ' + it.k).toLowerCase())}"><a href="${it.u}"><b dir="ltr">${esc(it.c)}</b><span>${esc(it.n)}</span><em>${esc(it.b)} — ${esc(it.k)}</em></a></li>`).join('\n')}
+${index.map((it) => `    <li data-s="${esc((it.c + ' ' + it.n + ' ' + it.e + ' ' + it.b + ' ' + it.k).toLowerCase())}"><a href="${it.u}">
+      <span class="row-thumb">${it.img
+        ? `<img src="/assets/img/${esc(it.img)}" alt="${esc(it.c)} — ${esc(it.n)}" loading="lazy" decoding="async"${it.dim ? ` width="${it.dim[0]}" height="${it.dim[1]}"` : ''}>`
+        : `<span class="row-ph">${CAM_SVG}</span>`}</span>
+      <span class="row-text"><b dir="ltr">${esc(it.c)}</b><span>${esc(it.n)}</span><em>${esc(it.b)} — ${esc(it.k)}</em></span></a></li>`).join('\n')}
   </ul>
 </div></section>
 <script>
